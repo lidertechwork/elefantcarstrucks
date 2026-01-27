@@ -1,0 +1,42 @@
+{
+    "id":                       "bobina-273012B010",
+    "codigo":                   "27301-2B010",
+    "descripcion":              "BOBINA I25 1.6 (12-15)/ I35 /RIO SPICE 1.4 (12-15)/CERATO 1.6 (05-15) /SOUL 1.6",
+    "fuente":                   "MOBIS",
+    "modelo":                   "IMPORTADO",
+    "linea":                    "PARTES ELECTRICAS",
+    "precio":                   94100,
+    "tipo":                     "LIVIANO",
+    "precioConIva":             111979,
+    "precioVenta":              165000,
+    "precioInternetMasBajo":    162900,
+    "margen":                   53021,
+    "proveedor":                "Repuestera",
+    "numeroProveedor":          "3121234567",
+    "esOEMOriginal":            true,
+    "activo":                   true,
+    "marcas":                   ["Hyundai", "Kia"],
+    "aplicacion":               [
+      "Hyundai i25 1.6", 
+      "Hyundai i35", 
+      "Kia Rio Spice 1.4", 
+      "Kia Cerato 1.6", 
+      "Kia Soul 1.6"
+    ],
+    "busquedasTop":             [
+      "Bobina Hyundai i25 Original", 
+      "Bobina Kia Rio Spice", 
+      "Bobina 27301-2B010"
+    ],
+    "disponibilidad":           "en stock",
+    "condicion":                "nuevo",
+    "gtin":                     "8806151048455",
+    "imagenes": [
+      "https://lidercar.com/assets/productos/bobina-273012b010-principal.jpg",
+      "https://lidercar.com/assets/productos/bobina-273012b010-conector.jpg",
+      "https://lidercar.com/assets/productos/bobina-273012b010-etiqueta.jpg",
+      "https://lidercar.com/assets/productos/bobina-273012b010-caja.jpg",
+      "https://lidercar.com/assets/productos/bobina-273012b010-aplicacion.jpg"
+    ],
+    "categoriaGoogle":          "Vehículos y partes > Partes y accesorios para vehículos > Partes de vehículos motorizados > Sistemas de encendido > Bobinas de encendido"
+  }
