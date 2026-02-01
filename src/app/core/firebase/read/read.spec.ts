@@ -1,6 +1,6 @@
 import { TestBed } from '@angular/core/testing';
 
-import { Read } from './read';
+import { Read } from '../read';
 
 describe('Read', () => {
   let service: Read;
