@@ -1,0 +1,62 @@
+<div class="container">
+  <!-- Selector de Año -->
+  <mat-form-field appearance="fill">
+    <mat-label>Año del Vehículo</mat-label>
+    <mat-select [(ngModel)]="selectedAnio" (ngModelChange)="selectedAnio.set($event)">
+      @for (anio of aniosDisponibles(); track anio) {
+        <mat-option [value]="anio">{{ anio }}</mat-option>
+      }
+    </mat-select>
+  </mat-form-field>
+
+  <!-- Contenido principal -->
+  <div class="content">
+    @switch (status()) {
+      @case ('loading') {
+        <div class="status-feedback">
+          <mat-progress-spinner mode="indeterminate"></mat-progress-spinner>
+          <p>Buscando repuestos...</p>
+        </div>
+      }
+      @case ('error') {
+        <div class="status-feedback error">
+          <p>¡Ups! No pudimos cargar los repuestos. Por favor, intenta de nuevo más tarde.</p>
+        </div>
+      }
+      @case ('success') {
+        <!-- Si no hay repuestos, muestra un mensaje -->
+        @if (repuestos().length === 0) {
+          <div class="status-feedback">
+            <p>No se encontraron repuestos para el modelo y año seleccionados.</p>
+          </div>
+        } @else {
+          <!-- Pestañas para cada sistema -->
+          <mat-tab-group>
+            @for (sistema of nombreSistemas(); track sistema) {
+              <mat-tab [label]="sistema">
+                <div class="repuestos-grid">
+                  <!-- Tarjetas para cada repuesto -->
+                  @for (repuesto of sistemas()[sistema]; track repuesto.id) {
+                    <mat-card class="repuesto-card">
+                      <img mat-card-image [src]="repuesto.imagenes[0]" [alt]="repuesto.descripcion">
+                      <mat-card-header>
+                        <mat-card-title>{{ repuesto.descripcion }}</mat-card-title>
+                        <mat-card-subtitle>{{ repuesto.codigo }}</mat-card-subtitle>
+                      </mat-card-header>
+                      <mat-card-content>
+                        <p class="precio">{{ repuesto.precioVenta | currency:'USD' }}</p>
+                        <p class="disponibilidad" [class]="repuesto.disponibilidad">
+                          {{ repuesto.disponibilidad }}
+                        </p>
+                      </mat-card-content>
+                    </mat-card>
+                  }
+                </div>
+              </mat-tab>
+            }
+          </mat-tab-group>
+        }
+      }
+    }
+  </div>
+</div>

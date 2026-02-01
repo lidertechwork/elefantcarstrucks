@@ -22,11 +22,6 @@ export class AnalizadorProductoService {
   public estado           = signal<'reposo' | 'procesando' | 'error'>('reposo');
   public productoSugerido = signal<MasterProductInterface | null>(null);
 
-  /**
-   * Procesa una línea de texto cruda y la convierte en MasterProductInterface
-   * @param linea Texto copiado de la lista de precios
-   * @param marcaVehiculo Marca a la que pertenece el repuesto para validar OEM
-   */
   public async procesarLineaParaLiderCar(linea: string, marcaVehiculo: string): Promise<void> {
     this.estado.set('procesando');
 

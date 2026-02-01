@@ -5,9 +5,12 @@
       [opened]="(isHandset$ | async) === false">
     <mat-toolbar>Menu</mat-toolbar>
     <mat-nav-list>
-      <a mat-list-item href="#">Link 1</a>
-      <a mat-list-item href="#">Link 2</a>
-      <a mat-list-item routerLink="investigador" >Investigador</a>
+      @for (marca of marcas(); track marca.nombre) {
+        <a mat-list-item [routerLink]="marca.ruta">
+          <img [src]="marca.logo" alt="{{marca.nombre}} logo" style="width: 24px; height: 24px; margin-right: 8px;">
+          <span>{{ marca.nombre }}</span>
+        </a>
+      }
     </mat-nav-list>
   </mat-sidenav>
   <mat-sidenav-content>
@@ -16,14 +19,13 @@
         <button
           type="button"
           aria-label="Toggle sidenav"
-          matIconButton
+          mat-icon-button
           (click)="drawer.toggle()">
           <mat-icon aria-label="Side nav toggle icon">menu</mat-icon>
         </button>
       }
       <span>Elefant Cars & Trucks</span>
     </mat-toolbar>
-    <!-- Add Content Here -->
-    <router-outlet />
+    <router-outlet></router-outlet>
   </mat-sidenav-content>
 </mat-sidenav-container>

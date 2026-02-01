@@ -1,0 +1,12 @@
+<div class="card-grid">
+  @for (modelo of modelos(); track modelo.nombre) {
+    <a [routerLink]="modelo.ruta" class="card-link">
+      <mat-card class="model-card">
+        <img mat-card-image [src]="modelo.foto" [alt]="modelo.nombre">
+        <mat-card-header>
+          <mat-card-title>{{ modelo.nombre }}</mat-card-title>
+        </mat-card-header>
+      </mat-card>
+    </a>
+  }
+</div>

@@ -1,0 +1,8 @@
+<div class="detail-container">
+  @if (modelo()) {
+    <h1 class="model-title">Repuestos para Chevrolet {{ modelo() | titlecase }}</h1>
+    <app-repuestos [modelo]="modelo()"></app-repuestos>
+  } @else {
+    <p>Cargando información del modelo...</p>
+  }
+</div>

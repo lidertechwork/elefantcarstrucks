@@ -1,0 +1,99 @@
+.container {
+  padding: 24px;
+  font-family: 'Roboto', sans-serif;
+}
+
+mat-form-field {
+  width: 100%;
+  max-width: 300px;
+  margin-bottom: 24px;
+}
+
+.content {
+  margin-top: 16px;
+}
+
+.status-feedback {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px;
+  color: #666;
+  text-align: center;
+}
+
+.status-feedback mat-progress-spinner {
+  margin-bottom: 16px;
+}
+
+.status-feedback.error p {
+  color: #f44336; /* Rojo de Material Design */
+}
+
+.repuestos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  padding-top: 24px;
+}
+
+.repuesto-card {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.repuesto-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12), 0 6px 6px rgba(0, 0, 0, 0.18);
+}
+
+.repuesto-card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.repuesto-card .mat-card-header {
+  padding-bottom: 8px;
+}
+
+.repuesto-card .mat-card-title {
+  font-size: 1.1rem;
+  line-height: 1.4;
+}
+
+.repuesto-card .mat-card-subtitle {
+  color: #888;
+}
+
+.repuesto-card .mat-card-content {
+  padding-top: 8px;
+}
+
+.precio {
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.disponibilidad {
+  font-weight: 500;
+  padding: 4px 8px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.disponibilidad.en.stock {
+  background-color: #c8e6c9; /* Verde claro */
+  color: #2e7d32;
+}
+
+.disponibilidad.fuera.de.stock {
+  background-color: #ffcdd2; /* Rojo claro */
+  color: #c62828;
+}
+
+.disponibilidad.pedido.anticipado {
+  background-color: #fff9c4; /* Amarillo claro */
+  color: #f57f17;
+}

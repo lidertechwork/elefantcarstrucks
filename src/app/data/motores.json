@@ -1,0 +1,667 @@
+[
+    {
+      "id": "ENG-HYU-ALPHA-01",
+      "nombre_serie": "Hyundai Alpha Series (El Inmortal)",
+      "codigo_motor": "G4EK / G4EB",
+      "fabricante_original": "Hyundai Motor Company",
+      "pais_origen": "Corea del Sur",
+      "especificaciones": {
+        "cilindrada_cc": 1495,
+        "configuracion_cilindros": "4 en línea",
+        "sistema_valvulas": "SOHC 12 Válvulas",
+        "material_bloque": "Hierro Fundido",
+        "tipo_distribucion": "Correa Dentada",
+        "diametro_carrera": "75.5 mm x 83.5 mm",
+        "relacion_compresion": "10.0:1"
+      },
+      "componentes_maestros": {
+        "bomba_agua_referencia": "25100-22650",
+        "bomba_agua_agujeros": 4,
+        "bomba_aceite_intercambiable": true,
+        "kit_tiempo_compatible": ["Verna", "Gyro", "Stylus", "Brisa"],
+        "marcas_oem_recomendadas": ["Mando", "GMB", "Dongil"]
+      },
+      "contexto_mercado": {
+        "marcas_aplicables": ["Hyundai", "Kia", "Dodge"],
+        "modelos_colombia": ["Accent Verna/Gyro", "Rio Stylus", "Getz 1.3"],
+        "estimado_unidades_colombia": "+350.000",
+        "segmento_dominante": "Taxi Viejo Guardia",
+        "historia_resumen": "La base instalada más grande de repuestos económicos."
+      },
+      "metadata": {
+        "fecha_registro": "2026-01-31",
+        "ultima_actualizacion": "2026-01-31",
+        "autor": "Lidertech"
+      }
+    },
+    {
+      "id": "ENG-REN-KTYPE-01",
+      "nombre_serie": "Renault K-Type (El Rey de la Montaña)",
+      "codigo_motor": "K7M (8v) / K4M (16v)",
+      "fabricante_original": "Renault",
+      "pais_origen": "Francia / Colombia",
+      "especificaciones": {
+        "cilindrada_cc": 1598,
+        "configuracion_cilindros": "4 en línea",
+        "sistema_valvulas": "SOHC 8V / DOHC 16V",
+        "material_bloque": "Hierro Fundido",
+        "tipo_distribucion": "Correa Dentada",
+        "diametro_carrera": "79.5 mm x 80.5 mm",
+        "relacion_compresion": "9.7:1"
+      },
+      "componentes_maestros": {
+        "bomba_agua_referencia": "7701478018",
+        "bomba_agua_agujeros": 0,
+        "bomba_aceite_intercambiable": false,
+        "kit_tiempo_compatible": ["Logan", "Sandero", "Clio", "Symbol"],
+        "marcas_oem_recomendadas": ["Renault Original", "Gates", "Valeo"]
+      },
+      "contexto_mercado": {
+        "marcas_aplicables": ["Renault", "Nissan"],
+        "modelos_colombia": ["Logan I/II", "Sandero I/II", "Stepway"],
+        "estimado_unidades_colombia": "+550.000",
+        "segmento_dominante": "Familia Clase Media",
+        "historia_resumen": "El motor de la familia colombiana. Alta rotación de correas."
+      },
+      "metadata": {
+        "fecha_registro": "2026-01-31",
+        "ultima_actualizacion": "2026-01-31",
+        "autor": "Sumiplus S.A.S."
+      }
+    },
+    {
+      "id": "ENG-CHEV-ETEC2-01",
+      "nombre_serie": "Chevrolet E-TEC II (El Consumo Masivo)",
+      "codigo_motor": "F16D3",
+      "fabricante_original": "GM Daewoo",
+      "pais_origen": "Corea del Sur",
+      "especificaciones": {
+        "cilindrada_cc": 1598,
+        "configuracion_cilindros": "4 en línea",
+        "sistema_valvulas": "DOHC 16 Válvulas",
+        "material_bloque": "Hierro Fundido",
+        "tipo_distribucion": "Correa Dentada",
+        "diametro_carrera": "79.0 mm x 81.5 mm",
+        "relacion_compresion": "9.5:1"
+      },
+      "componentes_maestros": {
+        "bomba_agua_referencia": "96352650",
+        "bomba_agua_agujeros": 3,
+        "bomba_aceite_intercambiable": true,
+        "kit_tiempo_compatible": ["Aveo 1.6", "Optra 1.4", "Nubira"],
+        "marcas_oem_recomendadas": ["ACDelco", "Gates", "Ichiban"]
+      },
+      "contexto_mercado": {
+        "marcas_aplicables": ["Chevrolet"],
+        "modelos_colombia": ["Aveo Family", "Aveo GTI", "Optra"],
+        "estimado_unidades_colombia": "+400.000",
+        "segmento_dominante": "Usados Económicos",
+        "historia_resumen": "Repuestos muy baratos y de rotación constante."
+      },
+      "metadata": {
+        "fecha_registro": "2026-01-31",
+        "ultima_actualizacion": "2026-01-31",
+        "autor": "Sumiplus S.A.S."
+      }
+    },
+    {
+      "id": "ENG-CHEV-STEC3-01",
+      "nombre_serie": "Chevrolet S-TEC III (El Superventas)",
+      "codigo_motor": "L2B",
+      "fabricante_original": "SAIC-GM",
+      "pais_origen": "China",
+      "especificaciones": {
+        "cilindrada_cc": 1399,
+        "configuracion_cilindros": "4 en línea",
+        "sistema_valvulas": "DOHC 16 Válvulas",
+        "material_bloque": "Hierro Fundido",
+        "tipo_distribucion": "Cadena de Distribución",
+        "diametro_carrera": "69.7 mm x 82.0 mm",
+        "relacion_compresion": "10.2:1"
+      },
+      "componentes_maestros": {
+        "bomba_agua_referencia": "24510521",
+        "bomba_agua_agujeros": 0,
+        "bomba_aceite_intercambiable": false,
+        "kit_tiempo_compatible": ["Sail"],
+        "marcas_oem_recomendadas": ["ACDelco", "Continental"]
+      },
+      "contexto_mercado": {
+        "marcas_aplicables": ["Chevrolet"],
+        "modelos_colombia": ["Sail"],
+        "estimado_unidades_colombia": "+280.000",
+        "segmento_dominante": "Familia y Uber",
+        "historia_resumen": "Destronó al Aveo. Sufre de termostato y bobinas."
+      },
+      "metadata": {
+        "fecha_registro": "2026-01-31",
+        "ultima_actualizacion": "2026-01-31",
+        "autor": "Sumiplus S.A.S."
+      }
+    },
+    {
+      "id": "ENG-KIA-GAMMA-01",
+      "nombre_serie": "Hyundai/Kia Gamma (El Taxi Moderno)",
+      "codigo_motor": "G4FA / G4FC",
+      "fabricante_original": "Hyundai Group",
+      "pais_origen": "Corea del Sur",
+      "especificaciones": {
+        "cilindrada_cc": 1396,
+        "configuracion_cilindros": "4 en línea",
+        "sistema_valvulas": "DOHC 16 Válvulas",
+        "material_bloque": "Aluminio",
+        "tipo_distribucion": "Cadena de Distribución",
+        "diametro_carrera": "77.0 mm x 74.9 mm",
+        "relacion_compresion": "10.5:1"
+      },
+      "componentes_maestros": {
+        "bomba_agua_referencia": "25100-2B000",
+        "bomba_agua_agujeros": 5,
+        "bomba_aceite_intercambiable": true,
+        "kit_tiempo_compatible": ["Rio Spice", "i25", "Cerato"],
+        "marcas_oem_recomendadas": ["Mobis", "Mando", "GMB"]
+      },
+      "contexto_mercado": {
+        "marcas_aplicables": ["Kia", "Hyundai"],
+        "modelos_colombia": ["Rio Taxi", "i25"],
+        "estimado_unidades_colombia": "+300.000",
+        "segmento_dominante": "Servicio Público",
+        "historia_resumen": "El estándar actual del taxismo."
+      },
+      "metadata": {
+        "fecha_registro": "2026-01-31",
+        "ultima_actualizacion": "2026-01-31",
+        "autor": "Sumiplus S.A.S."
+      }
+    },
+    {
+      "id": "ENG-CHEV-STEC2-01",
+      "nombre_serie": "Chevrolet S-TEC II (El Spark)",
+      "codigo_motor": "B12D1",
+      "fabricante_original": "GM Dat",
+      "pais_origen": "Corea del Sur",
+      "especificaciones": {
+        "cilindrada_cc": 1206,
+        "configuracion_cilindros": "4 en línea",
+        "sistema_valvulas": "DOHC 16 Válvulas",
+        "material_bloque": "Hierro Fundido",
+        "tipo_distribucion": "Cadena de Distribución",
+        "diametro_carrera": "69.7 mm x 79.0 mm",
+        "relacion_compresion": "9.8:1"
+      },
+      "componentes_maestros": {
+        "bomba_agua_referencia": "25192985",
+        "bomba_agua_agujeros": 0,
+        "bomba_aceite_intercambiable": false,
+        "kit_tiempo_compatible": ["Spark GT", "Beat"],
+        "marcas_oem_recomendadas": ["ACDelco", "GM Original"]
+      },
+      "contexto_mercado": {
+        "marcas_aplicables": ["Chevrolet"],
+        "modelos_colombia": ["Spark GT", "Beat"],
+        "estimado_unidades_colombia": "+450.000",
+        "segmento_dominante": "Universitarios",
+        "historia_resumen": "Líder de los compactos usados."
+      },
+      "metadata": {
+        "fecha_registro": "2026-01-31",
+        "ultima_actualizacion": "2026-01-31",
+        "autor": "Sumiplus S.A.S."
+      }
+    },
+    {
+      "id": "ENG-REN-H4M-01",
+      "nombre_serie": "Renault-Nissan H-Type (La Alianza)",
+      "codigo_motor": "H4M / HR16DE",
+      "fabricante_original": "Renault-Nissan",
+      "pais_origen": "Japón / Brasil",
+      "especificaciones": {
+        "cilindrada_cc": 1598,
+        "configuracion_cilindros": "4 en línea",
+        "sistema_valvulas": "DOHC 16 Válvulas",
+        "material_bloque": "Aluminio",
+        "tipo_distribucion": "Cadena de Distribución",
+        "diametro_carrera": "78.0 mm x 83.6 mm",
+        "relacion_compresion": "10.7:1"
+      },
+      "componentes_maestros": {
+        "bomba_agua_referencia": "21010-00Q0K",
+        "bomba_agua_agujeros": 0,
+        "bomba_aceite_intercambiable": false,
+        "kit_tiempo_compatible": ["Duster", "Versa", "March", "Kicks"],
+        "marcas_oem_recomendadas": ["Nissan OEM", "Renault OEM"]
+      },
+      "contexto_mercado": {
+        "marcas_aplicables": ["Renault", "Nissan"],
+        "modelos_colombia": ["Duster II", "Logan II", "Versa"],
+        "estimado_unidades_colombia": "+250.000",
+        "segmento_dominante": "SUV y Sedán Moderno",
+        "historia_resumen": "El motor compartido moderno más importante."
+      },
+      "metadata": {
+        "fecha_registro": "2026-01-31",
+        "ultima_actualizacion": "2026-01-31",
+        "autor": "Sumiplus S.A.S."
+      }
+    },
+    {
+      "id": "ENG-CHEV-CSS-PRIME-01",
+      "nombre_serie": "GM CSS Prime Turbo (El Futuro)",
+      "codigo_motor": "L4H (1.0T) / L4J (1.2T)",
+      "fabricante_original": "GM",
+      "pais_origen": "Brasil",
+      "especificaciones": {
+        "cilindrada_cc": 999,
+        "configuracion_cilindros": "3 en línea Turbo",
+        "sistema_valvulas": "DOHC 12 Válvulas",
+        "material_bloque": "Aluminio",
+        "tipo_distribucion": "Correa Húmeda (BIO)",
+        "diametro_carrera": "74.0 mm x 77.4 mm",
+        "relacion_compresion": "10.5:1"
+      },
+      "componentes_maestros": {
+        "bomba_agua_referencia": "25200455",
+        "bomba_agua_agujeros": 0,
+        "bomba_aceite_intercambiable": false,
+        "kit_tiempo_compatible": ["Onix Turbo", "Tracker Turbo", "Montana"],
+        "marcas_oem_recomendadas": ["ACDelco", "Dayco"]
+      },
+      "contexto_mercado": {
+        "marcas_aplicables": ["Chevrolet"],
+        "modelos_colombia": ["Onix Turbo", "Tracker Turbo"],
+        "estimado_unidades_colombia": "+100.000",
+        "segmento_dominante": "Ventas Nuevas",
+        "historia_resumen": "Mina de oro futura por mantenimiento de correa húmeda."
+      },
+      "metadata": {
+        "fecha_registro": "2026-01-31",
+        "ultima_actualizacion": "2026-01-31",
+        "autor": "Sumiplus S.A.S."
+      }
+    },
+    {
+      "id": "ENG-SUZ-KSERIES-01",
+      "nombre_serie": "Suzuki K-Series (El Ascenso)",
+      "codigo_motor": "K10B / K12M",
+      "fabricante_original": "Suzuki",
+      "pais_origen": "Japón / India",
+      "especificaciones": {
+        "cilindrada_cc": 1197,
+        "configuracion_cilindros": "3/4 en línea",
+        "sistema_valvulas": "DOHC 16 Válvulas",
+        "material_bloque": "Aluminio",
+        "tipo_distribucion": "Cadena de Distribución",
+        "diametro_carrera": "73.0 mm x 71.5 mm",
+        "relacion_compresion": "11.0:1"
+      },
+      "componentes_maestros": {
+        "bomba_agua_referencia": "17400-M69L00",
+        "bomba_agua_agujeros": 0,
+        "bomba_aceite_intercambiable": false,
+        "kit_tiempo_compatible": ["Swift", "Dzire", "Alto K10"],
+        "marcas_oem_recomendadas": ["SGP (Suzuki)", "GMB"]
+      },
+      "contexto_mercado": {
+        "marcas_aplicables": ["Suzuki", "Chevrolet"],
+        "modelos_colombia": ["Swift", "Alto 800"],
+        "estimado_unidades_colombia": "+180.000",
+        "segmento_dominante": "Apps y Primer Carro",
+        "historia_resumen": "El motor de mayor crecimiento actual."
+      },
+      "metadata": {
+        "fecha_registro": "2026-01-31",
+        "ultima_actualizacion": "2026-01-31",
+        "autor": "Sumiplus S.A.S."
+      }
+    },
+    {
+      "id": "ENG-TOY-KD-GD-01",
+      "nombre_serie": "Toyota KD/GD Series (El Patrón)",
+      "codigo_motor": "2KD / 1GD",
+      "fabricante_original": "Toyota",
+      "pais_origen": "Japón",
+      "especificaciones": {
+        "cilindrada_cc": 2494,
+        "configuracion_cilindros": "4 en línea Turbo Diesel",
+        "sistema_valvulas": "DOHC Common Rail",
+        "material_bloque": "Hierro Fundido",
+        "tipo_distribucion": "Correa / Cadena",
+        "diametro_carrera": "92.0 mm x 93.8 mm",
+        "relacion_compresion": "18.5:1 / 15.6:1"
+      },
+      "componentes_maestros": {
+        "bomba_agua_referencia": "16100-09260",
+        "bomba_agua_agujeros": 0,
+        "bomba_aceite_intercambiable": true,
+        "kit_tiempo_compatible": ["Hilux", "Fortuner", "Prado"],
+        "marcas_oem_recomendadas": ["Aisin", "Toyota Genuine"]
+      },
+      "contexto_mercado": {
+        "marcas_aplicables": ["Toyota"],
+        "modelos_colombia": ["Hilux", "Fortuner"],
+        "estimado_unidades_colombia": "+180.000",
+        "segmento_dominante": "Trabajo Pesado",
+        "historia_resumen": "El rey del Diesel y repuestos de alto valor."
+      },
+      "metadata": {
+        "fecha_registro": "2026-01-31",
+        "ultima_actualizacion": "2026-01-31",
+        "autor": "Sumiplus S.A.S."
+      }
+    },
+    {
+      "id": "ENG-ISU-4J-SERIES-01",
+      "nombre_serie": "Isuzu 4J Series (La Carga)",
+      "codigo_motor": "4JB1 / 4JJ1",
+      "fabricante_original": "Isuzu",
+      "pais_origen": "Japón",
+      "especificaciones": {
+        "cilindrada_cc": 2999,
+        "configuracion_cilindros": "4 en línea Diesel",
+        "sistema_valvulas": "OHV / DOHC",
+        "material_bloque": "Hierro Fundido",
+        "tipo_distribucion": "Piñones",
+        "diametro_carrera": "95.4 mm x 104.9 mm",
+        "relacion_compresion": "17.5:1"
+      },
+      "componentes_maestros": {
+        "bomba_agua_referencia": "8-97333-361-0",
+        "bomba_agua_agujeros": 0,
+        "bomba_aceite_intercambiable": true,
+        "kit_tiempo_compatible": ["NHR", "NKR", "D-Max"],
+        "marcas_oem_recomendadas": ["Isuzu Genuine", "TBK"]
+      },
+      "contexto_mercado": {
+        "marcas_aplicables": ["Chevrolet", "Isuzu"],
+        "modelos_colombia": ["NHR", "NKR", "D-Max"],
+        "estimado_unidades_colombia": "+150.000",
+        "segmento_dominante": "Carga Urbana",
+        "historia_resumen": "Mueve los alimentos de Colombia."
+      },
+      "metadata": {
+        "fecha_registro": "2026-01-31",
+        "ultima_actualizacion": "2026-01-31",
+        "autor": "Sumiplus S.A.S."
+      }
+    },
+    {
+      "id": "ENG-NIS-YD-01",
+      "nombre_serie": "Nissan YD Series (La Frontera)",
+      "codigo_motor": "YD25DDTi",
+      "fabricante_original": "Nissan",
+      "pais_origen": "Japón",
+      "especificaciones": {
+        "cilindrada_cc": 2488,
+        "configuracion_cilindros": "4 en línea Turbo Diesel",
+        "sistema_valvulas": "DOHC 16 Válvulas",
+        "material_bloque": "Hierro Fundido",
+        "tipo_distribucion": "Cadena Doble",
+        "diametro_carrera": "89.0 mm x 100.0 mm",
+        "relacion_compresion": "16.5:1"
+      },
+      "componentes_maestros": {
+        "bomba_agua_referencia": "21010-VK525",
+        "bomba_agua_agujeros": 0,
+        "bomba_aceite_intercambiable": true,
+        "kit_tiempo_compatible": ["Frontier", "Navara"],
+        "marcas_oem_recomendadas": ["Nissan OEM", "GMB"]
+      },
+      "contexto_mercado": {
+        "marcas_aplicables": ["Nissan"],
+        "modelos_colombia": ["Frontier", "Navara"],
+        "estimado_unidades_colombia": "+100.000",
+        "segmento_dominante": "Trabajo Duro",
+        "historia_resumen": "Rival de Hilux en el campo."
+      },
+      "metadata": {
+        "fecha_registro": "2026-01-31",
+        "ultima_actualizacion": "2026-01-31",
+        "autor": "Sumiplus S.A.S."
+      }
+    },
+    {
+      "id": "ENG-MAZ-SKYACTIV-G-01",
+      "nombre_serie": "Mazda SkyActiv-G (La Joya)",
+      "codigo_motor": "PE-VPS",
+      "fabricante_original": "Mazda",
+      "pais_origen": "Japón",
+      "especificaciones": {
+        "cilindrada_cc": 1998,
+        "configuracion_cilindros": "4 en línea",
+        "sistema_valvulas": "DOHC 16 Válvulas",
+        "material_bloque": "Aluminio",
+        "tipo_distribucion": "Cadena de Distribución",
+        "diametro_carrera": "83.5 mm x 91.2 mm",
+        "relacion_compresion": "13.0:1"
+      },
+      "componentes_maestros": {
+        "bomba_agua_referencia": "PE01-15-010B",
+        "bomba_agua_agujeros": 0,
+        "bomba_aceite_intercambiable": false,
+        "kit_tiempo_compatible": ["Mazda 3", "CX-5", "CX-30"],
+        "marcas_oem_recomendadas": ["Mazda Genuine", "Aisin"]
+      },
+      "contexto_mercado": {
+        "marcas_aplicables": ["Mazda"],
+        "modelos_colombia": ["Mazda 3", "CX-5"],
+        "estimado_unidades_colombia": "+250.000",
+        "segmento_dominante": "Clase Media-Alta",
+        "historia_resumen": "Alta demanda de repuestos originales caros."
+      },
+      "metadata": {
+        "fecha_registro": "2026-01-31",
+        "ultima_actualizacion": "2026-01-31",
+        "autor": "Sumiplus S.A.S."
+      }
+    },
+    {
+      "id": "ENG-CHEV-ECOTEC-01",
+      "nombre_serie": "Chevrolet Ecotec (El SUV Urbano)",
+      "codigo_motor": "F18D4",
+      "fabricante_original": "GM",
+      "pais_origen": "Corea del Sur",
+      "especificaciones": {
+        "cilindrada_cc": 1796,
+        "configuracion_cilindros": "4 en línea",
+        "sistema_valvulas": "DOHC 16 Válvulas",
+        "material_bloque": "Hierro Fundido",
+        "tipo_distribucion": "Correa Dentada",
+        "diametro_carrera": "80.5 mm x 88.2 mm",
+        "relacion_compresion": "10.5:1"
+      },
+      "componentes_maestros": {
+        "bomba_agua_referencia": "24405895",
+        "bomba_agua_agujeros": 0,
+        "bomba_aceite_intercambiable": false,
+        "kit_tiempo_compatible": ["Tracker", "Cruze"],
+        "marcas_oem_recomendadas": ["ACDelco", "Ina"]
+      },
+      "contexto_mercado": {
+        "marcas_aplicables": ["Chevrolet"],
+        "modelos_colombia": ["Tracker", "Cruze"],
+        "estimado_unidades_colombia": "+150.000",
+        "segmento_dominante": "Familia",
+        "historia_resumen": "Fallas críticas de refrigeración generan ventas constantes."
+      },
+      "metadata": {
+        "fecha_registro": "2026-01-31",
+        "ultima_actualizacion": "2026-01-31",
+        "autor": "Sumiplus S.A.S."
+      }
+    },
+    {
+      "id": "ENG-VW-EA111-01",
+      "nombre_serie": "Volkswagen EA111 (El Torque)",
+      "codigo_motor": "CFZA",
+      "fabricante_original": "VW",
+      "pais_origen": "Brasil",
+      "especificaciones": {
+        "cilindrada_cc": 1598,
+        "configuracion_cilindros": "4 en línea",
+        "sistema_valvulas": "SOHC 8 Válvulas",
+        "material_bloque": "Hierro Fundido",
+        "tipo_distribucion": "Correa Dentada",
+        "diametro_carrera": "76.5 mm x 86.9 mm",
+        "relacion_compresion": "10.1:1"
+      },
+      "componentes_maestros": {
+        "bomba_agua_referencia": "030121008C",
+        "bomba_agua_agujeros": 0,
+        "bomba_aceite_intercambiable": true,
+        "kit_tiempo_compatible": ["Gol", "Voyage"],
+        "marcas_oem_recomendadas": ["VW Original", "Ina"]
+      },
+      "contexto_mercado": {
+        "marcas_aplicables": ["Volkswagen"],
+        "modelos_colombia": ["Gol", "Voyage"],
+        "estimado_unidades_colombia": "+120.000",
+        "segmento_dominante": "Particular",
+        "historia_resumen": "El único rival real del Sandero."
+      },
+      "metadata": {
+        "fecha_registro": "2026-01-31",
+        "ultima_actualizacion": "2026-01-31",
+        "autor": "Sumiplus S.A.S."
+      }
+    },
+    {
+      "id": "ENG-HYU-EPSILON-01",
+      "nombre_serie": "Hyundai Epsilon (El Zapatico)",
+      "codigo_motor": "G4HA",
+      "fabricante_original": "Hyundai",
+      "pais_origen": "Corea del Sur",
+      "especificaciones": {
+        "cilindrada_cc": 999,
+        "configuracion_cilindros": "4 en línea",
+        "sistema_valvulas": "SOHC 12 Válvulas",
+        "material_bloque": "Hierro Fundido",
+        "tipo_distribucion": "Correa Dentada",
+        "diametro_carrera": "66.0 mm x 73.0 mm",
+        "relacion_compresion": "9.7:1"
+      },
+      "componentes_maestros": {
+        "bomba_agua_referencia": "25100-02566",
+        "bomba_agua_agujeros": 0,
+        "bomba_aceite_intercambiable": true,
+        "kit_tiempo_compatible": ["Atos", "Santro", "Picanto Ion"],
+        "marcas_oem_recomendadas": ["Mando", "GMB"]
+      },
+      "contexto_mercado": {
+        "marcas_aplicables": ["Hyundai", "Kia"],
+        "modelos_colombia": ["Atos", "Picanto"],
+        "estimado_unidades_colombia": "+250.000",
+        "segmento_dominante": "Taxi Pequeño",
+        "historia_resumen": "Rey del taxi urbano antiguo."
+      },
+      "metadata": {
+        "fecha_registro": "2026-01-31",
+        "ultima_actualizacion": "2026-01-31",
+        "autor": "Sumiplus S.A.S."
+      }
+    },
+    {
+      "id": "ENG-OPEL-FAM1-01",
+      "nombre_serie": "Chevrolet/Opel Family 1 (El Corsa)",
+      "codigo_motor": "C14SE",
+      "fabricante_original": "Opel",
+      "pais_origen": "Alemania / Brasil",
+      "especificaciones": {
+        "cilindrada_cc": 1389,
+        "configuracion_cilindros": "4 en línea",
+        "sistema_valvulas": "SOHC 8 Válvulas",
+        "material_bloque": "Hierro Fundido",
+        "tipo_distribucion": "Correa Dentada",
+        "diametro_carrera": "77.6 mm x 73.4 mm",
+        "relacion_compresion": "9.4:1"
+      },
+      "componentes_maestros": {
+        "bomba_agua_referencia": "24409355",
+        "bomba_agua_agujeros": 0,
+        "bomba_aceite_intercambiable": true,
+        "kit_tiempo_compatible": ["Corsa", "Chevy Taxi"],
+        "marcas_oem_recomendadas": ["ACDelco", "GM"]
+      },
+      "contexto_mercado": {
+        "marcas_aplicables": ["Chevrolet"],
+        "modelos_colombia": ["Corsa", "Chevy Taxi"],
+        "estimado_unidades_colombia": "+300.000",
+        "segmento_dominante": "Taxi Económico",
+        "historia_resumen": "El motor de los 90/2000. Simple y barato."
+      },
+      "metadata": {
+        "fecha_registro": "2026-01-31",
+        "ultima_actualizacion": "2026-01-31",
+        "autor": "Sumiplus S.A.S."
+      }
+    },
+    {
+      "id": "ENG-MAZ-BSERIES-01",
+      "nombre_serie": "Mazda B-Series (El Japonés)",
+      "codigo_motor": "B3 / B5",
+      "fabricante_original": "Mazda",
+      "pais_origen": "Japón",
+      "especificaciones": {
+        "cilindrada_cc": 1324,
+        "configuracion_cilindros": "4 en línea",
+        "sistema_valvulas": "SOHC",
+        "material_bloque": "Hierro Fundido",
+        "tipo_distribucion": "Correa Dentada",
+        "diametro_carrera": "71.0 mm x 83.6 mm",
+        "relacion_compresion": "9.4:1"
+      },
+      "componentes_maestros": {
+        "bomba_agua_referencia": "B630-15-010",
+        "bomba_agua_agujeros": 0,
+        "bomba_aceite_intercambiable": true,
+        "kit_tiempo_compatible": ["Mazda 323", "Allegro"],
+        "marcas_oem_recomendadas": ["Mazda Genuine", "NPW"]
+      },
+      "contexto_mercado": {
+        "marcas_aplicables": ["Mazda"],
+        "modelos_colombia": ["323", "Allegro"],
+        "estimado_unidades_colombia": "+200.000",
+        "segmento_dominante": "Clásico",
+        "historia_resumen": "Trajo la calidad japonesa al país."
+      },
+      "metadata": {
+        "fecha_registro": "2026-01-31",
+        "ultima_actualizacion": "2026-01-31",
+        "autor": "Sumiplus S.A.S."
+      }
+    },
+    {
+      "id": "ENG-REN-CLEON-01",
+      "nombre_serie": "Renault Cleon-Fonte (El Histórico)",
+      "codigo_motor": "C1J",
+      "fabricante_original": "Renault",
+      "pais_origen": "Francia",
+      "especificaciones": {
+        "cilindrada_cc": 1300,
+        "configuracion_cilindros": "4 en línea",
+        "sistema_valvulas": "OHV",
+        "material_bloque": "Hierro (Camisas)",
+        "tipo_distribucion": "Cadena de Distribución",
+        "diametro_carrera": "76.0 mm x 77.0 mm",
+        "relacion_compresion": "8.5:1"
+      },
+      "componentes_maestros": {
+        "bomba_agua_referencia": "7701466657",
+        "bomba_agua_agujeros": 0,
+        "bomba_aceite_intercambiable": true,
+        "kit_tiempo_compatible": ["R9", "Twingo 8v"],
+        "marcas_oem_recomendadas": ["Renault", "Dolz"]
+      },
+      "contexto_mercado": {
+        "marcas_aplicables": ["Renault"],
+        "modelos_colombia": ["R9", "Twingo"],
+        "estimado_unidades_colombia": "+600.000",
+        "segmento_dominante": "Económico",
+        "historia_resumen": "El motor de camisas húmedas que nunca muere."
+      },
+      "metadata": {
+        "fecha_registro": "2026-01-31",
+        "ultima_actualizacion": "2026-01-31",
+        "autor": "Sumiplus S.A.S."
+      }
+    }
+  ]
