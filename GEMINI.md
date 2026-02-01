@@ -35,38 +35,34 @@ Finalización: Incluir siempre un comentario que indique el "fin del componente 
 
 Espaciado: Mantener 5 líneas de separación antes del comentario de cierre de bloque.
 
-### 5. Arquitectura de Lectura de Datos (Firestore)
-Nuestra aplicación implementa un sistema de lectura de datos dual, robusto y altamente optimizado, compuesto por dos servicios universales que trabajan en conjunto para alimentar los componentes de manera eficiente y escalable.
+### 5. Arquitectura de Acceso a Datos (Firestore)
+Nuestra aplicación implementa un sistema de acceso a datos de Firestore robusto y altamente optimizado, compuesto por tres servicios universales que cubren todas las necesidades de la aplicación.
 
 **A. `ReadService` (Lecturas por Lotes y Paginadas)**
 
-*   **Propósito:** Es el servicio principal para obtener colecciones de datos "bajo demanda". Utiliza la función `getDocs` de Firestore para realizar lecturas de un solo disparo (one-shot).
-*   **Funcionamiento:** Su método `obtenerDocumentos()` es inteligente y gestiona el estado internamente mediante Signals. Se encarga automáticamente de la paginación, guardando el último documento visto para saber desde dónde continuar la siguiente carga.
-*   **Caso de Uso Principal:** Poblar listas y tablas de datos (ej: la lista de vehículos en el marketplace, historiales de mantenimiento).
-*   **Ventajas:**
-    *   **Eficiencia de Costes:** Minimiza drásticamente el número de lecturas de Firestore. Solo se lee lo que el usuario pide ver.
-    *   **Rendimiento:** Cargas iniciales rápidas y controladas.
-    *   **Simplicidad en Componentes:** Los componentes solo necesitan llamar a un método para cargar más datos; el servicio gestiona toda la complejidad de la paginación.
+*   **Propósito:** Es el servicio para obtener colecciones de datos "bajo demanda" (`pull`). Utiliza `getDocs` de Firestore para realizar lecturas de un solo disparo.
+*   **Funcionamiento:** Su método `obtenerDocumentos()` gestiona internamente el estado (la paginación) mediante Signals.
+*   **Caso de Uso:** Poblar listas y tablas (ej: lista de vehículos, historiales).
+*   **Ventaja Principal:** Máxima eficiencia de costes al leer solo los datos necesarios.
 
 **B. `ReadRealTimeService` (Suscripciones en Tiempo Real)**
 
-*   **Propósito:** Proporciona flujos de datos "vivos" para documentos o consultas específicas. Utiliza la función `onSnapshot` de Firestore para establecer una conexión persistente.
-*   **Funcionamiento:** Sus métodos (`escucharDocumentoEnTiempoReal`, `escucharColeccionEnTiempoReal`) devuelven un `Observable`. Este `Observable` emite nuevos datos cada vez que hay un cambio en el backend.
-*   **Uso Obligatorio:** Para consumir los datos de forma segura y evitar fugas de memoria, **se debe usar siempre el pipe `async`** en la plantilla del componente.
-*   **Caso de Uso Principal:** Ver detalles de un elemento específico que necesita reflejar cambios al instante (ej: el precio o estado de un vehículo, un chat, notificaciones).
-*   **Ventajas:**
-    *   **Experiencia de Usuario Superior:** La UI reacciona instantáneamente a los cambios en los datos sin necesidad de recargar la página.
-    *   **Precisión Quirúrgica:** Diseñado para suscribirse a un volumen muy pequeño de datos (idealmente un solo documento), lo que lo mantiene optimizado en costes.
+*   **Propósito:** Proporciona flujos de datos "vivos" (`push`) para documentos o consultas específicas. Utiliza `onSnapshot` de Firestore.
+*   **Funcionamiento:** Sus métodos devuelven un `Observable` que emite datos con cada cambio. **Debe** consumirse con el pipe `async` en la plantilla.
+*   **Caso de Uso:** Vistas de detalle que deben reflejar cambios al instante (ej: el precio de un vehículo).
+*   **Ventaja Principal:** Experiencia de usuario dinámica y reactiva.
 
-**Colaboración: El Patrón Óptimo "Lista-Detalle"**
+**Colaboración `Read` y `ReadRealTime`: El Patrón Óptimo "Lista-Detalle"**
 
-La combinación de ambos servicios es la clave para una aplicación de alto rendimiento.
+1.  La lista de vehículos se carga usando `ReadService` (bajo coste).
+2.  Al hacer clic en un vehículo, la vista de detalle usa `ReadRealTimeService` para suscribirse únicamente a ese documento (reactividad precisa).
 
-**Ejemplo:** En el marketplace:
-1.  **La lista de vehículos** se carga usando `ReadService` para traer los datos en lotes paginados (ej: de 20 en 20).
-2.  Cuando el usuario **hace clic en un vehículo**, el componente de detalle usa `ReadRealTimeService` para suscribirse **únicamente a ese documento**.
+**C. `WriteService` (Operaciones de Escritura)**
 
-Este patrón garantiza un bajo coste de lecturas para las listas grandes y, al mismo tiempo, ofrece la experiencia mágica de las actualizaciones en tiempo real para los datos que el usuario está viendo activamente.
+*   **Propósito:** Centraliza todas las operaciones de modificación de datos: Crear, Actualizar y Eliminar (CUD).
+*   **Funcionamiento:** Proporciona métodos asíncronos y directos para cada operación (`crearDocumento`, `actualizarDocumento`, `eliminarDocumento`, etc.). Encapsula toda la lógica de Firestore.
+*   **Caso de Uso:** Se utiliza en cualquier parte de la aplicación donde un usuario necesite guardar, modificar o borrar información (ej: guardar un nuevo mantenimiento, poner un vehículo en venta, eliminar un repuesto de una cotización).
+*   **Ventaja Principal:** Mantiene los componentes limpios y agnósticos a la base de datos. Centraliza la lógica de escritura, facilitando el mantenimiento y la consistencia del código.
 
 ### Flujo de Datos en ElefantApp
 Registro Técnico: El usuario vincula su carro a un motor_id para obtener su ficha técnica.

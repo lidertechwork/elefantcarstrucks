@@ -1,22 +1,9 @@
 import { inject, Injectable } from '@angular/core';
-import { 
-  collection, 
-  doc,
-  addDoc,
-  setDoc,
-  updateDoc,
-  deleteDoc,
-  DocumentData
-} from 'firebase/firestore';
+import {   collection,   doc,  addDoc,  setDoc,  updateDoc,  deleteDoc,  DocumentData } from 'firebase/firestore';
 
 import { InstanciaFirebase } from './instancia';
 
-/**
- * @description
- * Servicio universal para todas las operaciones de escritura en Firestore (Crear, Actualizar, Eliminar).
- * Encapsula la lógica de Firestore para mantener los componentes limpios y centrados en la lógica de negocio.
- * Todos los métodos son asíncronos y devuelven Promesas.
- */
+
 @Injectable({ providedIn: 'root' })
 export class WriteService {
 
