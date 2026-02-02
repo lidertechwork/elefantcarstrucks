@@ -1,667 +1,2720 @@
 [
-    {
-      "id": "ENG-HYU-ALPHA-01",
-      "nombre_serie": "Hyundai Alpha Series (El Inmortal)",
-      "codigo_motor": "G4EK / G4EB",
-      "fabricante_original": "Hyundai Motor Company",
-      "pais_origen": "Corea del Sur",
-      "especificaciones": {
-        "cilindrada_cc": 1495,
-        "configuracion_cilindros": "4 en línea",
-        "sistema_valvulas": "SOHC 12 Válvulas",
-        "material_bloque": "Hierro Fundido",
-        "tipo_distribucion": "Correa Dentada",
-        "diametro_carrera": "75.5 mm x 83.5 mm",
-        "relacion_compresion": "10.0:1"
+  {
+    "id": "ENG-HYU-ALPHA-01",
+    "codigo": "G4EK / G4EB",
+    "valvulas": "SOHC 12 Válvulas",
+    "fabricante": "Hyundai Motor Company",
+    "presion_psi": 160,
+    "nombre_comercial": "Hyundai Alpha II 1.5L",
+    "cilindrada_cc": 1495,
+    "tecnologia_inyeccion": "MPI (Inyección Multipunto)",
+    "orden_encendido": "1-3-4-2",
+    "relacion_compresion": "10.0:1",
+    "tipo_distribucion": "CORREA",
+    "es_interferencia": true,
+    "aceite_capacidad_lts": 3.3,
+    "aceite_viscosidad": "10W-30",
+    "filtro_aceite_oem": "26300-35503",
+    "filtro_aire_oem": "28113-22600",
+    "filtro_gasolina_oem": "31112-25000",
+    "torque_culata_lbft": 55,
+    "brecha_bujia_pulg": 0.044,
+    "notas_taller": [
+      "⚠️ BOMBA AGUA: Verificar si la polea es lisa y tiene 4 agujeros. No confundir con la del motor 1.6 DOHC.",
+      "CORREA: Se recomienda cambiar el retenedor del cigüeñal y de levas con cada cambio de correa (se tuestan).",
+      "RELENTÍ: Si oscila, limpiar la válvula IAC; suele llenarse de hollín excesivo en taxis."
+    ],
+    "alimentacion": [
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "INYECTOR",
+        "sistema_imagen": "assets/img/systems/fuel_system_alpha.png",
+        "repuesto_tipo": "Inyector de Combustible (Verde/Negro)",
+        "repuesto_oem": "35310-22600",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "INY-HYU-001",
+        "repuesto_imagen": "assets/img/parts/inyector_g4ek.png",
+        "en_existencia": true
       },
-      "componentes_maestros": {
-        "bomba_agua_referencia": "25100-22650",
-        "bomba_agua_agujeros": 4,
-        "bomba_aceite_intercambiable": true,
-        "kit_tiempo_compatible": ["Verna", "Gyro", "Stylus", "Brisa"],
-        "marcas_oem_recomendadas": ["Mando", "GMB", "Dongil"]
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "BOMBA_GASOLINA",
+        "sistema_imagen": "assets/img/systems/fuel_system_alpha.png",
+        "repuesto_tipo": "Pila Bomba Gasolina (Universal Hyundai)",
+        "repuesto_oem": "31111-25000",
+        "repuesto_durabilidad": "80,000 km",
+        "numero_parte": "BOM-GAS-HYU-001",
+        "repuesto_imagen": "assets/img/parts/pila_gasolina_hyundai.png",
+        "en_existencia": true
       },
-      "contexto_mercado": {
-        "marcas_aplicables": ["Hyundai", "Kia", "Dodge"],
-        "modelos_colombia": ["Accent Verna/Gyro", "Rio Stylus", "Getz 1.3"],
-        "estimado_unidades_colombia": "+350.000",
-        "segmento_dominante": "Taxi Viejo Guardia",
-        "historia_resumen": "La base instalada más grande de repuestos económicos."
-      },
-      "metadata": {
-        "fecha_registro": "2026-01-31",
-        "ultima_actualizacion": "2026-01-31",
-        "autor": "Lidertech"
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "IAC",
+        "sistema_imagen": "assets/img/systems/fuel_system_alpha.png",
+        "repuesto_tipo": "Válvula IAC (Control Marcha Mínima)",
+        "repuesto_oem": "35150-22600",
+        "repuesto_durabilidad": "60,000 km",
+        "numero_parte": "IAC-HYU-001",
+        "repuesto_imagen": "assets/img/parts/iac_g4ek.png",
+        "en_existencia": true
       }
-    },
-    {
-      "id": "ENG-REN-KTYPE-01",
-      "nombre_serie": "Renault K-Type (El Rey de la Montaña)",
-      "codigo_motor": "K7M (8v) / K4M (16v)",
-      "fabricante_original": "Renault",
-      "pais_origen": "Francia / Colombia",
-      "especificaciones": {
-        "cilindrada_cc": 1598,
-        "configuracion_cilindros": "4 en línea",
-        "sistema_valvulas": "SOHC 8V / DOHC 16V",
-        "material_bloque": "Hierro Fundido",
-        "tipo_distribucion": "Correa Dentada",
-        "diametro_carrera": "79.5 mm x 80.5 mm",
-        "relacion_compresion": "9.7:1"
+    ],
+    "distribucion": [
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "CORREA_DENTADA",
+        "sistema_imagen": "assets/img/systems/timing_system_alpha.png",
+        "repuesto_tipo": "Correa de Tiempo (92 Dientes)",
+        "repuesto_oem": "24312-22613",
+        "repuesto_durabilidad": "60,000 km",
+        "numero_parte": "COR-TIE-HYU-001",
+        "repuesto_imagen": "assets/img/parts/correa_92d.png",
+        "en_existencia": true
       },
-      "componentes_maestros": {
-        "bomba_agua_referencia": "7701478018",
-        "bomba_agua_agujeros": 0,
-        "bomba_aceite_intercambiable": false,
-        "kit_tiempo_compatible": ["Logan", "Sandero", "Clio", "Symbol"],
-        "marcas_oem_recomendadas": ["Renault Original", "Gates", "Valeo"]
-      },
-      "contexto_mercado": {
-        "marcas_aplicables": ["Renault", "Nissan"],
-        "modelos_colombia": ["Logan I/II", "Sandero I/II", "Stepway"],
-        "estimado_unidades_colombia": "+550.000",
-        "segmento_dominante": "Familia Clase Media",
-        "historia_resumen": "El motor de la familia colombiana. Alta rotación de correas."
-      },
-      "metadata": {
-        "fecha_registro": "2026-01-31",
-        "ultima_actualizacion": "2026-01-31",
-        "autor": "Sumiplus S.A.S."
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "TENSOR",
+        "sistema_imagen": "assets/img/systems/timing_system_alpha.png",
+        "repuesto_tipo": "Tensor Correa de Tiempo",
+        "repuesto_oem": "24410-26000",
+        "repuesto_durabilidad": "60,000 km",
+        "numero_parte": "TEN-COR-HYU-001",
+        "repuesto_imagen": "assets/img/parts/tensor_alpha.png",
+        "en_existencia": true
       }
-    },
-    {
-      "id": "ENG-CHEV-ETEC2-01",
-      "nombre_serie": "Chevrolet E-TEC II (El Consumo Masivo)",
-      "codigo_motor": "F16D3",
-      "fabricante_original": "GM Daewoo",
-      "pais_origen": "Corea del Sur",
-      "especificaciones": {
-        "cilindrada_cc": 1598,
-        "configuracion_cilindros": "4 en línea",
-        "sistema_valvulas": "DOHC 16 Válvulas",
-        "material_bloque": "Hierro Fundido",
-        "tipo_distribucion": "Correa Dentada",
-        "diametro_carrera": "79.0 mm x 81.5 mm",
-        "relacion_compresion": "9.5:1"
+    ],
+    "encendido": [
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BUJIA",
+        "sistema_imagen": "assets/img/systems/ignition_system_alpha.png",
+        "repuesto_tipo": "Bujía Resistiva (NGK BKR5ES-11)",
+        "repuesto_oem": "18814-11051",
+        "repuesto_durabilidad": "30,000 km",
+        "numero_parte": "BUJ-HYU-001",
+        "repuesto_imagen": "assets/img/parts/bujia_ngk.png",
+        "en_existencia": true
       },
-      "componentes_maestros": {
-        "bomba_agua_referencia": "96352650",
-        "bomba_agua_agujeros": 3,
-        "bomba_aceite_intercambiable": true,
-        "kit_tiempo_compatible": ["Aveo 1.6", "Optra 1.4", "Nubira"],
-        "marcas_oem_recomendadas": ["ACDelco", "Gates", "Ichiban"]
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "CABLE_ALTA",
+        "sistema_imagen": "assets/img/systems/ignition_system_alpha.png",
+        "repuesto_tipo": "Juego Cables de Alta (Silicón 7mm)",
+        "repuesto_oem": "27501-22B00",
+        "repuesto_durabilidad": "50,000 km",
+        "numero_parte": "CAB-ALT-HYU-001",
+        "repuesto_imagen": "assets/img/parts/cables_alta_accent.png",
+        "en_existencia": true
       },
-      "contexto_mercado": {
-        "marcas_aplicables": ["Chevrolet"],
-        "modelos_colombia": ["Aveo Family", "Aveo GTI", "Optra"],
-        "estimado_unidades_colombia": "+400.000",
-        "segmento_dominante": "Usados Económicos",
-        "historia_resumen": "Repuestos muy baratos y de rotación constante."
-      },
-      "metadata": {
-        "fecha_registro": "2026-01-31",
-        "ultima_actualizacion": "2026-01-31",
-        "autor": "Sumiplus S.A.S."
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BOBINA",
+        "sistema_imagen": "assets/img/systems/ignition_system_alpha.png",
+        "repuesto_tipo": "Bobina de Encendido (Paquete)",
+        "repuesto_oem": "27301-22600",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "BOB-ENC-HYU-001",
+        "repuesto_imagen": "assets/img/parts/bobina_g4ek.png",
+        "en_existencia": false
       }
-    },
-    {
-      "id": "ENG-CHEV-STEC3-01",
-      "nombre_serie": "Chevrolet S-TEC III (El Superventas)",
-      "codigo_motor": "L2B",
-      "fabricante_original": "SAIC-GM",
-      "pais_origen": "China",
-      "especificaciones": {
-        "cilindrada_cc": 1399,
-        "configuracion_cilindros": "4 en línea",
-        "sistema_valvulas": "DOHC 16 Válvulas",
-        "material_bloque": "Hierro Fundido",
-        "tipo_distribucion": "Cadena de Distribución",
-        "diametro_carrera": "69.7 mm x 82.0 mm",
-        "relacion_compresion": "10.2:1"
+    ],
+    "enfriamiento": [
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "BOMBA_AGUA",
+        "sistema_imagen": "assets/img/systems/cooling_system_alpha.png",
+        "repuesto_tipo": "Bomba de Agua (4 Huecos - Polea Lisa)",
+        "repuesto_oem": "25100-22650",
+        "repuesto_durabilidad": "80,000 km",
+        "numero_parte": "BOM-AGU-HYU-001",
+        "repuesto_imagen": "assets/img/parts/bomba_agua_alpha.png",
+        "en_existencia": true
       },
-      "componentes_maestros": {
-        "bomba_agua_referencia": "24510521",
-        "bomba_agua_agujeros": 0,
-        "bomba_aceite_intercambiable": false,
-        "kit_tiempo_compatible": ["Sail"],
-        "marcas_oem_recomendadas": ["ACDelco", "Continental"]
-      },
-      "contexto_mercado": {
-        "marcas_aplicables": ["Chevrolet"],
-        "modelos_colombia": ["Sail"],
-        "estimado_unidades_colombia": "+280.000",
-        "segmento_dominante": "Familia y Uber",
-        "historia_resumen": "Destronó al Aveo. Sufre de termostato y bobinas."
-      },
-      "metadata": {
-        "fecha_registro": "2026-01-31",
-        "ultima_actualizacion": "2026-01-31",
-        "autor": "Sumiplus S.A.S."
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "TERMOSTATO",
+        "sistema_imagen": "assets/img/systems/cooling_system_alpha.png",
+        "repuesto_tipo": "Termostato 82°C",
+        "repuesto_oem": "25500-23001",
+        "repuesto_durabilidad": "50,000 km",
+        "numero_parte": "TER-HYU-001",
+        "repuesto_imagen": "assets/img/parts/termostato_82.png",
+        "en_existencia": true
       }
-    },
-    {
-      "id": "ENG-KIA-GAMMA-01",
-      "nombre_serie": "Hyundai/Kia Gamma (El Taxi Moderno)",
-      "codigo_motor": "G4FA / G4FC",
-      "fabricante_original": "Hyundai Group",
-      "pais_origen": "Corea del Sur",
-      "especificaciones": {
-        "cilindrada_cc": 1396,
-        "configuracion_cilindros": "4 en línea",
-        "sistema_valvulas": "DOHC 16 Válvulas",
-        "material_bloque": "Aluminio",
-        "tipo_distribucion": "Cadena de Distribución",
-        "diametro_carrera": "77.0 mm x 74.9 mm",
-        "relacion_compresion": "10.5:1"
+    ],
+    "lubricacion": [
+      {
+        "sistema_nombre": "SISTEMA DE LUBRICACION",
+        "sistema_repuestos": "FILTRO_ACEITE",
+        "sistema_imagen": "assets/img/systems/lube_system_alpha.png",
+        "repuesto_tipo": "Filtro de Aceite (Rosca M20x1.5)",
+        "repuesto_oem": "26300-35503",
+        "repuesto_durabilidad": "5,000 km",
+        "numero_parte": "FIL-ACE-HYU-001",
+        "repuesto_imagen": "assets/img/parts/filtro_aceite_azul.png",
+        "en_existencia": true
       },
-      "componentes_maestros": {
-        "bomba_agua_referencia": "25100-2B000",
-        "bomba_agua_agujeros": 5,
-        "bomba_aceite_intercambiable": true,
-        "kit_tiempo_compatible": ["Rio Spice", "i25", "Cerato"],
-        "marcas_oem_recomendadas": ["Mobis", "Mando", "GMB"]
-      },
-      "contexto_mercado": {
-        "marcas_aplicables": ["Kia", "Hyundai"],
-        "modelos_colombia": ["Rio Taxi", "i25"],
-        "estimado_unidades_colombia": "+300.000",
-        "segmento_dominante": "Servicio Público",
-        "historia_resumen": "El estándar actual del taxismo."
-      },
-      "metadata": {
-        "fecha_registro": "2026-01-31",
-        "ultima_actualizacion": "2026-01-31",
-        "autor": "Sumiplus S.A.S."
+      {
+        "sistema_nombre": "SISTEMA DE LUBRICACION",
+        "sistema_repuestos": "PERA_ACEITE",
+        "sistema_imagen": "assets/img/systems/lube_system_alpha.png",
+        "repuesto_tipo": "Sensor Presión de Aceite (Pera)",
+        "repuesto_oem": "94750-21030",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "SEN-PRE-HYU-001",
+        "repuesto_imagen": "assets/img/parts/pera_aceite.png",
+        "en_existencia": true
       }
-    },
-    {
-      "id": "ENG-CHEV-STEC2-01",
-      "nombre_serie": "Chevrolet S-TEC II (El Spark)",
-      "codigo_motor": "B12D1",
-      "fabricante_original": "GM Dat",
-      "pais_origen": "Corea del Sur",
-      "especificaciones": {
-        "cilindrada_cc": 1206,
-        "configuracion_cilindros": "4 en línea",
-        "sistema_valvulas": "DOHC 16 Válvulas",
-        "material_bloque": "Hierro Fundido",
-        "tipo_distribucion": "Cadena de Distribución",
-        "diametro_carrera": "69.7 mm x 79.0 mm",
-        "relacion_compresion": "9.8:1"
+    ]
+  },
+  {
+    "id": "ENG-REN-H5H-01",
+    "codigo": "H5H / M282",
+    "valvulas": "DOHC 16 Válvulas VVT",
+    "fabricante": "Renault-Nissan-Mitsubishi / Daimler",
+    "presion_psi": 165,
+    "nombre_comercial": "1.3 TCe / Turbo 160",
+    "cilindrada_cc": 1332,
+    "tecnologia_inyeccion": "GDI (Inyección Directa de Gasolina)",
+    "orden_encendido": "1-3-4-2",
+    "relacion_compresion": "10.6:1",
+    "tipo_distribucion": "CADENA",
+    "es_interferencia": true,
+    "aceite_capacidad_lts": 5.5,
+    "aceite_viscosidad": "5W-30 / 0W-20 (Norma RN17 / MB 229.51)",
+    "filtro_aceite_oem": "15209-5084R",
+    "filtro_aire_oem": "16546-4BA1B",
+    "filtro_gasolina_oem": "N/A (Integrado en Tanque)",
+    "torque_culata_lbft": 60,
+    "brecha_bujia_pulg": 0.028,
+    "notas_taller": [
+  "⚠️ ACEITE: Estrictamente 5W-30 o 0W-20 con norma RN17 o MB 229.51. Aceite incorrecto daña el turbo y la cadena.",
+  "INYECTORES: Son de inyección directa. Requieren limpieza con ultrasonido especializado, no barrido simple.",
+  "TERMOSTATO: La caja es electrónica, si falla el sensor, se debe cambiar la pieza completa."
+],
+    "alimentacion": [
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "INYECTOR",
+        "sistema_imagen": "assets/img/systems/fuel_system_h5h.png",
+        "repuesto_tipo": "Inyector GDI (Alta Presión)",
+        "repuesto_oem": "16600-1525R",
+        "repuesto_durabilidad": "120,000 km",
+        "numero_parte": "INY-REN-H5H-001",
+        "repuesto_imagen": "assets/img/parts/inyector_tce.png",
+        "en_existencia": true
       },
-      "componentes_maestros": {
-        "bomba_agua_referencia": "25192985",
-        "bomba_agua_agujeros": 0,
-        "bomba_aceite_intercambiable": false,
-        "kit_tiempo_compatible": ["Spark GT", "Beat"],
-        "marcas_oem_recomendadas": ["ACDelco", "GM Original"]
-      },
-      "contexto_mercado": {
-        "marcas_aplicables": ["Chevrolet"],
-        "modelos_colombia": ["Spark GT", "Beat"],
-        "estimado_unidades_colombia": "+450.000",
-        "segmento_dominante": "Universitarios",
-        "historia_resumen": "Líder de los compactos usados."
-      },
-      "metadata": {
-        "fecha_registro": "2026-01-31",
-        "ultima_actualizacion": "2026-01-31",
-        "autor": "Sumiplus S.A.S."
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "BOMBA_GASOLINA",
+        "sistema_imagen": "assets/img/systems/fuel_system_h5h.png",
+        "repuesto_tipo": "Bomba de Alta Presión (En Culata)",
+        "repuesto_oem": "16630-5267R",
+        "repuesto_durabilidad": "150,000 km",
+        "numero_parte": "BOM-ALT-REN-001",
+        "repuesto_imagen": "assets/img/parts/bomba_alta_tce.png",
+        "en_existencia": false
       }
-    },
-    {
-      "id": "ENG-REN-H4M-01",
-      "nombre_serie": "Renault-Nissan H-Type (La Alianza)",
-      "codigo_motor": "H4M / HR16DE",
-      "fabricante_original": "Renault-Nissan",
-      "pais_origen": "Japón / Brasil",
-      "especificaciones": {
-        "cilindrada_cc": 1598,
-        "configuracion_cilindros": "4 en línea",
-        "sistema_valvulas": "DOHC 16 Válvulas",
-        "material_bloque": "Aluminio",
-        "tipo_distribucion": "Cadena de Distribución",
-        "diametro_carrera": "78.0 mm x 83.6 mm",
-        "relacion_compresion": "10.7:1"
+    ],
+    "distribucion": [
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "CADENA_TIEMPO",
+        "sistema_imagen": "assets/img/systems/timing_system_h5h.png",
+        "repuesto_tipo": "Kit Cadena Distribución (Completo)",
+        "repuesto_oem": "130C1-2345R",
+        "repuesto_durabilidad": "200,000 km",
+        "numero_parte": "KIT-CAD-REN-001",
+        "repuesto_imagen": "assets/img/parts/cadena_h5h.png",
+        "en_existencia": true
       },
-      "componentes_maestros": {
-        "bomba_agua_referencia": "21010-00Q0K",
-        "bomba_agua_agujeros": 0,
-        "bomba_aceite_intercambiable": false,
-        "kit_tiempo_compatible": ["Duster", "Versa", "March", "Kicks"],
-        "marcas_oem_recomendadas": ["Nissan OEM", "Renault OEM"]
-      },
-      "contexto_mercado": {
-        "marcas_aplicables": ["Renault", "Nissan"],
-        "modelos_colombia": ["Duster II", "Logan II", "Versa"],
-        "estimado_unidades_colombia": "+250.000",
-        "segmento_dominante": "SUV y Sedán Moderno",
-        "historia_resumen": "El motor compartido moderno más importante."
-      },
-      "metadata": {
-        "fecha_registro": "2026-01-31",
-        "ultima_actualizacion": "2026-01-31",
-        "autor": "Sumiplus S.A.S."
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "TENSOR",
+        "sistema_imagen": "assets/img/systems/timing_system_h5h.png",
+        "repuesto_tipo": "Tensor Hidráulico de Cadena",
+        "repuesto_oem": "13070-5606R",
+        "repuesto_durabilidad": "200,000 km",
+        "numero_parte": "TEN-CAD-REN-001",
+        "repuesto_imagen": "assets/img/parts/tensor_h5h.png",
+        "en_existencia": true
       }
-    },
-    {
-      "id": "ENG-CHEV-CSS-PRIME-01",
-      "nombre_serie": "GM CSS Prime Turbo (El Futuro)",
-      "codigo_motor": "L4H (1.0T) / L4J (1.2T)",
-      "fabricante_original": "GM",
-      "pais_origen": "Brasil",
-      "especificaciones": {
-        "cilindrada_cc": 999,
-        "configuracion_cilindros": "3 en línea Turbo",
-        "sistema_valvulas": "DOHC 12 Válvulas",
-        "material_bloque": "Aluminio",
-        "tipo_distribucion": "Correa Húmeda (BIO)",
-        "diametro_carrera": "74.0 mm x 77.4 mm",
-        "relacion_compresion": "10.5:1"
+    ],
+    "encendido": [
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BUJIA",
+        "sistema_imagen": "assets/img/systems/ignition_system_h5h.png",
+        "repuesto_tipo": "Bujía Iridium (Rosca Larga M12)",
+        "repuesto_oem": "22401-9372R",
+        "repuesto_durabilidad": "60,000 km",
+        "numero_parte": "BUJ-REN-H5H-001",
+        "repuesto_imagen": "assets/img/parts/bujia_iridium_tce.png",
+        "en_existencia": true
       },
-      "componentes_maestros": {
-        "bomba_agua_referencia": "25200455",
-        "bomba_agua_agujeros": 0,
-        "bomba_aceite_intercambiable": false,
-        "kit_tiempo_compatible": ["Onix Turbo", "Tracker Turbo", "Montana"],
-        "marcas_oem_recomendadas": ["ACDelco", "Dayco"]
-      },
-      "contexto_mercado": {
-        "marcas_aplicables": ["Chevrolet"],
-        "modelos_colombia": ["Onix Turbo", "Tracker Turbo"],
-        "estimado_unidades_colombia": "+100.000",
-        "segmento_dominante": "Ventas Nuevas",
-        "historia_resumen": "Mina de oro futura por mantenimiento de correa húmeda."
-      },
-      "metadata": {
-        "fecha_registro": "2026-01-31",
-        "ultima_actualizacion": "2026-01-31",
-        "autor": "Sumiplus S.A.S."
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BOBINA",
+        "sistema_imagen": "assets/img/systems/ignition_system_h5h.png",
+        "repuesto_tipo": "Bobina Independiente (Lápiz)",
+        "repuesto_oem": "22433-2935R",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "BOB-REN-H5H-001",
+        "repuesto_imagen": "assets/img/parts/bobina_tce.png",
+        "en_existencia": true
       }
-    },
-    {
-      "id": "ENG-SUZ-KSERIES-01",
-      "nombre_serie": "Suzuki K-Series (El Ascenso)",
-      "codigo_motor": "K10B / K12M",
-      "fabricante_original": "Suzuki",
-      "pais_origen": "Japón / India",
-      "especificaciones": {
-        "cilindrada_cc": 1197,
-        "configuracion_cilindros": "3/4 en línea",
-        "sistema_valvulas": "DOHC 16 Válvulas",
-        "material_bloque": "Aluminio",
-        "tipo_distribucion": "Cadena de Distribución",
-        "diametro_carrera": "73.0 mm x 71.5 mm",
-        "relacion_compresion": "11.0:1"
+    ],
+    "enfriamiento": [
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "BOMBA_AGUA",
+        "sistema_imagen": "assets/img/systems/cooling_system_h5h.png",
+        "repuesto_tipo": "Bomba de Agua (Cuerpo Plástico/Compuesto)",
+        "repuesto_oem": "21010-9334R",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "BOM-AGU-REN-H5H",
+        "repuesto_imagen": "assets/img/parts/bomba_agua_tce.png",
+        "en_existencia": true
       },
-      "componentes_maestros": {
-        "bomba_agua_referencia": "17400-M69L00",
-        "bomba_agua_agujeros": 0,
-        "bomba_aceite_intercambiable": false,
-        "kit_tiempo_compatible": ["Swift", "Dzire", "Alto K10"],
-        "marcas_oem_recomendadas": ["SGP (Suzuki)", "GMB"]
-      },
-      "contexto_mercado": {
-        "marcas_aplicables": ["Suzuki", "Chevrolet"],
-        "modelos_colombia": ["Swift", "Alto 800"],
-        "estimado_unidades_colombia": "+180.000",
-        "segmento_dominante": "Apps y Primer Carro",
-        "historia_resumen": "El motor de mayor crecimiento actual."
-      },
-      "metadata": {
-        "fecha_registro": "2026-01-31",
-        "ultima_actualizacion": "2026-01-31",
-        "autor": "Sumiplus S.A.S."
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "TERMOSTATO",
+        "sistema_imagen": "assets/img/systems/cooling_system_h5h.png",
+        "repuesto_tipo": "Caja Termostato Electrónica/Mecánica",
+        "repuesto_oem": "11060-0260R",
+        "repuesto_durabilidad": "80,000 km",
+        "numero_parte": "TER-REN-H5H-001",
+        "repuesto_imagen": "assets/img/parts/caja_termostato_tce.png",
+        "en_existencia": true
       }
-    },
-    {
-      "id": "ENG-TOY-KD-GD-01",
-      "nombre_serie": "Toyota KD/GD Series (El Patrón)",
-      "codigo_motor": "2KD / 1GD",
-      "fabricante_original": "Toyota",
-      "pais_origen": "Japón",
-      "especificaciones": {
-        "cilindrada_cc": 2494,
-        "configuracion_cilindros": "4 en línea Turbo Diesel",
-        "sistema_valvulas": "DOHC Common Rail",
-        "material_bloque": "Hierro Fundido",
-        "tipo_distribucion": "Correa / Cadena",
-        "diametro_carrera": "92.0 mm x 93.8 mm",
-        "relacion_compresion": "18.5:1 / 15.6:1"
-      },
-      "componentes_maestros": {
-        "bomba_agua_referencia": "16100-09260",
-        "bomba_agua_agujeros": 0,
-        "bomba_aceite_intercambiable": true,
-        "kit_tiempo_compatible": ["Hilux", "Fortuner", "Prado"],
-        "marcas_oem_recomendadas": ["Aisin", "Toyota Genuine"]
-      },
-      "contexto_mercado": {
-        "marcas_aplicables": ["Toyota"],
-        "modelos_colombia": ["Hilux", "Fortuner"],
-        "estimado_unidades_colombia": "+180.000",
-        "segmento_dominante": "Trabajo Pesado",
-        "historia_resumen": "El rey del Diesel y repuestos de alto valor."
-      },
-      "metadata": {
-        "fecha_registro": "2026-01-31",
-        "ultima_actualizacion": "2026-01-31",
-        "autor": "Sumiplus S.A.S."
+    ],
+    "lubricacion": [
+      {
+        "sistema_nombre": "SISTEMA DE LUBRICACION",
+        "sistema_repuestos": "FILTRO_ACEITE",
+        "sistema_imagen": "assets/img/systems/lube_system_h5h.png",
+        "repuesto_tipo": "Elemento Filtrante (Cartucho)",
+        "repuesto_oem": "15209-5084R",
+        "repuesto_durabilidad": "10,000 km",
+        "numero_parte": "FIL-ACE-REN-H5H",
+        "repuesto_imagen": "assets/img/parts/filtro_aceite_cartucho.png",
+        "en_existencia": true
       }
-    },
-    {
-      "id": "ENG-ISU-4J-SERIES-01",
-      "nombre_serie": "Isuzu 4J Series (La Carga)",
-      "codigo_motor": "4JB1 / 4JJ1",
-      "fabricante_original": "Isuzu",
-      "pais_origen": "Japón",
-      "especificaciones": {
-        "cilindrada_cc": 2999,
-        "configuracion_cilindros": "4 en línea Diesel",
-        "sistema_valvulas": "OHV / DOHC",
-        "material_bloque": "Hierro Fundido",
-        "tipo_distribucion": "Piñones",
-        "diametro_carrera": "95.4 mm x 104.9 mm",
-        "relacion_compresion": "17.5:1"
+    ]
+  },
+  {
+    "id": "ENG-MAZ-SKYACTIV-G-01",
+    "codigo": "PE-VPS",
+    "valvulas": "DOHC 16 Válvulas (Dual S-VT)",
+    "fabricante": "Mazda Motor Corporation",
+    "presion_psi": 185,
+    "nombre_comercial": "SkyActiv-G 2.0L",
+    "cilindrada_cc": 1998,
+    "tecnologia_inyeccion": "GDI (Inyección Directa)",
+    "orden_encendido": "1-3-4-2",
+    "relacion_compresion": "13.0:1 (Latinoamérica)",
+    "tipo_distribucion": "CADENA",
+    "es_interferencia": true,
+    "aceite_capacidad_lts": 4.2,
+    "aceite_viscosidad": "0W-20 (Recomendado) / 5W-30",
+    "filtro_aceite_oem": "PE01-14-302B",
+    "filtro_aire_oem": "PE07-13-3A0A",
+    "filtro_gasolina_oem": "PE01-13-ZE0 (Filtro Tanque)",
+    "torque_culata_lbft": 75,
+    "brecha_bujia_pulg": 0.044,"notas_taller": [
+  "⚠️ BUJÍAS: Solo usar Iridium específicas. Bujías genéricas causan fallo de encendido por la alta compresión (13:1).",
+  "BOBINAS: Tienen sensor de ionización integrado. No usar marcas económicas o el computador no detectará el 'cascabeleo'.",
+  "CORREA ACCESORIOS: Es elástica (Stretch Fit), no lleva tensor. Se requiere herramienta para instalarla sin dañarla."
+],
+    "alimentacion": [
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "INYECTOR",
+        "sistema_imagen": "assets/img/systems/fuel_system_sky.png",
+        "repuesto_tipo": "Inyector Directo (Alta Presión)",
+        "repuesto_oem": "PE01-13-250C",
+        "repuesto_durabilidad": "150,000 km",
+        "numero_parte": "INY-MAZ-SKY-001",
+        "repuesto_imagen": "assets/img/parts/inyector_skyactiv.png",
+        "en_existencia": true
       },
-      "componentes_maestros": {
-        "bomba_agua_referencia": "8-97333-361-0",
-        "bomba_agua_agujeros": 0,
-        "bomba_aceite_intercambiable": true,
-        "kit_tiempo_compatible": ["NHR", "NKR", "D-Max"],
-        "marcas_oem_recomendadas": ["Isuzu Genuine", "TBK"]
-      },
-      "contexto_mercado": {
-        "marcas_aplicables": ["Chevrolet", "Isuzu"],
-        "modelos_colombia": ["NHR", "NKR", "D-Max"],
-        "estimado_unidades_colombia": "+150.000",
-        "segmento_dominante": "Carga Urbana",
-        "historia_resumen": "Mueve los alimentos de Colombia."
-      },
-      "metadata": {
-        "fecha_registro": "2026-01-31",
-        "ultima_actualizacion": "2026-01-31",
-        "autor": "Sumiplus S.A.S."
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "BOMBA_GASOLINA",
+        "sistema_imagen": "assets/img/systems/fuel_system_sky.png",
+        "repuesto_tipo": "Bomba de Alta Presión (Mecánica)",
+        "repuesto_oem": "PE01-13-350C",
+        "repuesto_durabilidad": "120,000 km",
+        "numero_parte": "BOM-ALT-MAZ-001",
+        "repuesto_imagen": "assets/img/parts/bomba_alta_mazda.png",
+        "en_existencia": true
       }
-    },
-    {
-      "id": "ENG-NIS-YD-01",
-      "nombre_serie": "Nissan YD Series (La Frontera)",
-      "codigo_motor": "YD25DDTi",
-      "fabricante_original": "Nissan",
-      "pais_origen": "Japón",
-      "especificaciones": {
-        "cilindrada_cc": 2488,
-        "configuracion_cilindros": "4 en línea Turbo Diesel",
-        "sistema_valvulas": "DOHC 16 Válvulas",
-        "material_bloque": "Hierro Fundido",
-        "tipo_distribucion": "Cadena Doble",
-        "diametro_carrera": "89.0 mm x 100.0 mm",
-        "relacion_compresion": "16.5:1"
+    ],
+    "distribucion": [
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "CADENA_TIEMPO",
+        "sistema_imagen": "assets/img/systems/timing_system_sky.png",
+        "repuesto_tipo": "Kit Cadena Distribución",
+        "repuesto_oem": "PE01-12-201A",
+        "repuesto_durabilidad": "250,000 km",
+        "numero_parte": "KIT-CAD-MAZ-001",
+        "repuesto_imagen": "assets/img/parts/cadena_skyactiv.png",
+        "en_existencia": true
       },
-      "componentes_maestros": {
-        "bomba_agua_referencia": "21010-VK525",
-        "bomba_agua_agujeros": 0,
-        "bomba_aceite_intercambiable": true,
-        "kit_tiempo_compatible": ["Frontier", "Navara"],
-        "marcas_oem_recomendadas": ["Nissan OEM", "GMB"]
-      },
-      "contexto_mercado": {
-        "marcas_aplicables": ["Nissan"],
-        "modelos_colombia": ["Frontier", "Navara"],
-        "estimado_unidades_colombia": "+100.000",
-        "segmento_dominante": "Trabajo Duro",
-        "historia_resumen": "Rival de Hilux en el campo."
-      },
-      "metadata": {
-        "fecha_registro": "2026-01-31",
-        "ultima_actualizacion": "2026-01-31",
-        "autor": "Sumiplus S.A.S."
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "TENSOR",
+        "sistema_imagen": "assets/img/systems/timing_system_sky.png",
+        "repuesto_tipo": "Tensor Hidráulico Cadena",
+        "repuesto_oem": "PE01-12-500",
+        "repuesto_durabilidad": "200,000 km",
+        "numero_parte": "TEN-CAD-MAZ-001",
+        "repuesto_imagen": "assets/img/parts/tensor_skyactiv.png",
+        "en_existencia": true
       }
-    },
-    {
-      "id": "ENG-MAZ-SKYACTIV-G-01",
-      "nombre_serie": "Mazda SkyActiv-G (La Joya)",
-      "codigo_motor": "PE-VPS",
-      "fabricante_original": "Mazda",
-      "pais_origen": "Japón",
-      "especificaciones": {
-        "cilindrada_cc": 1998,
-        "configuracion_cilindros": "4 en línea",
-        "sistema_valvulas": "DOHC 16 Válvulas",
-        "material_bloque": "Aluminio",
-        "tipo_distribucion": "Cadena de Distribución",
-        "diametro_carrera": "83.5 mm x 91.2 mm",
-        "relacion_compresion": "13.0:1"
+    ],
+    "encendido": [
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BUJIA",
+        "sistema_imagen": "assets/img/systems/ignition_system_sky.png",
+        "repuesto_tipo": "Bujía Iridium (Punta Fina)",
+        "repuesto_oem": "PE5R-18-110",
+        "repuesto_durabilidad": "80,000 km",
+        "numero_parte": "BUJ-MAZ-SKY-001",
+        "repuesto_imagen": "assets/img/parts/bujia_mazda_oem.png",
+        "en_existencia": true
       },
-      "componentes_maestros": {
-        "bomba_agua_referencia": "PE01-15-010B",
-        "bomba_agua_agujeros": 0,
-        "bomba_aceite_intercambiable": false,
-        "kit_tiempo_compatible": ["Mazda 3", "CX-5", "CX-30"],
-        "marcas_oem_recomendadas": ["Mazda Genuine", "Aisin"]
-      },
-      "contexto_mercado": {
-        "marcas_aplicables": ["Mazda"],
-        "modelos_colombia": ["Mazda 3", "CX-5"],
-        "estimado_unidades_colombia": "+250.000",
-        "segmento_dominante": "Clase Media-Alta",
-        "historia_resumen": "Alta demanda de repuestos originales caros."
-      },
-      "metadata": {
-        "fecha_registro": "2026-01-31",
-        "ultima_actualizacion": "2026-01-31",
-        "autor": "Sumiplus S.A.S."
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BOBINA",
+        "sistema_imagen": "assets/img/systems/ignition_system_sky.png",
+        "repuesto_tipo": "Bobina de Encendido (Con Ion Sense)",
+        "repuesto_oem": "PE01-18-100A",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "BOB-MAZ-SKY-001",
+        "repuesto_imagen": "assets/img/parts/bobina_skyactiv.png",
+        "en_existencia": true
       }
-    },
-    {
-      "id": "ENG-CHEV-ECOTEC-01",
-      "nombre_serie": "Chevrolet Ecotec (El SUV Urbano)",
-      "codigo_motor": "F18D4",
-      "fabricante_original": "GM",
-      "pais_origen": "Corea del Sur",
-      "especificaciones": {
-        "cilindrada_cc": 1796,
-        "configuracion_cilindros": "4 en línea",
-        "sistema_valvulas": "DOHC 16 Válvulas",
-        "material_bloque": "Hierro Fundido",
-        "tipo_distribucion": "Correa Dentada",
-        "diametro_carrera": "80.5 mm x 88.2 mm",
-        "relacion_compresion": "10.5:1"
+    ],
+    "enfriamiento": [
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "BOMBA_AGUA",
+        "sistema_imagen": "assets/img/systems/cooling_system_sky.png",
+        "repuesto_tipo": "Bomba de Agua (Polea Lisa)",
+        "repuesto_oem": "PE01-15-010B",
+        "repuesto_durabilidad": "120,000 km",
+        "numero_parte": "BOM-AGU-MAZ-SKY",
+        "repuesto_imagen": "assets/img/parts/bomba_agua_mazda.png",
+        "en_existencia": true
       },
-      "componentes_maestros": {
-        "bomba_agua_referencia": "24405895",
-        "bomba_agua_agujeros": 0,
-        "bomba_aceite_intercambiable": false,
-        "kit_tiempo_compatible": ["Tracker", "Cruze"],
-        "marcas_oem_recomendadas": ["ACDelco", "Ina"]
-      },
-      "contexto_mercado": {
-        "marcas_aplicables": ["Chevrolet"],
-        "modelos_colombia": ["Tracker", "Cruze"],
-        "estimado_unidades_colombia": "+150.000",
-        "segmento_dominante": "Familia",
-        "historia_resumen": "Fallas críticas de refrigeración generan ventas constantes."
-      },
-      "metadata": {
-        "fecha_registro": "2026-01-31",
-        "ultima_actualizacion": "2026-01-31",
-        "autor": "Sumiplus S.A.S."
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "TERMOSTATO",
+        "sistema_imagen": "assets/img/systems/cooling_system_sky.png",
+        "repuesto_tipo": "Válvula Control Refrigerante (Electrónica)",
+        "repuesto_oem": "PE01-15-171",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "TER-MAZ-SKY-001",
+        "repuesto_imagen": "assets/img/parts/valvula_agua_mazda.png",
+        "en_existencia": true
       }
-    },
-    {
-      "id": "ENG-VW-EA111-01",
-      "nombre_serie": "Volkswagen EA111 (El Torque)",
-      "codigo_motor": "CFZA",
-      "fabricante_original": "VW",
-      "pais_origen": "Brasil",
-      "especificaciones": {
-        "cilindrada_cc": 1598,
-        "configuracion_cilindros": "4 en línea",
-        "sistema_valvulas": "SOHC 8 Válvulas",
-        "material_bloque": "Hierro Fundido",
-        "tipo_distribucion": "Correa Dentada",
-        "diametro_carrera": "76.5 mm x 86.9 mm",
-        "relacion_compresion": "10.1:1"
-      },
-      "componentes_maestros": {
-        "bomba_agua_referencia": "030121008C",
-        "bomba_agua_agujeros": 0,
-        "bomba_aceite_intercambiable": true,
-        "kit_tiempo_compatible": ["Gol", "Voyage"],
-        "marcas_oem_recomendadas": ["VW Original", "Ina"]
-      },
-      "contexto_mercado": {
-        "marcas_aplicables": ["Volkswagen"],
-        "modelos_colombia": ["Gol", "Voyage"],
-        "estimado_unidades_colombia": "+120.000",
-        "segmento_dominante": "Particular",
-        "historia_resumen": "El único rival real del Sandero."
-      },
-      "metadata": {
-        "fecha_registro": "2026-01-31",
-        "ultima_actualizacion": "2026-01-31",
-        "autor": "Sumiplus S.A.S."
+    ],
+    "lubricacion": [
+      {
+        "sistema_nombre": "SISTEMA DE LUBRICACION",
+        "sistema_repuestos": "FILTRO_ACEITE",
+        "sistema_imagen": "assets/img/systems/lube_system_sky.png",
+        "repuesto_tipo": "Filtro Aceite (Alto Flujo)",
+        "repuesto_oem": "PE01-14-302B",
+        "repuesto_durabilidad": "10,000 km",
+        "numero_parte": "FIL-ACE-MAZ-SKY",
+        "repuesto_imagen": "assets/img/parts/filtro_aceite_mazda.png",
+        "en_existencia": true
       }
-    },
-    {
-      "id": "ENG-HYU-EPSILON-01",
-      "nombre_serie": "Hyundai Epsilon (El Zapatico)",
-      "codigo_motor": "G4HA",
-      "fabricante_original": "Hyundai",
-      "pais_origen": "Corea del Sur",
-      "especificaciones": {
-        "cilindrada_cc": 999,
-        "configuracion_cilindros": "4 en línea",
-        "sistema_valvulas": "SOHC 12 Válvulas",
-        "material_bloque": "Hierro Fundido",
-        "tipo_distribucion": "Correa Dentada",
-        "diametro_carrera": "66.0 mm x 73.0 mm",
-        "relacion_compresion": "9.7:1"
+    ]
+  },
+  {
+    "id": "ENG-KIA-KAPPA-02",
+    "codigo": "G4LA / G3LA",
+    "valvulas": "DOHC 16V (1.25L) / 12V (1.0L)",
+    "fabricante": "Hyundai Motor Group",
+    "presion_psi": 175,
+    "nombre_comercial": "Kappa II 1.25L MPI",
+    "cilindrada_cc": 1248,
+    "tecnologia_inyeccion": "MPI (Multipunto)",
+    "orden_encendido": "1-3-4-2 (G4LA) / 1-2-3 (G3LA)",
+    "relacion_compresion": "10.5:1",
+    "tipo_distribucion": "CADENA",
+    "es_interferencia": true,
+    "aceite_capacidad_lts": 3.5,
+    "aceite_viscosidad": "5W-30 (Estándar) / 0W-20 (Híbridos)",
+    "filtro_aceite_oem": "26300-02503",
+    "filtro_aire_oem": "28113-04000",
+    "filtro_gasolina_oem": "31112-C9100",
+    "torque_culata_lbft": 25,
+    "brecha_bujia_pulg": 0.040,
+    "notas_taller": [
+  "⚠️ FILTRO ACEITE: Usar obligatoriamente el filtro pequeño (Baby). El filtro grande baja la presión y hace sonar la cadena al arranque.",
+  "VÁLVULA PCV: Suele pegarse y causar consumo de aceite. Revisar cada 40.000 km.",
+  "BOBINAS: En el Picanto Ion, las bobinas originales fallan por calor. Se recomienda cambiar las 3 si una falla."
+],
+    "alimentacion": [
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "INYECTOR",
+        "sistema_imagen": "assets/img/systems/fuel_system_kappa.png",
+        "repuesto_tipo": "Inyector MPI (4 Orificios)",
+        "repuesto_oem": "35310-04000",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "INY-KIA-KAP-001",
+        "repuesto_imagen": "assets/img/parts/inyector_picanto.png",
+        "en_existencia": true
       },
-      "componentes_maestros": {
-        "bomba_agua_referencia": "25100-02566",
-        "bomba_agua_agujeros": 0,
-        "bomba_aceite_intercambiable": true,
-        "kit_tiempo_compatible": ["Atos", "Santro", "Picanto Ion"],
-        "marcas_oem_recomendadas": ["Mando", "GMB"]
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "BOMBA_GASOLINA",
+        "sistema_imagen": "assets/img/systems/fuel_system_kappa.png",
+        "repuesto_tipo": "Pila Bomba Gasolina",
+        "repuesto_oem": "31111-B9000",
+        "repuesto_durabilidad": "90,000 km",
+        "numero_parte": "BOM-GAS-KIA-001",
+        "repuesto_imagen": "assets/img/parts/pila_gasolina_kia.png",
+        "en_existencia": true
       },
-      "contexto_mercado": {
-        "marcas_aplicables": ["Hyundai", "Kia"],
-        "modelos_colombia": ["Atos", "Picanto"],
-        "estimado_unidades_colombia": "+250.000",
-        "segmento_dominante": "Taxi Pequeño",
-        "historia_resumen": "Rey del taxi urbano antiguo."
-      },
-      "metadata": {
-        "fecha_registro": "2026-01-31",
-        "ultima_actualizacion": "2026-01-31",
-        "autor": "Sumiplus S.A.S."
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "CUERPO_ACEL",
+        "sistema_imagen": "assets/img/systems/fuel_system_kappa.png",
+        "repuesto_tipo": "Cuerpo Aceleración Electrónico",
+        "repuesto_oem": "35100-04000",
+        "repuesto_durabilidad": "150,000 km",
+        "numero_parte": "CUE-ACE-KIA-001",
+        "repuesto_imagen": "assets/img/parts/cuerpo_acel_kappa.png",
+        "en_existencia": true
       }
-    },
-    {
-      "id": "ENG-OPEL-FAM1-01",
-      "nombre_serie": "Chevrolet/Opel Family 1 (El Corsa)",
-      "codigo_motor": "C14SE",
-      "fabricante_original": "Opel",
-      "pais_origen": "Alemania / Brasil",
-      "especificaciones": {
-        "cilindrada_cc": 1389,
-        "configuracion_cilindros": "4 en línea",
-        "sistema_valvulas": "SOHC 8 Válvulas",
-        "material_bloque": "Hierro Fundido",
-        "tipo_distribucion": "Correa Dentada",
-        "diametro_carrera": "77.6 mm x 73.4 mm",
-        "relacion_compresion": "9.4:1"
+    ],
+    "distribucion": [
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "CADENA_TIEMPO",
+        "sistema_imagen": "assets/img/systems/timing_system_kappa.png",
+        "repuesto_tipo": "Cadena Silenciosa (Tipo Morse)",
+        "repuesto_oem": "24321-03000",
+        "repuesto_durabilidad": "180,000 km",
+        "numero_parte": "CAD-TIE-KIA-001",
+        "repuesto_imagen": "assets/img/parts/cadena_kappa.png",
+        "en_existencia": true
       },
-      "componentes_maestros": {
-        "bomba_agua_referencia": "24409355",
-        "bomba_agua_agujeros": 0,
-        "bomba_aceite_intercambiable": true,
-        "kit_tiempo_compatible": ["Corsa", "Chevy Taxi"],
-        "marcas_oem_recomendadas": ["ACDelco", "GM"]
-      },
-      "contexto_mercado": {
-        "marcas_aplicables": ["Chevrolet"],
-        "modelos_colombia": ["Corsa", "Chevy Taxi"],
-        "estimado_unidades_colombia": "+300.000",
-        "segmento_dominante": "Taxi Económico",
-        "historia_resumen": "El motor de los 90/2000. Simple y barato."
-      },
-      "metadata": {
-        "fecha_registro": "2026-01-31",
-        "ultima_actualizacion": "2026-01-31",
-        "autor": "Sumiplus S.A.S."
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "TENSOR",
+        "sistema_imagen": "assets/img/systems/timing_system_kappa.png",
+        "repuesto_tipo": "Tensor Hidráulico Cadena",
+        "repuesto_oem": "24410-03000",
+        "repuesto_durabilidad": "150,000 km",
+        "numero_parte": "TEN-CAD-KIA-001",
+        "repuesto_imagen": "assets/img/parts/tensor_kappa.png",
+        "en_existencia": true
       }
-    },
-    {
-      "id": "ENG-MAZ-BSERIES-01",
-      "nombre_serie": "Mazda B-Series (El Japonés)",
-      "codigo_motor": "B3 / B5",
-      "fabricante_original": "Mazda",
-      "pais_origen": "Japón",
-      "especificaciones": {
-        "cilindrada_cc": 1324,
-        "configuracion_cilindros": "4 en línea",
-        "sistema_valvulas": "SOHC",
-        "material_bloque": "Hierro Fundido",
-        "tipo_distribucion": "Correa Dentada",
-        "diametro_carrera": "71.0 mm x 83.6 mm",
-        "relacion_compresion": "9.4:1"
+    ],
+    "encendido": [
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BUJIA",
+        "sistema_imagen": "assets/img/systems/ignition_system_kappa.png",
+        "repuesto_tipo": "Bujía Rosca Larga (NGK LKR6D-10E)",
+        "repuesto_oem": "18843-10062",
+        "repuesto_durabilidad": "40,000 km",
+        "numero_parte": "BUJ-KIA-KAP-001",
+        "repuesto_imagen": "assets/img/parts/bujia_lkr6.png",
+        "en_existencia": true
       },
-      "componentes_maestros": {
-        "bomba_agua_referencia": "B630-15-010",
-        "bomba_agua_agujeros": 0,
-        "bomba_aceite_intercambiable": true,
-        "kit_tiempo_compatible": ["Mazda 323", "Allegro"],
-        "marcas_oem_recomendadas": ["Mazda Genuine", "NPW"]
-      },
-      "contexto_mercado": {
-        "marcas_aplicables": ["Mazda"],
-        "modelos_colombia": ["323", "Allegro"],
-        "estimado_unidades_colombia": "+200.000",
-        "segmento_dominante": "Clásico",
-        "historia_resumen": "Trajo la calidad japonesa al país."
-      },
-      "metadata": {
-        "fecha_registro": "2026-01-31",
-        "ultima_actualizacion": "2026-01-31",
-        "autor": "Sumiplus S.A.S."
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BOBINA",
+        "sistema_imagen": "assets/img/systems/ignition_system_kappa.png",
+        "repuesto_tipo": "Bobina Lápiz (Cop)",
+        "repuesto_oem": "27301-04000",
+        "repuesto_durabilidad": "80,000 km",
+        "numero_parte": "BOB-ENC-KIA-001",
+        "repuesto_imagen": "assets/img/parts/bobina_picanto_ion.png",
+        "en_existencia": true
       }
-    },
-    {
-      "id": "ENG-REN-CLEON-01",
-      "nombre_serie": "Renault Cleon-Fonte (El Histórico)",
-      "codigo_motor": "C1J",
-      "fabricante_original": "Renault",
-      "pais_origen": "Francia",
-      "especificaciones": {
-        "cilindrada_cc": 1300,
-        "configuracion_cilindros": "4 en línea",
-        "sistema_valvulas": "OHV",
-        "material_bloque": "Hierro (Camisas)",
-        "tipo_distribucion": "Cadena de Distribución",
-        "diametro_carrera": "76.0 mm x 77.0 mm",
-        "relacion_compresion": "8.5:1"
+    ],
+    "enfriamiento": [
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "BOMBA_AGUA",
+        "sistema_imagen": "assets/img/systems/cooling_system_kappa.png",
+        "repuesto_tipo": "Bomba Agua (Base Empaque)",
+        "repuesto_oem": "25100-03010",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "BOM-AGU-KIA-KAP",
+        "repuesto_imagen": "assets/img/parts/bomba_agua_kappa2.png",
+        "en_existencia": true
       },
-      "componentes_maestros": {
-        "bomba_agua_referencia": "7701466657",
-        "bomba_agua_agujeros": 0,
-        "bomba_aceite_intercambiable": true,
-        "kit_tiempo_compatible": ["R9", "Twingo 8v"],
-        "marcas_oem_recomendadas": ["Renault", "Dolz"]
-      },
-      "contexto_mercado": {
-        "marcas_aplicables": ["Renault"],
-        "modelos_colombia": ["R9", "Twingo"],
-        "estimado_unidades_colombia": "+600.000",
-        "segmento_dominante": "Económico",
-        "historia_resumen": "El motor de camisas húmedas que nunca muere."
-      },
-      "metadata": {
-        "fecha_registro": "2026-01-31",
-        "ultima_actualizacion": "2026-01-31",
-        "autor": "Sumiplus S.A.S."
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "TERMOSTATO",
+        "sistema_imagen": "assets/img/systems/cooling_system_kappa.png",
+        "repuesto_tipo": "Termostato 82°C (Pequeño)",
+        "repuesto_oem": "25500-2B000",
+        "repuesto_durabilidad": "60,000 km",
+        "numero_parte": "TER-KIA-001",
+        "repuesto_imagen": "assets/img/parts/termostato_kia.png",
+        "en_existencia": true
       }
-    }
+    ],
+    "lubricacion": [
+      {
+        "sistema_nombre": "SISTEMA DE LUBRICACION",
+        "sistema_repuestos": "FILTRO_ACEITE",
+        "sistema_imagen": "assets/img/systems/lube_system_kappa.png",
+        "repuesto_tipo": "Filtro Aceite Pequeño (Rosca M20x1.5)",
+        "repuesto_oem": "26300-02503",
+        "repuesto_durabilidad": "7,500 km",
+        "numero_parte": "FIL-ACE-KIA-KAP",
+        "repuesto_imagen": "assets/img/parts/filtro_aceite_picanto.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE LUBRICACION",
+        "sistema_repuestos": "PERA_ACEITE",
+        "sistema_imagen": "assets/img/systems/lube_system_kappa.png",
+        "repuesto_tipo": "Sensor Presión Aceite",
+        "repuesto_oem": "94750-02100",
+        "repuesto_durabilidad": "120,000 km",
+        "numero_parte": "SEN-PRE-KIA-001",
+        "repuesto_imagen": "assets/img/parts/pera_aceite_kia.png",
+        "en_existencia": true
+      }
+    ]
+  },
+  {
+    "id": "ENG-TOY-2ZR-FXE-01",
+    "codigo": "2ZR-FXE",
+    "valvulas": "DOHC 16 Válvulas VVT-i",
+    "fabricante": "Toyota Motor Corporation",
+    "presion_psi": 125,
+    "nombre_comercial": "Hybrid Synergy Drive 1.8L",
+    "cilindrada_cc": 1798,
+    "tecnologia_inyeccion": "SFI (Inyección Secuencial Multipunto)",
+    "orden_encendido": "1-3-4-2",
+    "relacion_compresion": "13.0:1 (Ciclo Atkinson)",
+    "tipo_distribucion": "CADENA",
+    "es_interferencia": true,
+    "aceite_capacidad_lts": 4.2,
+    "aceite_viscosidad": "0W-16 / 0W-20 (Crítico para Híbridos)",
+    "filtro_aceite_oem": "90915-YZZN1",
+    "filtro_aire_oem": "17801-21060",
+    "filtro_gasolina_oem": "77024-12050 (Filtro Tanque)",
+    "torque_culata_lbft": 22,
+    "brecha_bujia_pulg": 0.044,
+    "notas_taller": [
+  "⚠️ BOMBA AGUA: Es 100% ELÉCTRICA. No intentar instalar una mecánica ni girarla manualmente.",
+  "REFRIGERANTE: Tiene dos depósitos (Motor e Inversor). Usar refrigerante Toyota Super Long Life (Rosado).",
+  "ACEITE: Usar 0W-16 o 0W-20. Aceites más viscosos activan el Check Engine por el sistema VVT-i."
+],
+    "alimentacion": [
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "INYECTOR",
+        "sistema_imagen": "assets/img/systems/fuel_system_2zrfxe.png",
+        "repuesto_tipo": "Inyector Denso (12 Orificios)",
+        "repuesto_oem": "23250-37050",
+        "repuesto_durabilidad": "200,000 km",
+        "numero_parte": "INY-TOY-HYB-001",
+        "repuesto_imagen": "assets/img/parts/inyector_hybrid.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "BOMBA_GASOLINA",
+        "sistema_imagen": "assets/img/systems/fuel_system_2zrfxe.png",
+        "repuesto_tipo": "Pila Bomba Gasolina (Baja Presión)",
+        "repuesto_oem": "23220-37050",
+        "repuesto_durabilidad": "150,000 km",
+        "numero_parte": "BOM-GAS-TOY-001",
+        "repuesto_imagen": "assets/img/parts/pila_gasolina_toyota.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "CUERPO_ACEL",
+        "sistema_imagen": "assets/img/systems/fuel_system_2zrfxe.png",
+        "repuesto_tipo": "Cuerpo Aceleración Electrónico (ETCS-i)",
+        "repuesto_oem": "22030-37050",
+        "repuesto_durabilidad": "250,000 km",
+        "numero_parte": "CUE-ACE-TOY-001",
+        "repuesto_imagen": "assets/img/parts/cuerpo_acel_hybrid.png",
+        "en_existencia": true
+      }
+    ],
+    "distribucion": [
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "CADENA_TIEMPO",
+        "sistema_imagen": "assets/img/systems/timing_system_2zrfxe.png",
+        "repuesto_tipo": "Cadena de Distribución",
+        "repuesto_oem": "13506-37010",
+        "repuesto_durabilidad": "300,000 km",
+        "numero_parte": "CAD-TIE-TOY-001",
+        "repuesto_imagen": "assets/img/parts/cadena_2zr.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "TENSOR",
+        "sistema_imagen": "assets/img/systems/timing_system_2zrfxe.png",
+        "repuesto_tipo": "Tensor Hidráulico de Cadena",
+        "repuesto_oem": "13540-37010",
+        "repuesto_durabilidad": "200,000 km",
+        "numero_parte": "TEN-CAD-TOY-001",
+        "repuesto_imagen": "assets/img/parts/tensor_2zr.png",
+        "en_existencia": true
+      }
+    ],
+    "encendido": [
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BUJIA",
+        "sistema_imagen": "assets/img/systems/ignition_system_2zrfxe.png",
+        "repuesto_tipo": "Bujía Denso Iridium SC20HR11",
+        "repuesto_oem": "90919-01253",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "BUJ-TOY-HYB-001",
+        "repuesto_imagen": "assets/img/parts/bujia_denso_iridium.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BOBINA",
+        "sistema_imagen": "assets/img/systems/ignition_system_2zrfxe.png",
+        "repuesto_tipo": "Bobina Encendido (Diamond/Denso)",
+        "repuesto_oem": "90919-02258",
+        "repuesto_durabilidad": "150,000 km",
+        "numero_parte": "BOB-ENC-TOY-001",
+        "repuesto_imagen": "assets/img/parts/bobina_toyota_corolla.png",
+        "en_existencia": true
+      }
+    ],
+    "enfriamiento": [
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "BOMBA_AGUA",
+        "sistema_imagen": "assets/img/systems/cooling_system_2zrfxe.png",
+        "repuesto_tipo": "Bomba Agua Motor ELÉCTRICA (Inverter)",
+        "repuesto_oem": "161A0-29015",
+        "repuesto_durabilidad": "120,000 km",
+        "numero_parte": "BOM-AGU-TOY-ELEC",
+        "repuesto_imagen": "assets/img/parts/bomba_agua_electrica_aisin.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "TERMOSTATO",
+        "sistema_imagen": "assets/img/systems/cooling_system_2zrfxe.png",
+        "repuesto_tipo": "Termostato 82°C con Carcasa",
+        "repuesto_oem": "16031-37010",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "TER-TOY-HYB-001",
+        "repuesto_imagen": "assets/img/parts/termostato_2zrfxe.png",
+        "en_existencia": true
+      }
+    ],
+    "lubricacion": [
+      {
+        "sistema_nombre": "SISTEMA DE LUBRICACION",
+        "sistema_repuestos": "FILTRO_ACEITE",
+        "sistema_imagen": "assets/img/systems/lube_system_2zrfxe.png",
+        "repuesto_tipo": "Filtro Aceite Blindado (Spin-on)",
+        "repuesto_oem": "90915-YZZN1",
+        "repuesto_durabilidad": "10,000 km",
+        "numero_parte": "FIL-ACE-TOY-N1",
+        "repuesto_imagen": "assets/img/parts/filtro_aceite_toyota.png",
+        "en_existencia": true
+      }
+    ]
+  },
+  {
+    "id": "ENG-CHEV-CSS-01",
+    "codigo": "L4H (1.0T) / L4J (1.2T)",
+    "valvulas": "DOHC 12 Válvulas VVT (3 Cilindros)",
+    "fabricante": "General Motors (GM)",
+    "presion_psi": 150,
+    "nombre_comercial": "Ecotec 1.0 / 1.2 Turbo",
+    "cilindrada_cc": 999,
+    "tecnologia_inyeccion": "PFI (Inyección Indirecta Multipunto)",
+    "orden_encendido": "1-2-3",
+    "relacion_compresion": "10.5:1",
+    "tipo_distribucion": "CORREA",
+    "es_interferencia": true,
+    "aceite_capacidad_lts": 4.0,
+    "aceite_viscosidad": "5W-30 (Estricto Dexos1 Gen3)",
+    "filtro_aceite_oem": "25206377",
+    "filtro_aire_oem": "26241944",
+    "filtro_gasolina_oem": "26262890 (Externo)",
+    "torque_culata_lbft": 55,
+    "brecha_bujia_pulg": 0.028,
+    "notas_taller": [
+  "⚠️ CORREA HÚMEDA (BIO): Vital usar aceite Dexos1 Gen2/Gen3. Aceite incorrecto desintegra la correa y tapa el chupador de aceite.",
+  "PRE-IGNICIÓN (LSPI): No acelerar a fondo a bajas revoluciones en cambios altos para evitar rotura de pistones.",
+  "INTERCOOLER: En el Onix, tiende a acumular aceite y condensación. Revisar si hay humo azul al encender."
+],
+    "alimentacion": [
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "INYECTOR",
+        "sistema_imagen": "assets/img/systems/fuel_system_css.png",
+        "repuesto_tipo": "Inyector PFI (Doble chorro)",
+        "repuesto_oem": "24285863",
+        "repuesto_durabilidad": "150,000 km",
+        "numero_parte": "INY-CHEV-CSS-001",
+        "repuesto_imagen": "assets/img/parts/inyector_onix_turbo.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "BOMBA_GASOLINA",
+        "sistema_imagen": "assets/img/systems/fuel_system_css.png",
+        "repuesto_tipo": "Módulo Bomba Gasolina (Tanque)",
+        "repuesto_oem": "26239180",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "BOM-GAS-CHEV-001",
+        "repuesto_imagen": "assets/img/parts/pila_gasolina_tracker.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "FILTRO_GASOLINA",
+        "sistema_imagen": "assets/img/systems/fuel_system_css.png",
+        "repuesto_tipo": "Filtro Gasolina Externo (En línea)",
+        "repuesto_oem": "26262890",
+        "repuesto_durabilidad": "30,000 km",
+        "numero_parte": "FIL-GAS-CHEV-001",
+        "repuesto_imagen": "assets/img/parts/filtro_gasolina_onix.png",
+        "en_existencia": true
+      }
+    ],
+    "distribucion": [
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "CORREA_DENTADA",
+        "sistema_imagen": "assets/img/systems/timing_system_css.png",
+        "repuesto_tipo": "Correa Húmeda (BIO - Belt In Oil)",
+        "repuesto_oem": "25202686",
+        "repuesto_durabilidad": "240,000 km (O cambio preventivo 100k)",
+        "numero_parte": "COR-BIO-CHEV-001",
+        "repuesto_imagen": "assets/img/parts/correa_humeda_onix.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "TENSOR",
+        "sistema_imagen": "assets/img/systems/timing_system_css.png",
+        "repuesto_tipo": "Tensor Automático Correa Húmeda",
+        "repuesto_oem": "25202687",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "TEN-COR-CHEV-001",
+        "repuesto_imagen": "assets/img/parts/tensor_css_prime.png",
+        "en_existencia": true
+      }
+    ],
+    "encendido": [
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BUJIA",
+        "sistema_imagen": "assets/img/systems/ignition_system_css.png",
+        "repuesto_tipo": "Bujía Iridium (NGK ILNAR8B7G)",
+        "repuesto_oem": "55488380",
+        "repuesto_durabilidad": "60,000 km",
+        "numero_parte": "BUJ-CHEV-CSS-001",
+        "repuesto_imagen": "assets/img/parts/bujia_onix_turbo.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BOBINA",
+        "sistema_imagen": "assets/img/systems/ignition_system_css.png",
+        "repuesto_tipo": "Bobina Individual (3 Pines)",
+        "repuesto_oem": "25202677",
+        "repuesto_durabilidad": "80,000 km",
+        "numero_parte": "BOB-ENC-CHEV-001",
+        "repuesto_imagen": "assets/img/parts/bobina_tracker_turbo.png",
+        "en_existencia": true
+      }
+    ],
+    "enfriamiento": [
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "BOMBA_AGUA",
+        "sistema_imagen": "assets/img/systems/cooling_system_css.png",
+        "repuesto_tipo": "Bomba Agua (Sin carcasa trasera)",
+        "repuesto_oem": "25200455",
+        "repuesto_durabilidad": "120,000 km",
+        "numero_parte": "BOM-AGU-CHEV-TUR",
+        "repuesto_imagen": "assets/img/parts/bomba_agua_onix_turbo.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "TERMOSTATO",
+        "sistema_imagen": "assets/img/systems/cooling_system_css.png",
+        "repuesto_tipo": "Carcasa Termostato Completa",
+        "repuesto_oem": "25200456",
+        "repuesto_durabilidad": "80,000 km",
+        "numero_parte": "TER-CHEV-CSS-001",
+        "repuesto_imagen": "assets/img/parts/termostato_onix.png",
+        "en_existencia": true
+      }
+    ],
+    "lubricacion": [
+      {
+        "sistema_nombre": "SISTEMA DE LUBRICACION",
+        "sistema_repuestos": "FILTRO_ACEITE",
+        "sistema_imagen": "assets/img/systems/lube_system_css.png",
+        "repuesto_tipo": "Filtro Aceite Blindado (Negro)",
+        "repuesto_oem": "25206377",
+        "repuesto_durabilidad": "10,000 km (Estricto)",
+        "numero_parte": "FIL-ACE-CHEV-CSS",
+        "repuesto_imagen": "assets/img/parts/filtro_aceite_acdelco.png",
+        "en_existencia": true
+      }
+    ]
+  },
+  {
+    "id": "ENG-MAZ-SKYACTIV-1.5-01",
+    "codigo": "P5-VPS",
+    "valvulas": "DOHC 16 Válvulas (Dual S-VT)",
+    "fabricante": "Mazda Motor Corporation",
+    "presion_psi": 180,
+    "nombre_comercial": "SkyActiv-G 1.5L",
+    "cilindrada_cc": 1496,
+    "tecnologia_inyeccion": "GDI (Inyección Directa)",
+    "orden_encendido": "1-3-4-2",
+    "relacion_compresion": "13.0:1 (Alta Compresión)",
+    "tipo_distribucion": "CADENA",
+    "es_interferencia": true,
+    "aceite_capacidad_lts": 4.2,
+    "aceite_viscosidad": "0W-20 (Recomendado) / 5W-30",
+    "filtro_aceite_oem": "PE01-14-302B",
+    "filtro_aire_oem": "P501-13-3A0 (Mazda 2 DJ)",
+    "filtro_gasolina_oem": "P51N-13-ZE0 (Filtro Tanque)",
+    "torque_culata_lbft": 68,
+    "brecha_bujia_pulg": 0.044,
+    "notas_taller": [
+  "⚠️ COMPATIBILIDAD: Bobinas, bujías y filtro de aire son DIFERENTES al Mazda 2.0. No son intercambiables.",
+  "INYECCIÓN: Los inyectores GDI son ruidosos (clic-clic), es normal. No confundir con ruido de válvulas.",
+  "SENSORES: El sensor MAF es muy sensible a la suciedad del filtro de aire. Limpiar con spray dieléctrico."
+],
+    "alimentacion": [
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "INYECTOR",
+        "sistema_imagen": "assets/img/systems/fuel_system_p5.png",
+        "repuesto_tipo": "Inyector Directo (GDI)",
+        "repuesto_oem": "P501-13-250",
+        "repuesto_durabilidad": "150,000 km",
+        "numero_parte": "INY-MAZ-1.5-001",
+        "repuesto_imagen": "assets/img/parts/inyector_mazda2.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "BOMBA_GASOLINA",
+        "sistema_imagen": "assets/img/systems/fuel_system_p5.png",
+        "repuesto_tipo": "Bomba Alta Presión (Mecánica)",
+        "repuesto_oem": "P501-13-350",
+        "repuesto_durabilidad": "120,000 km",
+        "numero_parte": "BOM-ALT-MAZ-1.5",
+        "repuesto_imagen": "assets/img/parts/bomba_alta_p5.png",
+        "en_existencia": true
+      }
+    ],
+    "distribucion": [
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "CADENA_TIEMPO",
+        "sistema_imagen": "assets/img/systems/timing_system_p5.png",
+        "repuesto_tipo": "Kit Cadena Distribución",
+        "repuesto_oem": "P501-12-201",
+        "repuesto_durabilidad": "250,000 km",
+        "numero_parte": "KIT-CAD-MAZ-1.5",
+        "repuesto_imagen": "assets/img/parts/cadena_mazda2.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "TENSOR",
+        "sistema_imagen": "assets/img/systems/timing_system_p5.png",
+        "repuesto_tipo": "Tensor Hidráulico Cadena",
+        "repuesto_oem": "P501-12-500",
+        "repuesto_durabilidad": "200,000 km",
+        "numero_parte": "TEN-CAD-MAZ-1.5",
+        "repuesto_imagen": "assets/img/parts/tensor_p5.png",
+        "en_existencia": true
+      }
+    ],
+    "encendido": [
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BUJIA",
+        "sistema_imagen": "assets/img/systems/ignition_system_p5.png",
+        "repuesto_tipo": "Bujía Iridium (Específica 1.5)",
+        "repuesto_oem": "P51S-18-110",
+        "repuesto_durabilidad": "80,000 km",
+        "numero_parte": "BUJ-MAZ-1.5-SKY",
+        "repuesto_imagen": "assets/img/parts/bujia_mazda2.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BOBINA",
+        "sistema_imagen": "assets/img/systems/ignition_system_p5.png",
+        "repuesto_tipo": "Bobina Encendido (Conector 3 pines)",
+        "repuesto_oem": "P51R-18-100",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "BOB-MAZ-1.5-SKY",
+        "repuesto_imagen": "assets/img/parts/bobina_mazda2.png",
+        "en_existencia": true
+      }
+    ],
+    "enfriamiento": [
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "BOMBA_AGUA",
+        "sistema_imagen": "assets/img/systems/cooling_system_p5.png",
+        "repuesto_tipo": "Bomba de Agua (Base Pequeña)",
+        "repuesto_oem": "P501-15-010",
+        "repuesto_durabilidad": "120,000 km",
+        "numero_parte": "BOM-AGU-MAZ-1.5",
+        "repuesto_imagen": "assets/img/parts/bomba_agua_mazda2.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "TERMOSTATO",
+        "sistema_imagen": "assets/img/systems/cooling_system_p5.png",
+        "repuesto_tipo": "Válvula Control Agua (Completa)",
+        "repuesto_oem": "P501-15-171",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "TER-MAZ-1.5-SKY",
+        "repuesto_imagen": "assets/img/parts/valvula_agua_p5.png",
+        "en_existencia": true
+      }
+    ],
+    "lubricacion": [
+      {
+        "sistema_nombre": "SISTEMA DE LUBRICACION",
+        "sistema_repuestos": "FILTRO_ACEITE",
+        "sistema_imagen": "assets/img/systems/lube_system_p5.png",
+        "repuesto_tipo": "Filtro Aceite (SkyActiv Universal)",
+        "repuesto_oem": "PE01-14-302B",
+        "repuesto_durabilidad": "10,000 km",
+        "numero_parte": "FIL-ACE-MAZ-SKY",
+        "repuesto_imagen": "assets/img/parts/filtro_aceite_mazda.png",
+        "en_existencia": true
+      }
+    ]
+  },
+  {
+    "id": "ENG-TOY-GD-01",
+    "codigo": "1GD-FTV (2.8) / 2GD-FTV (2.4)",
+    "valvulas": "DOHC 16 Válvulas (Common Rail)",
+    "fabricante": "Toyota Motor Corporation",
+    "presion_psi": 380,
+    "nombre_comercial": "GD Series (Global Diesel)",
+    "cilindrada_cc": 2755,
+    "tecnologia_inyeccion": "CRDI (Common Rail Denso i-ART)",
+    "orden_encendido": "1-3-4-2",
+    "relacion_compresion": "15.6:1",
+    "tipo_distribucion": "CADENA",
+    "es_interferencia": true,
+    "aceite_capacidad_lts": 7.5,
+    "aceite_viscosidad": "5W-30 (ACEA C2 para DPF / B4 sin DPF)",
+    "filtro_aceite_oem": "04152-YZZA1",
+    "filtro_aire_oem": "17801-0L040",
+    "filtro_gasolina_oem": "23390-0L070 (Filtro ACPM)",
+    "torque_culata_lbft": 85,
+    "brecha_bujia_pulg": 0,
+    "notas_taller": [
+  "⚠️ FILTRO COMBUSTIBLE: Usar solo original Toyota/Denso. El papel genérico deja pasar micras que dañan los inyectores piezoeléctricos.",
+  "DPF: Requiere aceite ACEA C2 (Bajo en cenizas). Aceite normal tapa el filtro de partículas permanentemente.",
+  "CADENA: Aunque es de cadena, revisar el estiramiento vía escáner a los 200.000 km."
+],
+    "alimentacion": [
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "INYECTOR",
+        "sistema_imagen": "assets/img/systems/fuel_system_gd.png",
+        "repuesto_tipo": "Inyector Diesel (Piezo/Solenoid)",
+        "repuesto_oem": "23670-09430",
+        "repuesto_durabilidad": "150,000 km (Con buen filtrado)",
+        "numero_parte": "INY-TOY-GD-001",
+        "repuesto_imagen": "assets/img/parts/inyector_hilux_gd.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "BOMBA_GASOLINA",
+        "sistema_imagen": "assets/img/systems/fuel_system_gd.png",
+        "repuesto_tipo": "Bomba Inyección (Supply Pump)",
+        "repuesto_oem": "22100-0E020",
+        "repuesto_durabilidad": "250,000 km",
+        "numero_parte": "BOM-INY-TOY-GD",
+        "repuesto_imagen": "assets/img/parts/bomba_alta_hilux.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "FILTRO_GASOLINA",
+        "sistema_imagen": "assets/img/systems/fuel_system_gd.png",
+        "repuesto_tipo": "Elemento Filtro ACPM (Trampa Agua)",
+        "repuesto_oem": "23390-0L070",
+        "repuesto_durabilidad": "10,000 km (Crítico)",
+        "numero_parte": "FIL-DIE-TOY-001",
+        "repuesto_imagen": "assets/img/parts/filtro_acpm_hilux.png",
+        "en_existencia": true
+      }
+    ],
+    "distribucion": [
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "CADENA_TIEMPO",
+        "sistema_imagen": "assets/img/systems/timing_system_gd.png",
+        "repuesto_tipo": "Kit Cadenas (Primaria + Balancines)",
+        "repuesto_oem": "13506-0E010",
+        "repuesto_durabilidad": "300,000 km",
+        "numero_parte": "KIT-CAD-TOY-GD",
+        "repuesto_imagen": "assets/img/parts/cadena_hilux_gd.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "TENSOR",
+        "sistema_imagen": "assets/img/systems/timing_system_gd.png",
+        "repuesto_tipo": "Tensor Hidráulico Cadena",
+        "repuesto_oem": "13540-0E010",
+        "repuesto_durabilidad": "200,000 km",
+        "numero_parte": "TEN-CAD-TOY-GD",
+        "repuesto_imagen": "assets/img/parts/tensor_gd.png",
+        "en_existencia": true
+      }
+    ],
+    "encendido": [
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BUJIA",
+        "sistema_imagen": "assets/img/systems/ignition_system_gd.png",
+        "repuesto_tipo": "Bujía Precalentamiento (Glow Plug)",
+        "repuesto_oem": "19850-11010",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "PRE-TOY-GD-001",
+        "repuesto_imagen": "assets/img/parts/precalentamiento_hilux.png",
+        "en_existencia": true
+      }
+    ],
+    "enfriamiento": [
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "BOMBA_AGUA",
+        "sistema_imagen": "assets/img/systems/cooling_system_gd.png",
+        "repuesto_tipo": "Bomba Agua (Mecánica 7 palas)",
+        "repuesto_oem": "16100-09500",
+        "repuesto_durabilidad": "150,000 km",
+        "numero_parte": "BOM-AGU-TOY-GD",
+        "repuesto_imagen": "assets/img/parts/bomba_agua_revo.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "TERMOSTATO",
+        "sistema_imagen": "assets/img/systems/cooling_system_gd.png",
+        "repuesto_tipo": "Termostato 82°C (Con empaque)",
+        "repuesto_oem": "90916-03143",
+        "repuesto_durabilidad": "120,000 km",
+        "numero_parte": "TER-TOY-GD-001",
+        "repuesto_imagen": "assets/img/parts/termostato_hilux.png",
+        "en_existencia": true
+      }
+    ],
+    "lubricacion": [
+      {
+        "sistema_nombre": "SISTEMA DE LUBRICACION",
+        "sistema_repuestos": "FILTRO_ACEITE",
+        "sistema_imagen": "assets/img/systems/lube_system_gd.png",
+        "repuesto_tipo": "Elemento Filtro Aceite (Cartucho)",
+        "repuesto_oem": "04152-YZZA1",
+        "repuesto_durabilidad": "5,000 - 10,000 km",
+        "numero_parte": "FIL-ACE-TOY-ELE",
+        "repuesto_imagen": "assets/img/parts/filtro_aceite_elemento_toyota.png",
+        "en_existencia": true
+      }
+    ]
+  },
+  {
+    "id": "ENG-REN-B4D-01",
+    "codigo": "B4D / H4D",
+    "valvulas": "DOHC 12 Válvulas (4 por cilindro)",
+    "fabricante": "Renault-Nissan-Mitsubishi Alliance",
+    "presion_psi": 160,
+    "nombre_comercial": "1.0 SCe (Smart Control Efficiency)",
+    "cilindrada_cc": 999,
+    "tecnologia_inyeccion": "MPI (Inyección Multipunto)",
+    "orden_encendido": "1-2-3",
+    "relacion_compresion": "10.5:1",
+    "tipo_distribucion": "CADENA",
+    "es_interferencia": true,
+    "aceite_capacidad_lts": 3.4,
+    "aceite_viscosidad": "10W-40 (Clima Cálido) / 5W-30",
+    "filtro_aceite_oem": "15210-4201R",
+    "filtro_aire_oem": "16546-5906R",
+    "filtro_gasolina_oem": "N/A (Integrado en la Pila)",
+    "torque_culata_lbft": 55,
+    "brecha_bujia_pulg": 0.035,
+    "notas_taller": [
+  "⚠️ CULATA: Los tornillos de culata NO son reutilizables. El torque es angular extremo y se estiran.",
+  "VIBRACIÓN: Es un motor de 3 cilindros, la vibración en ralentí es característica, no necesariamente falla de soportes.",
+  "CARTER: No tiene empaque, usa silicona gris de alta temperatura. Cuidado con el exceso que pueda tapar la coladera."
+],
+    "alimentacion": [
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "INYECTOR",
+        "sistema_imagen": "assets/img/systems/fuel_system_b4d.png",
+        "repuesto_tipo": "Inyector Bosch EV14 (Verde)",
+        "repuesto_oem": "16600-2099R",
+        "repuesto_durabilidad": "120,000 km",
+        "numero_parte": "INY-REN-KWI-001",
+        "repuesto_imagen": "assets/img/parts/inyector_kwid.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "BOMBA_GASOLINA",
+        "sistema_imagen": "assets/img/systems/fuel_system_b4d.png",
+        "repuesto_tipo": "Módulo Completo Bomba (Pila)",
+        "repuesto_oem": "17202-0941R",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "BOM-GAS-REN-KWI",
+        "repuesto_imagen": "assets/img/parts/pila_gasolina_kwid.png",
+        "en_existencia": true
+      }
+    ],
+    "distribucion": [
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "CADENA_TIEMPO",
+        "sistema_imagen": "assets/img/systems/timing_system_b4d.png",
+        "repuesto_tipo": "Kit Cadena (Cadena + Guías + Piñones)",
+        "repuesto_oem": "130C1-7480R",
+        "repuesto_durabilidad": "200,000 km",
+        "numero_parte": "KIT-CAD-REN-KWI",
+        "repuesto_imagen": "assets/img/parts/cadena_kwid.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "TENSOR",
+        "sistema_imagen": "assets/img/systems/timing_system_b4d.png",
+        "repuesto_tipo": "Tensor Hidráulico de Cadena",
+        "repuesto_oem": "13070-7644R",
+        "repuesto_durabilidad": "150,000 km",
+        "numero_parte": "TEN-CAD-REN-KWI",
+        "repuesto_imagen": "assets/img/parts/tensor_kwid.png",
+        "en_existencia": true
+      }
+    ],
+    "encendido": [
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BUJIA",
+        "sistema_imagen": "assets/img/systems/ignition_system_b4d.png",
+        "repuesto_tipo": "Bujía Long-Life (Rosca M10)",
+        "repuesto_oem": "22401-1585R",
+        "repuesto_durabilidad": "40,000 km",
+        "numero_parte": "BUJ-REN-KWI-001",
+        "repuesto_imagen": "assets/img/parts/bujia_kwid.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BOBINA",
+        "sistema_imagen": "assets/img/systems/ignition_system_b4d.png",
+        "repuesto_tipo": "Bobina Individual (Tipo Lápiz)",
+        "repuesto_oem": "22433-4808R",
+        "repuesto_durabilidad": "80,000 km",
+        "numero_parte": "BOB-ENC-REN-KWI",
+        "repuesto_imagen": "assets/img/parts/bobina_kwid.png",
+        "en_existencia": true
+      }
+    ],
+    "enfriamiento": [
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "BOMBA_AGUA",
+        "sistema_imagen": "assets/img/systems/cooling_system_b4d.png",
+        "repuesto_tipo": "Bomba Agua (3 Tornillos)",
+        "repuesto_oem": "21010-9466R",
+        "repuesto_durabilidad": "90,000 km",
+        "numero_parte": "BOM-AGU-REN-KWI",
+        "repuesto_imagen": "assets/img/parts/bomba_agua_kwid.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "TERMOSTATO",
+        "sistema_imagen": "assets/img/systems/cooling_system_b4d.png",
+        "repuesto_tipo": "Caja Termostato Plástica",
+        "repuesto_oem": "11060-00Q1L",
+        "repuesto_durabilidad": "70,000 km",
+        "numero_parte": "TER-REN-KWI-001",
+        "repuesto_imagen": "assets/img/parts/termostato_kwid.png",
+        "en_existencia": true
+      }
+    ],
+    "lubricacion": [
+      {
+        "sistema_nombre": "SISTEMA DE LUBRICACION",
+        "sistema_repuestos": "FILTRO_ACEITE",
+        "sistema_imagen": "assets/img/systems/lube_system_b4d.png",
+        "repuesto_tipo": "Filtro Aceite Blindado (Pequeño)",
+        "repuesto_oem": "15210-4201R",
+        "repuesto_durabilidad": "10,000 km",
+        "numero_parte": "FIL-ACE-REN-KWI",
+        "repuesto_imagen": "assets/img/parts/filtro_aceite_renault_small.png",
+        "en_existencia": true
+      }
+    ]
+  },
+  {
+    "id": "ENG-NIS-HR16-01",
+    "codigo": "HR16DE / H4M",
+    "valvulas": "DOHC 16 Válvulas (CVTC)",
+    "fabricante": "Nissan Motor Co. / Renault",
+    "presion_psi": 175,
+    "nombre_comercial": "Pure Drive 1.6L",
+    "cilindrada_cc": 1598,
+    "tecnologia_inyeccion": "SFI (Dual Injector System en versiones nuevas)",
+    "orden_encendido": "1-3-4-2",
+    "relacion_compresion": "10.7:1",
+    "tipo_distribucion": "CADENA",
+    "es_interferencia": true,
+    "aceite_capacidad_lts": 4.3,
+    "aceite_viscosidad": "5W-30 (Recomendado) / 10W-30",
+    "filtro_aceite_oem": "15208-65F0E",
+    "filtro_aire_oem": "16546-1HK0A",
+    "filtro_gasolina_oem": "17040-1HK0B (Módulo Tanque)",
+    "torque_culata_lbft": 60,
+    "brecha_bujia_pulg": 0.044,
+    "notas_taller": [
+  "⚠️ BUJÍAS: Precaución extrema. Usa bujía rosca delgada (14mm). Intentar meter una estándar rompe la culata.",
+  "MÚLTIPLE ADMISIÓN: Los empaques se aplastan y causan 'Sistema Pobre' (P0171). Cambiar empaques antes de cambiar sensores.",
+  "FAN CLUTCH: En la Duster/Kicks, el electroventilador suele fallar la resistencia de baja velocidad."
+],
+    "alimentacion": [
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "INYECTOR",
+        "sistema_imagen": "assets/img/systems/fuel_system_hr16.png",
+        "repuesto_tipo": "Inyector Doble Chorro (Rojo/Negro)",
+        "repuesto_oem": "16600-1KT0A",
+        "repuesto_durabilidad": "150,000 km",
+        "numero_parte": "INY-NIS-HR16-001",
+        "repuesto_imagen": "assets/img/parts/inyector_march.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "BOMBA_GASOLINA",
+        "sistema_imagen": "assets/img/systems/fuel_system_hr16.png",
+        "repuesto_tipo": "Pila Bomba Gasolina (Universal Nissan)",
+        "repuesto_oem": "17040-3AN0A",
+        "repuesto_durabilidad": "120,000 km",
+        "numero_parte": "BOM-GAS-NIS-001",
+        "repuesto_imagen": "assets/img/parts/pila_gasolina_versa.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "TPS",
+        "sistema_imagen": "assets/img/systems/fuel_system_hr16.png",
+        "repuesto_tipo": "Cuerpo Aceleración Electrónico",
+        "repuesto_oem": "16119-1KT0A",
+        "repuesto_durabilidad": "180,000 km",
+        "numero_parte": "CUE-ACE-NIS-001",
+        "repuesto_imagen": "assets/img/parts/cuerpo_acel_march.png",
+        "en_existencia": true
+      }
+    ],
+    "distribucion": [
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "CADENA_TIEMPO",
+        "sistema_imagen": "assets/img/systems/timing_system_hr16.png",
+        "repuesto_tipo": "Kit Cadena Tiempo (Cadena + Guías)",
+        "repuesto_oem": "13028-1KT0A",
+        "repuesto_durabilidad": "250,000 km",
+        "numero_parte": "KIT-CAD-NIS-HR16",
+        "repuesto_imagen": "assets/img/parts/cadena_versa.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "TENSOR",
+        "sistema_imagen": "assets/img/systems/timing_system_hr16.png",
+        "repuesto_tipo": "Tensor Hidráulico Cadena",
+        "repuesto_oem": "13070-1KT0A",
+        "repuesto_durabilidad": "200,000 km",
+        "numero_parte": "TEN-CAD-NIS-HR16",
+        "repuesto_imagen": "assets/img/parts/tensor_march.png",
+        "en_existencia": true
+      }
+    ],
+    "encendido": [
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BUJIA",
+        "sistema_imagen": "assets/img/systems/ignition_system_hr16.png",
+        "repuesto_tipo": "Bujía Iridium (Rosca Delgada 14mm)",
+        "repuesto_oem": "22401-1KT1B",
+        "repuesto_durabilidad": "80,000 km",
+        "numero_parte": "BUJ-NIS-HR16-001",
+        "repuesto_imagen": "assets/img/parts/bujia_ngk_lzkar.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BOBINA",
+        "sistema_imagen": "assets/img/systems/ignition_system_hr16.png",
+        "repuesto_tipo": "Bobina Independiente (Tipo Lápiz)",
+        "repuesto_oem": "22448-1KT0A",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "BOB-ENC-NIS-HR16",
+        "repuesto_imagen": "assets/img/parts/bobina_nissan_original.png",
+        "en_existencia": true
+      }
+    ],
+    "enfriamiento": [
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "BOMBA_AGUA",
+        "sistema_imagen": "assets/img/systems/cooling_system_hr16.png",
+        "repuesto_tipo": "Bomba Agua (Polea Triangular)",
+        "repuesto_oem": "21010-1KT0A",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "BOM-AGU-NIS-HR16",
+        "repuesto_imagen": "assets/img/parts/bomba_agua_march.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "TERMOSTATO",
+        "sistema_imagen": "assets/img/systems/cooling_system_hr16.png",
+        "repuesto_tipo": "Termostato con Brida (82°C)",
+        "repuesto_oem": "21200-1KT0A",
+        "repuesto_durabilidad": "80,000 km",
+        "numero_parte": "TER-NIS-HR16-001",
+        "repuesto_imagen": "assets/img/parts/termostato_versa.png",
+        "en_existencia": true
+      }
+    ],
+    "lubricacion": [
+      {
+        "sistema_nombre": "SISTEMA DE LUBRICACION",
+        "sistema_repuestos": "FILTRO_ACEITE",
+        "sistema_imagen": "assets/img/systems/lube_system_hr16.png",
+        "repuesto_tipo": "Filtro Aceite Blindado (Pequeño)",
+        "repuesto_oem": "15208-65F0E",
+        "repuesto_durabilidad": "10,000 km",
+        "numero_parte": "FIL-ACE-NIS-001",
+        "repuesto_imagen": "assets/img/parts/filtro_aceite_nissan.png",
+        "en_existencia": true
+      }
+    ]
+  },
+  {
+    "id": "ENG-SUZ-K12C-01",
+    "codigo": "K12C / K12D",
+    "valvulas": "DOHC 16 Válvulas VVT (Dual VVT)",
+    "fabricante": "Suzuki Motor Corporation",
+    "presion_psi": 195,
+    "nombre_comercial": "1.2L Dualjet / SHVS Mild Hybrid",
+    "cilindrada_cc": 1242,
+    "tecnologia_inyeccion": "Dualjet MPI (2 Inyectores por Cilindro)",
+    "orden_encendido": "1-3-4-2",
+    "relacion_compresion": "12.5:1 (Alta Compresión)",
+    "tipo_distribucion": "CADENA",
+    "es_interferencia": true,
+    "aceite_capacidad_lts": 3.4,
+    "aceite_viscosidad": "0W-20 (Requerido) / 5W-30",
+    "filtro_aceite_oem": "16510-81420",
+    "filtro_aire_oem": "13780-81PA0",
+    "filtro_gasolina_oem": "15100-81P00 (Filtro Tanque)",
+    "torque_culata_lbft": 48,
+    "brecha_bujia_pulg": 0.040,
+    "notas_taller": [
+  "⚠️ HÍBRIDOS (SHVS): La correa de accesorios es especial y reforzada para el generador ISG. Una correa normal patinará.",
+  "GASOLINA: Requiere Extra o aditivos por su alta compresión (12.5:1) para evitar cascabeleo.",
+  "EGR: La válvula EGR suele carbonarse rápido en ciudad, causando tirones."
+],
+    "alimentacion": [
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "INYECTOR",
+        "sistema_imagen": "assets/img/systems/fuel_system_k12c.png",
+        "repuesto_tipo": "Inyector Dualjet (8 en total)",
+        "repuesto_oem": "15710-81P00",
+        "repuesto_durabilidad": "200,000 km",
+        "numero_parte": "INY-SUZ-K12C-001",
+        "repuesto_imagen": "assets/img/parts/inyector_dualjet.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "BOMBA_GASOLINA",
+        "sistema_imagen": "assets/img/systems/fuel_system_k12c.png",
+        "repuesto_tipo": "Módulo Bomba Gasolina",
+        "repuesto_oem": "15100-81PA0",
+        "repuesto_durabilidad": "150,000 km",
+        "numero_parte": "BOM-GAS-SUZ-IGN",
+        "repuesto_imagen": "assets/img/parts/pila_gasolina_ignis.png",
+        "en_existencia": true
+      }
+    ],
+    "distribucion": [
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "CADENA_TIEMPO",
+        "sistema_imagen": "assets/img/systems/timing_system_k12c.png",
+        "repuesto_tipo": "Kit Cadena (Eslabón Fino)",
+        "repuesto_oem": "12761-81P00",
+        "repuesto_durabilidad": "250,000 km",
+        "numero_parte": "KIT-CAD-SUZ-K12C",
+        "repuesto_imagen": "assets/img/parts/cadena_swift_dualjet.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "TENSOR",
+        "sistema_imagen": "assets/img/systems/timing_system_k12c.png",
+        "repuesto_tipo": "Tensor Hidráulico Cadena",
+        "repuesto_oem": "12831-81P00",
+        "repuesto_durabilidad": "200,000 km",
+        "numero_parte": "TEN-CAD-SUZ-K12C",
+        "repuesto_imagen": "assets/img/parts/tensor_suzuki_k12.png",
+        "en_existencia": true
+      }
+    ],
+    "encendido": [
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BUJIA",
+        "sistema_imagen": "assets/img/systems/ignition_system_k12c.png",
+        "repuesto_tipo": "Bujía Iridium (NGK ILZKR7D8)",
+        "repuesto_oem": "09482-00635",
+        "repuesto_durabilidad": "80,000 km",
+        "numero_parte": "BUJ-SUZ-K12C-001",
+        "repuesto_imagen": "assets/img/parts/bujia_ngk_ilzkr7.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BOBINA",
+        "sistema_imagen": "assets/img/systems/ignition_system_k12c.png",
+        "repuesto_tipo": "Bobina Independiente (COP)",
+        "repuesto_oem": "33400-81P00",
+        "repuesto_durabilidad": "120,000 km",
+        "numero_parte": "BOB-ENC-SUZ-K12C",
+        "repuesto_imagen": "assets/img/parts/bobina_ignis.png",
+        "en_existencia": true
+      }
+    ],
+    "enfriamiento": [
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "BOMBA_AGUA",
+        "sistema_imagen": "assets/img/systems/cooling_system_k12c.png",
+        "repuesto_tipo": "Bomba Agua (Polea Plana)",
+        "repuesto_oem": "17400-81P00",
+        "repuesto_durabilidad": "150,000 km",
+        "numero_parte": "BOM-AGU-SUZ-K12C",
+        "repuesto_imagen": "assets/img/parts/bomba_agua_swift_az.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "TERMOSTATO",
+        "sistema_imagen": "assets/img/systems/cooling_system_k12c.png",
+        "repuesto_tipo": "Termostato con Carcasa (88°C)",
+        "repuesto_oem": "17670-81PA0",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "TER-SUZ-K12C-001",
+        "repuesto_imagen": "assets/img/parts/termostato_ignis.png",
+        "en_existencia": true
+      }
+    ],
+    "lubricacion": [
+      {
+        "sistema_nombre": "SISTEMA DE LUBRICACION",
+        "sistema_repuestos": "FILTRO_ACEITE",
+        "sistema_imagen": "assets/img/systems/lube_system_k12c.png",
+        "repuesto_tipo": "Filtro Aceite (Rosca 3/4-16)",
+        "repuesto_oem": "16510-81420",
+        "repuesto_durabilidad": "10,000 km",
+        "numero_parte": "FIL-ACE-SUZ-SML",
+        "repuesto_imagen": "assets/img/parts/filtro_aceite_suzuki_sgp.png",
+        "en_existencia": true
+      }
+    ]
+  },
+  {
+    "id": "ENG-VW-EA211-01",
+    "codigo": "CWVA (1.6 MSI) / CZDA (1.4 TSI)",
+    "valvulas": "DOHC 16 Válvulas (Admisión Variable)",
+    "fabricante": "Volkswagen Group",
+    "presion_psi": 165,
+    "nombre_comercial": "EA211 MSI / TSI",
+    "cilindrada_cc": 1598,
+    "tecnologia_inyeccion": "MPI (1.6) / TSI (Inyección Directa 1.4)",
+    "orden_encendido": "1-3-4-2",
+    "relacion_compresion": "10.5:1 (MSI) / 10.0:1 (TSI)",
+    "tipo_distribucion": "CORREA",
+    "es_interferencia": true,
+    "aceite_capacidad_lts": 4.0,
+    "aceite_viscosidad": "5W-40 (Norma VW 502 00 / 508 88)",
+    "filtro_aceite_oem": "04E-115-561H",
+    "filtro_aire_oem": "04E-129-620A",
+    "filtro_gasolina_oem": "1S0-201-511 (Externo 4.0 Bar)",
+    "torque_culata_lbft": 30,
+    "brecha_bujia_pulg": 0.032,
+    "notas_taller": [
+  "⚠️ DOBLE CORREA: Recordar cambiar la correa pequeña trasera que mueve la bomba de agua. Si se rompe, recalienta el motor.",
+  "TERMOSTATO: La caja plástica completa se deforma. Cambiar todo el módulo, no solo el termostato interno.",
+  "CONSUMO ACEITE (1.6): Es normal un consumo de hasta 700ml/1000km según VW. Vigilar nivel constantemente."
+],
+    "alimentacion": [
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "INYECTOR",
+        "sistema_imagen": "assets/img/systems/fuel_system_ea211.png",
+        "repuesto_tipo": "Inyector Multipunto (Violeta - 1.6 MSI)",
+        "repuesto_oem": "04E-906-031E",
+        "repuesto_durabilidad": "150,000 km",
+        "numero_parte": "INY-VW-MSI-001",
+        "repuesto_imagen": "assets/img/parts/inyector_vw_msi.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "BOMBA_GASOLINA",
+        "sistema_imagen": "assets/img/systems/fuel_system_ea211.png",
+        "repuesto_tipo": "Módulo Bomba Combustible",
+        "repuesto_oem": "2Q0-919-051",
+        "repuesto_durabilidad": "120,000 km",
+        "numero_parte": "BOM-GAS-VW-001",
+        "repuesto_imagen": "assets/img/parts/pila_gasolina_polo.png",
+        "en_existencia": true
+      }
+    ],
+    "distribucion": [
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "CORREA_DENTADA",
+        "sistema_imagen": "assets/img/systems/timing_system_ea211.png",
+        "repuesto_tipo": "Kit Distribución (Correa + Tensores)",
+        "repuesto_oem": "04E-198-119",
+        "repuesto_durabilidad": "120,000 km (Revisar a los 60k)",
+        "numero_parte": "KIT-COR-VW-EA211",
+        "repuesto_imagen": "assets/img/parts/correa_tiempo_vw.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "CORREA_BOMBA",
+        "sistema_imagen": "assets/img/systems/timing_system_ea211.png",
+        "repuesto_tipo": "Correa Pequeña Bomba Agua (Trasera)",
+        "repuesto_oem": "04E-121-605K",
+        "repuesto_durabilidad": "Cambiar junto con distribución",
+        "numero_parte": "COR-BOM-VW-EA211",
+        "repuesto_imagen": "assets/img/parts/correa_bomba_agua_vw.png",
+        "en_existencia": true
+      }
+    ],
+    "encendido": [
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BUJIA",
+        "sistema_imagen": "assets/img/systems/ignition_system_ea211.png",
+        "repuesto_tipo": "Bujía Iridium/Platino (Long Life)",
+        "repuesto_oem": "04E-905-601",
+        "repuesto_durabilidad": "60,000 km",
+        "numero_parte": "BUJ-VW-EA211-001",
+        "repuesto_imagen": "assets/img/parts/bujia_ngk_vw.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BOBINA",
+        "sistema_imagen": "assets/img/systems/ignition_system_ea211.png",
+        "repuesto_tipo": "Bobina Lápiz (Cabeza Cuadrada)",
+        "repuesto_oem": "04E-905-110K",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "BOB-ENC-VW-EA211",
+        "repuesto_imagen": "assets/img/parts/bobina_vw_msi.png",
+        "en_existencia": true
+      }
+    ],
+    "enfriamiento": [
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "BOMBA_AGUA",
+        "sistema_imagen": "assets/img/systems/cooling_system_ea211.png",
+        "repuesto_tipo": "Módulo Termostato Completo (Con Bomba)",
+        "repuesto_oem": "04E-121-600AL",
+        "repuesto_durabilidad": "90,000 km",
+        "numero_parte": "BOM-AGU-VW-MOD",
+        "repuesto_imagen": "assets/img/parts/caja_termostato_vw_ea211.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "TERMOSTATO",
+        "sistema_imagen": "assets/img/systems/cooling_system_ea211.png",
+        "repuesto_tipo": "Termostato Interno (87°C)",
+        "repuesto_oem": "04E-121-113G",
+        "repuesto_durabilidad": "Cambiar con el módulo",
+        "numero_parte": "TER-VW-EA211-001",
+        "repuesto_imagen": "assets/img/parts/termostato_vw_interno.png",
+        "en_existencia": true
+      }
+    ],
+    "lubricacion": [
+      {
+        "sistema_nombre": "SISTEMA DE LUBRICACION",
+        "sistema_repuestos": "FILTRO_ACEITE",
+        "sistema_imagen": "assets/img/systems/lube_system_ea211.png",
+        "repuesto_tipo": "Filtro Aceite Blindado (Negro)",
+        "repuesto_oem": "04E-115-561H",
+        "repuesto_durabilidad": "10,000 km (Vigilar nivel)",
+        "numero_parte": "FIL-ACE-VW-EA211",
+        "repuesto_imagen": "assets/img/parts/filtro_aceite_vw.png",
+        "en_existencia": true
+      }
+    ]
+  },
+  {
+    "id": "ENG-NIS-YD25-01",
+    "codigo": "YD25DDTi (High Power)",
+    "valvulas": "DOHC 16 Válvulas (Common Rail)",
+    "fabricante": "Nissan Diesel Motor Co.",
+    "presion_psi": 350,
+    "nombre_comercial": "2.5L DDTi VGS Turbo",
+    "cilindrada_cc": 2488,
+    "tecnologia_inyeccion": "CRDI (Denso Common Rail)",
+    "orden_encendido": "1-3-4-2",
+    "relacion_compresion": "15.0:1",
+    "tipo_distribucion": "CADENA",
+    "es_interferencia": true,
+    "aceite_capacidad_lts": 7.5,
+    "aceite_viscosidad": "5W-30 (ACEA C3 DPF) / 10W-30 (Sin DPF)",
+    "filtro_aceite_oem": "15208-BN30A",
+    "filtro_aire_oem": "16546-4KV0A (NP300)",
+    "filtro_gasolina_oem": "16403-4KV0A (Trampa Agua)",
+    "torque_culata_lbft": 90,
+    "brecha_bujia_pulg": 0,
+    "notas_taller": [
+  "⚠️ VÁLVULA SCV: Falla #1 de ralentí inestable. Se pega la válvula de control de succión en la bomba de alta.",
+  "TURBO VGT: El actuador electrónico del turbo falla por acumulación de hollín si se maneja muy suave.",
+  "CADENA: La NP300 moderna usa doble cadena. Revisar tensores hidráulicos si hay ruido al encender en frío."
+],
+    "alimentacion": [
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "INYECTOR",
+        "sistema_imagen": "assets/img/systems/fuel_system_yd25.png",
+        "repuesto_tipo": "Inyector Denso Piezoeléctrico",
+        "repuesto_oem": "16600-5X00A",
+        "repuesto_durabilidad": "140,000 km",
+        "numero_parte": "INY-NIS-NP300-001",
+        "repuesto_imagen": "assets/img/parts/inyector_np300.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "REGULADOR",
+        "sistema_imagen": "assets/img/systems/fuel_system_yd25.png",
+        "repuesto_tipo": "Válvula Control Succión (SCV)",
+        "repuesto_oem": "A6860-LC10A",
+        "repuesto_durabilidad": "80,000 km",
+        "numero_parte": "VAL-SCV-NIS-001",
+        "repuesto_imagen": "assets/img/parts/valvula_scv_denso.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "FILTRO_GASOLINA",
+        "sistema_imagen": "assets/img/systems/fuel_system_yd25.png",
+        "repuesto_tipo": "Filtro ACPM Blindado",
+        "repuesto_oem": "16403-4KV0A",
+        "repuesto_durabilidad": "10,000 km (Crítico)",
+        "numero_parte": "FIL-DIE-NIS-NP300",
+        "repuesto_imagen": "assets/img/parts/filtro_acpm_np300.png",
+        "en_existencia": true
+      }
+    ],
+    "distribucion": [
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "CADENA_TIEMPO",
+        "sistema_imagen": "assets/img/systems/timing_system_yd25.png",
+        "repuesto_tipo": "Kit Distribución (Doble Cadena)",
+        "repuesto_oem": "13028-AD212",
+        "repuesto_durabilidad": "200,000 km",
+        "numero_parte": "KIT-CAD-NIS-YD25",
+        "repuesto_imagen": "assets/img/parts/kit_cadena_yd25_doble.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "TENSOR",
+        "sistema_imagen": "assets/img/systems/timing_system_yd25.png",
+        "repuesto_tipo": "Tensor Hidráulico (Superior/Inferior)",
+        "repuesto_oem": "13070-BN310",
+        "repuesto_durabilidad": "150,000 km",
+        "numero_parte": "TEN-CAD-NIS-YD25",
+        "repuesto_imagen": "assets/img/parts/tensores_yd25.png",
+        "en_existencia": true
+      }
+    ],
+    "encendido": [
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BUJIA",
+        "sistema_imagen": "assets/img/systems/ignition_system_yd25.png",
+        "repuesto_tipo": "Bujía Precalentamiento (Cerámica)",
+        "repuesto_oem": "11065-5X00A",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "PRE-NIS-NP300-001",
+        "repuesto_imagen": "assets/img/parts/precalentamiento_np300.png",
+        "en_existencia": true
+      }
+    ],
+    "enfriamiento": [
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "BOMBA_AGUA",
+        "sistema_imagen": "assets/img/systems/cooling_system_yd25.png",
+        "repuesto_tipo": "Bomba Agua (Viscoso Fan Clutch)",
+        "repuesto_oem": "21010-4KV0A",
+        "repuesto_durabilidad": "120,000 km",
+        "numero_parte": "BOM-AGU-NIS-NP300",
+        "repuesto_imagen": "assets/img/parts/bomba_agua_np300.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "TERMOSTATO",
+        "sistema_imagen": "assets/img/systems/cooling_system_yd25.png",
+        "repuesto_tipo": "Termostato 82°C",
+        "repuesto_oem": "21200-5X00A",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "TER-NIS-YD25-001",
+        "repuesto_imagen": "assets/img/parts/termostato_nissan_diesel.png",
+        "en_existencia": true
+      }
+    ],
+    "lubricacion": [
+      {
+        "sistema_nombre": "SISTEMA DE LUBRICACION",
+        "sistema_repuestos": "FILTRO_ACEITE",
+        "sistema_imagen": "assets/img/systems/lube_system_yd25.png",
+        "repuesto_tipo": "Filtro Aceite Blindado (Rosca M20)",
+        "repuesto_oem": "15208-BN30A",
+        "repuesto_durabilidad": "5,000 km (Uso Severo)",
+        "numero_parte": "FIL-ACE-NIS-DIE",
+        "repuesto_imagen": "assets/img/parts/filtro_aceite_nissan_diesel.png",
+        "en_existencia": true
+      }
+    ]
+  },
+  {
+    "id": "ENG-REN-KTYPE-01",
+    "codigo": "K7M (8V) / K4M (16V)",
+    "valvulas": "SOHC 8V (Balancines) / DOHC 16V (Hidráulicos)",
+    "fabricante": "Renault (Sofasa / Dacia)",
+    "presion_psi": 155,
+    "nombre_comercial": "1.6L Hi-Torque / 16V",
+    "cilindrada_cc": 1598,
+    "tecnologia_inyeccion": "MPI (Inyección Multipunto)",
+    "orden_encendido": "1-3-4-2",
+    "relacion_compresion": "9.5:1 (8V) / 10.0:1 (16V)",
+    "tipo_distribucion": "CORREA",
+    "es_interferencia": true,
+    "aceite_capacidad_lts": 4.8,
+    "aceite_viscosidad": "10W-40 (Recomendado) / 15W-40 (Alto Km)",
+    "filtro_aceite_oem": "7700274177",
+    "filtro_aire_oem": "8200431051 (Rectangular)",
+    "filtro_gasolina_oem": "7700845961 (Externo en modelos viejos)",
+    "torque_culata_lbft": 20,
+    "brecha_bujia_pulg": 0.035,
+    "notas_taller": [
+  "⚠️ DISTRIBUCIÓN (16V): La polea del cigüeñal NO tiene cuña (es loca). Obligatorio usar herramientas de bloqueo o se doblan válvulas.",
+  "BOBINAS: Proteger del agua. En el Sandero/Duster el agua del parabrisas cae sobre las bobinas y las oxida.",
+  "CAJA TERMOSTATO: Fuga refrigerante común por la unión plástica. Revisar olor a dulce en el motor."
+],
+    "alimentacion": [
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "INYECTOR",
+        "sistema_imagen": "assets/img/systems/fuel_system_ktype.png",
+        "repuesto_tipo": "Inyector Pico Corto (Siemens Deka)",
+        "repuesto_oem": "8200128959",
+        "repuesto_durabilidad": "120,000 km",
+        "numero_parte": "INY-REN-K4M-001",
+        "repuesto_imagen": "assets/img/parts/inyector_clio_k4m.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "BOMBA_GASOLINA",
+        "sistema_imagen": "assets/img/systems/fuel_system_ktype.png",
+        "repuesto_tipo": "Módulo Completo (Pila + Flotador)",
+        "repuesto_oem": "17202-4388R",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "BOM-GAS-REN-LOG",
+        "repuesto_imagen": "assets/img/parts/pila_gasolina_logan.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "IAC",
+        "sistema_imagen": "assets/img/systems/fuel_system_ktype.png",
+        "repuesto_tipo": "Válvula IAC (Punta Cónica - Motores con Guaya)",
+        "repuesto_oem": "82000335501",
+        "repuesto_durabilidad": "60,000 km",
+        "numero_parte": "IAC-REN-K7M-001",
+        "repuesto_imagen": "assets/img/parts/iac_renault.png",
+        "en_existencia": true
+      }
+    ],
+    "distribucion": [
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "CORREA_DENTADA",
+        "sistema_imagen": "assets/img/systems/timing_system_ktype.png",
+        "repuesto_tipo": "Kit Distribución (Correa + Tensor + Patín)",
+        "repuesto_oem": "130C1-0178R (16V) / 7701477024 (8V)",
+        "repuesto_durabilidad": "50,000 km (Crítico en Renault)",
+        "numero_parte": "KIT-COR-REN-K4M",
+        "repuesto_imagen": "assets/img/parts/kit_reparticion_k4m.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "PINON_CIGUENAL",
+        "sistema_imagen": "assets/img/systems/timing_system_ktype.png",
+        "repuesto_tipo": "Piñón Cigüeñal (Loco - Sin cuña)",
+        "repuesto_oem": "8200313629",
+        "repuesto_durabilidad": "Revisar en cada cambio correa",
+        "numero_parte": "PIN-CIG-REN-K4M",
+        "repuesto_imagen": "assets/img/parts/pinon_ciguenal_k4m.png",
+        "en_existencia": true
+      }
+    ],
+    "encendido": [
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BUJIA",
+        "sistema_imagen": "assets/img/systems/ignition_system_ktype.png",
+        "repuesto_tipo": "Bujía 2 Electrodos (Original Renault)",
+        "repuesto_oem": "7700500168",
+        "repuesto_durabilidad": "30,000 km",
+        "numero_parte": "BUJ-REN-2ELEC",
+        "repuesto_imagen": "assets/img/parts/bujia_renault_doble.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BOBINA",
+        "sistema_imagen": "assets/img/systems/ignition_system_ktype.png",
+        "repuesto_tipo": "Bobina Lápiz (Para K4M 16V)",
+        "repuesto_oem": "7700875000",
+        "repuesto_durabilidad": "60,000 km",
+        "numero_parte": "BOB-ENC-REN-K4M",
+        "repuesto_imagen": "assets/img/parts/bobina_valeo_k4m.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "CABLE_ALTA",
+        "sistema_imagen": "assets/img/systems/ignition_system_ktype.png",
+        "repuesto_tipo": "Cables de Alta (Para K7M 8V)",
+        "repuesto_oem": "8200506297",
+        "repuesto_durabilidad": "50,000 km",
+        "numero_parte": "CAB-ALT-REN-K7M",
+        "repuesto_imagen": "assets/img/parts/cables_alta_logan.png",
+        "en_existencia": true
+      }
+    ],
+    "enfriamiento": [
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "BOMBA_AGUA",
+        "sistema_imagen": "assets/img/systems/cooling_system_ktype.png",
+        "repuesto_tipo": "Bomba Agua (Cuerpo Aluminio)",
+        "repuesto_oem": "7700274330",
+        "repuesto_durabilidad": "50,000 km (Cambiar con correa)",
+        "numero_parte": "BOM-AGU-REN-K4M",
+        "repuesto_imagen": "assets/img/parts/bomba_agua_k4m.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "TERMOSTATO",
+        "sistema_imagen": "assets/img/systems/cooling_system_ktype.png",
+        "repuesto_tipo": "Carcasa Termostato Plástica Completa",
+        "repuesto_oem": "8200561434",
+        "repuesto_durabilidad": "40,000 km (Falla común)",
+        "numero_parte": "CAJ-TER-REN-K4M",
+        "repuesto_imagen": "assets/img/parts/caja_termostato_logan.png",
+        "en_existencia": true
+      }
+    ],
+    "lubricacion": [
+      {
+        "sistema_nombre": "SISTEMA DE LUBRICACION",
+        "sistema_repuestos": "FILTRO_ACEITE",
+        "sistema_imagen": "assets/img/systems/lube_system_ktype.png",
+        "repuesto_tipo": "Filtro Aceite (Rosca M20x1.5)",
+        "repuesto_oem": "7700274177",
+        "repuesto_durabilidad": "10,000 km",
+        "numero_parte": "FIL-ACE-REN-GEN",
+        "repuesto_imagen": "assets/img/parts/filtro_aceite_renault_original.png",
+        "en_existencia": true
+      }
+    ]
+  },
+  {
+    "id": "ENG-HYU-G4LE-01",
+    "codigo": "G4LE (Kappa II GDI HEV)",
+    "valvulas": "DOHC 16 Válvulas (Ciclo Atkinson)",
+    "fabricante": "Hyundai Motor Group",
+    "presion_psi": 180,
+    "nombre_comercial": "1.6 GDI Hybrid",
+    "cilindrada_cc": 1580,
+    "tecnologia_inyeccion": "GDI (Inyección Directa de Gasolina)",
+    "orden_encendido": "1-3-4-2",
+    "relacion_compresion": "13.0:1 (Muy Alta)",
+    "tipo_distribucion": "CADENA",
+    "es_interferencia": true,
+    "aceite_capacidad_lts": 3.8,
+    "aceite_viscosidad": "0W-20 (Estricto - API SN Plus/SP)",
+    "filtro_aceite_oem": "26300-35504",
+    "filtro_aire_oem": "28113-G2100 (Niro/Ioniq)",
+    "filtro_gasolina_oem": "31112-C9000 (Filtro Tanque)",
+    "torque_culata_lbft": 50,
+    "brecha_bujia_pulg": 0.040,
+    "notas_taller": [
+  "⚠️ REFRIGERANTES: Sistema doble. Motor usa verde/rosa, Inversor usa AZUL dieléctrico. ¡Jamás mezclar o cortocircuito!",
+  "CORREA HSG: La correa del generador híbrido es de tensión alta. Revisar grietas en cada mantenimiento.",
+  "LIMPIEZA: Al ser GDI, requiere limpieza de válvulas de admisión cada 50.000 km por carbonilla."
+],
+    "alimentacion": [
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "INYECTOR",
+        "sistema_imagen": "assets/img/systems/fuel_system_g4le.png",
+        "repuesto_tipo": "Inyector GDI (Alta Presión)",
+        "repuesto_oem": "35310-03400",
+        "repuesto_durabilidad": "120,000 km",
+        "numero_parte": "INY-HYU-G4LE-001",
+        "repuesto_imagen": "assets/img/parts/inyector_gdi_niro.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "BOMBA_GASOLINA",
+        "sistema_imagen": "assets/img/systems/fuel_system_g4le.png",
+        "repuesto_tipo": "Bomba Alta Presión (En Culata)",
+        "repuesto_oem": "35320-2B220",
+        "repuesto_durabilidad": "150,000 km",
+        "numero_parte": "BOM-ALT-HYU-GDI",
+        "repuesto_imagen": "assets/img/parts/bomba_alta_g4le.png",
+        "en_existencia": true
+      }
+    ],
+    "distribucion": [
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "CADENA_TIEMPO",
+        "sistema_imagen": "assets/img/systems/timing_system_g4le.png",
+        "repuesto_tipo": "Kit Cadena Distribución",
+        "repuesto_oem": "24321-2B600",
+        "repuesto_durabilidad": "200,000 km",
+        "numero_parte": "KIT-CAD-HYU-G4LE",
+        "repuesto_imagen": "assets/img/parts/cadena_niro.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "TENSOR",
+        "sistema_imagen": "assets/img/systems/timing_system_g4le.png",
+        "repuesto_tipo": "Tensor Hidráulico Cadena",
+        "repuesto_oem": "24410-2B700",
+        "repuesto_durabilidad": "150,000 km",
+        "numero_parte": "TEN-CAD-HYU-G4LE",
+        "repuesto_imagen": "assets/img/parts/tensor_g4le.png",
+        "en_existencia": true
+      }
+    ],
+    "encendido": [
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BUJIA",
+        "sistema_imagen": "assets/img/systems/ignition_system_g4le.png",
+        "repuesto_tipo": "Bujía Iridium (Específica Híbrido)",
+        "repuesto_oem": "18846-10060",
+        "repuesto_durabilidad": "100,000 km (Intervalo largo)",
+        "numero_parte": "BUJ-HYU-G4LE-001",
+        "repuesto_imagen": "assets/img/parts/bujia_iridium_niro.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BOBINA",
+        "sistema_imagen": "assets/img/systems/ignition_system_g4le.png",
+        "repuesto_tipo": "Bobina Encendido (COP)",
+        "repuesto_oem": "27301-03200",
+        "repuesto_durabilidad": "120,000 km",
+        "numero_parte": "BOB-ENC-HYU-G4LE",
+        "repuesto_imagen": "assets/img/parts/bobina_g4le.png",
+        "en_existencia": true
+      }
+    ],
+    "enfriamiento": [
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "BOMBA_AGUA",
+        "sistema_imagen": "assets/img/systems/cooling_system_g4le.png",
+        "repuesto_tipo": "Bomba Agua Mecánica (Motor)",
+        "repuesto_oem": "25100-03010",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "BOM-AGU-HYU-KAP",
+        "repuesto_imagen": "assets/img/parts/bomba_agua_kappa2.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "TERMOSTATO",
+        "sistema_imagen": "assets/img/systems/cooling_system_g4le.png",
+        "repuesto_tipo": "Termostato 88°C",
+        "repuesto_oem": "25500-2B000",
+        "repuesto_durabilidad": "80,000 km",
+        "numero_parte": "TER-HYU-G4LE-001",
+        "repuesto_imagen": "assets/img/parts/termostato_kia.png",
+        "en_existencia": true
+      }
+    ],
+    "lubricacion": [
+      {
+        "sistema_nombre": "SISTEMA DE LUBRICACION",
+        "sistema_repuestos": "FILTRO_ACEITE",
+        "sistema_imagen": "assets/img/systems/lube_system_g4le.png",
+        "repuesto_tipo": "Filtro Aceite (Rosca M20 - Azul)",
+        "repuesto_oem": "26300-35504",
+        "repuesto_durabilidad": "10,000 km",
+        "numero_parte": "FIL-ACE-HYU-001",
+        "repuesto_imagen": "assets/img/parts/filtro_aceite_azul.png",
+        "en_existencia": true
+      }
+    ]
+  },
+  {
+    "id": "ENG-CUM-ISF2.8-01",
+    "codigo": "ISF 2.8",
+    "valvulas": "SOHC 16 Válvulas (Un solo árbol, 4 válvulas por cilindro)",
+    "fabricante": "Beijing Foton Cummins Engine Co (BFCEC)",
+    "presion_psi": 450,
+    "nombre_comercial": "Cummins ISF 2.8 Light Duty",
+    "cilindrada_cc": 2776,
+    "tecnologia_inyeccion": "CRDI (Bosch Common Rail Gen 2)",
+    "orden_encendido": "1-3-4-2",
+    "relacion_compresion": "16.5:1",
+    "tipo_distribucion": "CADENA",
+    "es_interferencia": true,
+    "aceite_capacidad_lts": 6.5,
+    "aceite_viscosidad": "15W-40 (API CJ-4 / CI-4 Plus)",
+    "filtro_aceite_oem": "LF16352 (Referencia Fleetguard - La Biblia)",
+    "filtro_aire_oem": "AH-FOT-001 (Variable según carrocería)",
+    "filtro_gasolina_oem": "FS19925 (Separador Agua - Crítico)",
+    "torque_culata_lbft": 100,
+    "brecha_bujia_pulg": 0,
+    "notas_taller": [
+  "⚠️ CADENA TRASERA: La distribución está entre el motor y la caja. Para cambiarla hay que bajar la transmisión.",
+  "FILTRACIÓN: Motor intolerante a filtros genéricos. Usar estrictamente Fleetguard o originales Foton.",
+  "FAN CLUTCH: El ventilador viscoso falla frecuentemente, causando recalentamiento en subidas largas."
+],
+    "alimentacion": [
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "INYECTOR",
+        "sistema_imagen": "assets/img/systems/fuel_system_isf28.png",
+        "repuesto_tipo": "Inyector Bosch CRIN (Common Rail)",
+        "repuesto_oem": "0445110376",
+        "repuesto_durabilidad": "150,000 km (Si se usa filtro Fleetguard)",
+        "numero_parte": "INY-CUM-ISF-001",
+        "repuesto_imagen": "assets/img/parts/inyector_bosch_foton.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "BOMBA_GASOLINA",
+        "sistema_imagen": "assets/img/systems/fuel_system_isf28.png",
+        "repuesto_tipo": "Bomba de Alta Presión (CP1H)",
+        "repuesto_oem": "5259557",
+        "repuesto_durabilidad": "200,000 km",
+        "numero_parte": "BOM-ALT-CUM-ISF",
+        "repuesto_imagen": "assets/img/parts/bomba_alta_cummins.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "FILTRO_GASOLINA",
+        "sistema_imagen": "assets/img/systems/fuel_system_isf28.png",
+        "repuesto_tipo": "Filtro Trampa de Agua (Plástico)",
+        "repuesto_oem": "FS19925",
+        "repuesto_durabilidad": "10,000 km (Cambio obligatorio)",
+        "numero_parte": "FIL-DIE-CUM-SEP",
+        "repuesto_imagen": "assets/img/parts/filtro_acpm_fleetguard.png",
+        "en_existencia": true
+      }
+    ],
+    "distribucion": [
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "CADENA_TIEMPO",
+        "sistema_imagen": "assets/img/systems/timing_system_isf28.png",
+        "repuesto_tipo": "Kit Cadena Trasera (Lado Volante)",
+        "repuesto_oem": "5267246",
+        "repuesto_durabilidad": "300,000 km",
+        "numero_parte": "KIT-CAD-CUM-ISF",
+        "repuesto_imagen": "assets/img/parts/cadena_isf28.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "TENSOR",
+        "sistema_imagen": "assets/img/systems/timing_system_isf28.png",
+        "repuesto_tipo": "Tensor Hidráulico Cadena",
+        "repuesto_oem": "5259233",
+        "repuesto_durabilidad": "200,000 km",
+        "numero_parte": "TEN-CAD-CUM-ISF",
+        "repuesto_imagen": "assets/img/parts/tensor_cummins.png",
+        "en_existencia": true
+      }
+    ],
+    "encendido": [
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BUJIA",
+        "sistema_imagen": "assets/img/systems/ignition_system_isf28.png",
+        "repuesto_tipo": "Rejilla Calefactora (Grid Heater - No usa bujía)",
+        "repuesto_oem": "5270720",
+        "repuesto_durabilidad": "Vida útil del motor",
+        "numero_parte": "RES-CAL-CUM-001",
+        "repuesto_imagen": "assets/img/parts/grid_heater_cummins.png",
+        "en_existencia": true
+      }
+    ],
+    "enfriamiento": [
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "BOMBA_AGUA",
+        "sistema_imagen": "assets/img/systems/cooling_system_isf28.png",
+        "repuesto_tipo": "Bomba Agua (Cuerpo Hierro)",
+        "repuesto_oem": "5269784",
+        "repuesto_durabilidad": "150,000 km",
+        "numero_parte": "BOM-AGU-CUM-ISF",
+        "repuesto_imagen": "assets/img/parts/bomba_agua_foton.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "TERMOSTATO",
+        "sistema_imagen": "assets/img/systems/cooling_system_isf28.png",
+        "repuesto_tipo": "Termostato 82°C (Tipo Cápsula)",
+        "repuesto_oem": "5257076",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "TER-CUM-ISF-001",
+        "repuesto_imagen": "assets/img/parts/termostato_cummins.png",
+        "en_existencia": true
+      }
+    ],
+    "lubricacion": [
+      {
+        "sistema_nombre": "SISTEMA DE LUBRICACION",
+        "sistema_repuestos": "FILTRO_ACEITE",
+        "sistema_imagen": "assets/img/systems/lube_system_isf28.png",
+        "repuesto_tipo": "Filtro Aceite Blindado (Fleetguard LF16352)",
+        "repuesto_oem": "5262313",
+        "repuesto_durabilidad": "10,000 km (Estricto)",
+        "numero_parte": "FIL-ACE-FLE-LF",
+        "repuesto_imagen": "assets/img/parts/filtro_fleetguard_lf16352.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE LUBRICACION",
+        "sistema_repuestos": "ENFRIADOR_ACEITE",
+        "sistema_imagen": "assets/img/systems/lube_system_isf28.png",
+        "repuesto_tipo": "Enfriador de Aceite (Cooler)",
+        "repuesto_oem": "5266955",
+        "repuesto_durabilidad": "200,000 km",
+        "numero_parte": "ENF-ACE-CUM-ISF",
+        "repuesto_imagen": "assets/img/parts/cooler_aceite_foton.png",
+        "en_existencia": true
+      }
+    ]
+  },
+  {
+    "id": "ENG-FOR-DRAGON-01",
+    "codigo": "1.5L EcoBoost (Dragon)",
+    "valvulas": "DOHC 12 Válvulas (Ti-VCT - 3 Cilindros)",
+    "fabricante": "Ford Motor Company",
+    "presion_psi": 160,
+    "nombre_comercial": "1.5L EcoBoost I3",
+    "cilindrada_cc": 1497,
+    "tecnologia_inyeccion": "GDI (Inyección Directa) + PFI (Puerto)",
+    "orden_encendido": "1-2-3",
+    "relacion_compresion": "11.0:1",
+    "tipo_distribucion": "CADENA",
+    "es_interferencia": true,
+    "aceite_capacidad_lts": 4.7,
+    "aceite_viscosidad": "5W-20 (Sintético - Norma WSS-M2C960-A1)",
+    "filtro_aceite_oem": "AA5Z-6714-A (Motorcraft FL-910S)",
+    "filtro_aire_oem": "JX6Z-9601-A (Bronco Sport)",
+    "filtro_gasolina_oem": "N/A (Filtro de por vida en tanque)",
+    "torque_culata_lbft": 40,
+    "brecha_bujia_pulg": 0.028,
+    "notas_taller": [
+  "⚠️ VIBRACIÓN: Si vibra excesivamente en D (Drive), revisar el soporte hidráulico derecho. Suele reventarse.",
+  "BOMBA ACEITE: Usa correa húmeda en el cárter. Requiere aceite Ford WSS-M2C960-A1 para no degradarse.",
+  "RUIDO: Los inyectores de alta presión suenan fuerte (clic metálico), es operación normal."
+],
+    "alimentacion": [
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "INYECTOR",
+        "sistema_imagen": "assets/img/systems/fuel_system_dragon.png",
+        "repuesto_tipo": "Inyector GDI (Alta Presión)",
+        "repuesto_oem": "GN1Z-9F593-A",
+        "repuesto_durabilidad": "120,000 km",
+        "numero_parte": "INY-FOR-DRA-001",
+        "repuesto_imagen": "assets/img/parts/inyector_gdi_ford.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "BOMBA_GASOLINA",
+        "sistema_imagen": "assets/img/systems/fuel_system_dragon.png",
+        "repuesto_tipo": "Bomba de Alta Presión (Montada en Culata)",
+        "repuesto_oem": "GN1Z-9350-A",
+        "repuesto_durabilidad": "150,000 km",
+        "numero_parte": "BOM-ALT-FOR-DRA",
+        "repuesto_imagen": "assets/img/parts/bomba_alta_bronco.png",
+        "en_existencia": true
+      }
+    ],
+    "distribucion": [
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "CADENA_TIEMPO",
+        "sistema_imagen": "assets/img/systems/timing_system_dragon.png",
+        "repuesto_tipo": "Kit Cadena (Principal)",
+        "repuesto_oem": "JX6Z-6268-A",
+        "repuesto_durabilidad": "250,000 km",
+        "numero_parte": "KIT-CAD-FOR-DRA",
+        "repuesto_imagen": "assets/img/parts/cadena_dragon.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "TENSOR",
+        "sistema_imagen": "assets/img/systems/timing_system_dragon.png",
+        "repuesto_tipo": "Tensor Hidráulico Cadena",
+        "repuesto_oem": "GN1Z-6K254-A",
+        "repuesto_durabilidad": "200,000 km",
+        "numero_parte": "TEN-CAD-FOR-DRA",
+        "repuesto_imagen": "assets/img/parts/tensor_ford_dragon.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "OTRO",
+        "sistema_imagen": "assets/img/systems/timing_system_dragon.png",
+        "repuesto_tipo": "Correa Húmeda Bomba Aceite (BIO)",
+        "repuesto_oem": "GN1Z-6B209-A",
+        "repuesto_durabilidad": "240,000 km (OJO: Usar aceite correcto)",
+        "numero_parte": "COR-BIO-FOR-DRA",
+        "repuesto_imagen": "assets/img/parts/correa_bomba_aceite_ford.png",
+        "en_existencia": true
+      }
+    ],
+    "encendido": [
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BUJIA",
+        "sistema_imagen": "assets/img/systems/ignition_system_dragon.png",
+        "repuesto_tipo": "Bujía Iridium (Motorcraft SP-543)",
+        "repuesto_oem": "CYFS-12Y-PCT",
+        "repuesto_durabilidad": "60,000 km",
+        "numero_parte": "BUJ-FOR-DRA-001",
+        "repuesto_imagen": "assets/img/parts/bujia_motorcraft_iridium.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BOBINA",
+        "sistema_imagen": "assets/img/systems/ignition_system_dragon.png",
+        "repuesto_tipo": "Bobina COP (3 Pines)",
+        "repuesto_oem": "GN1Z-12029-A",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "BOB-ENC-FOR-DRA",
+        "repuesto_imagen": "assets/img/parts/bobina_ford_3cil.png",
+        "en_existencia": true
+      }
+    ],
+    "enfriamiento": [
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "BOMBA_AGUA",
+        "sistema_imagen": "assets/img/systems/cooling_system_dragon.png",
+        "repuesto_tipo": "Bomba Agua (Polea Lisa)",
+        "repuesto_oem": "GN1Z-8501-A",
+        "repuesto_durabilidad": "120,000 km",
+        "numero_parte": "BOM-AGU-FOR-DRA",
+        "repuesto_imagen": "assets/img/parts/bomba_agua_dragon.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "TERMOSTATO",
+        "sistema_imagen": "assets/img/systems/cooling_system_dragon.png",
+        "repuesto_tipo": "Carcasa Termostato (Salida Agua)",
+        "repuesto_oem": "GN1Z-8A586-B",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "TER-FOR-DRA-001",
+        "repuesto_imagen": "assets/img/parts/termostato_bronco.png",
+        "en_existencia": true
+      }
+    ],
+    "lubricacion": [
+      {
+        "sistema_nombre": "SISTEMA DE LUBRICACION",
+        "sistema_repuestos": "FILTRO_ACEITE",
+        "sistema_imagen": "assets/img/systems/lube_system_dragon.png",
+        "repuesto_tipo": "Filtro Aceite Motorcraft FL-910S",
+        "repuesto_oem": "AA5Z-6714-A",
+        "repuesto_durabilidad": "8,000 km",
+        "numero_parte": "FIL-ACE-MOT-910",
+        "repuesto_imagen": "assets/img/parts/filtro_motorcraft_fl910s.png",
+        "en_existencia": true
+      }
+    ]
+  },
+  {
+    "id": "ENG-FIA-FIREFLY-1.3-01",
+    "codigo": "GSE N4 (Firefly 1.3)",
+    "valvulas": "SOHC 8 Válvulas (2 por cilindro con VVT)",
+    "fabricante": "Stellantis (Fiat Powertrain)",
+    "presion_psi": 170,
+    "nombre_comercial": "Firefly 1.3 GSE",
+    "cilindrada_cc": 1332,
+    "tecnologia_inyeccion": "MPI (Inyección Multipunto Indirecta)",
+    "orden_encendido": "1-3-4-2",
+    "relacion_compresion": "13.2:1 (Altísima para ser Indirecta)",
+    "tipo_distribucion": "CADENA",
+    "es_interferencia": true,
+    "aceite_capacidad_lts": 3.5,
+    "aceite_viscosidad": "0W-20 (Norma Fiat 9.55535-GSX)",
+    "filtro_aceite_oem": "46342898 (Mopar)",
+    "filtro_aire_oem": "52046268 (Argo/Cronos/Pulse)",
+    "filtro_gasolina_oem": "51976690 (Externo metálico)",
+    "torque_culata_lbft": 45,
+    "brecha_bujia_pulg": 0.035,
+    "notas_taller": [
+  "⚠️ ACEITE 0W-20: Obligatorio para el correcto funcionamiento del sistema MultiAir/VVT. Aceite grueso activa Check Engine.",
+  "BUJÍAS M12: Son más finas de lo normal. No forzar copas o bujías estándar.",
+  "CADENA: Es silenciosa, pero sensible a cambios de aceite tardíos. Usar filtro original con válvula antirretorno."
+],
+    "alimentacion": [
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "INYECTOR",
+        "sistema_imagen": "assets/img/systems/fuel_system_firefly.png",
+        "repuesto_tipo": "Inyector Pico Fino (Magneti Marelli)",
+        "repuesto_oem": "55246982",
+        "repuesto_durabilidad": "120,000 km",
+        "numero_parte": "INY-FIA-GSE-001",
+        "repuesto_imagen": "assets/img/parts/inyector_fiat_argo.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "BOMBA_GASOLINA",
+        "sistema_imagen": "assets/img/systems/fuel_system_firefly.png",
+        "repuesto_tipo": "Módulo Bomba Combustible",
+        "repuesto_oem": "52059715",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "BOM-GAS-FIA-GSE",
+        "repuesto_imagen": "assets/img/parts/pila_gasolina_cronos.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "CUERPO_ACEL",
+        "sistema_imagen": "assets/img/systems/fuel_system_firefly.png",
+        "repuesto_tipo": "Cuerpo Mariposa Electrónico",
+        "repuesto_oem": "55262276",
+        "repuesto_durabilidad": "150,000 km",
+        "numero_parte": "CUE-ACE-FIA-GSE",
+        "repuesto_imagen": "assets/img/parts/cuerpo_acel_firefly.png",
+        "en_existencia": true
+      }
+    ],
+    "distribucion": [
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "CADENA_TIEMPO",
+        "sistema_imagen": "assets/img/systems/timing_system_firefly.png",
+        "repuesto_tipo": "Kit Cadena (Cadena Silenciosa + Guías)",
+        "repuesto_oem": "46337890",
+        "repuesto_durabilidad": "200,000 km (Con aceite 0W-20)",
+        "numero_parte": "KIT-CAD-FIA-GSE",
+        "repuesto_imagen": "assets/img/parts/cadena_fiat_firefly.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "TENSOR",
+        "sistema_imagen": "assets/img/systems/timing_system_firefly.png",
+        "repuesto_tipo": "Tensor Hidráulico Cadena",
+        "repuesto_oem": "46337891",
+        "repuesto_durabilidad": "150,000 km",
+        "numero_parte": "TEN-CAD-FIA-GSE",
+        "repuesto_imagen": "assets/img/parts/tensor_fiat_gse.png",
+        "en_existencia": true
+      }
+    ],
+    "encendido": [
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BUJIA",
+        "sistema_imagen": "assets/img/systems/ignition_system_firefly.png",
+        "repuesto_tipo": "Bujía Iridium (Rosca M12 Fina)",
+        "repuesto_oem": "46336829 (NGK ILZKR7B-11)",
+        "repuesto_durabilidad": "60,000 km",
+        "numero_parte": "BUJ-FIA-GSE-001",
+        "repuesto_imagen": "assets/img/parts/bujia_ngk_fiat_m12.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BOBINA",
+        "sistema_imagen": "assets/img/systems/ignition_system_firefly.png",
+        "repuesto_tipo": "Bobina Lápiz (Conector 3 Pines)",
+        "repuesto_oem": "46337893",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "BOB-ENC-FIA-GSE",
+        "repuesto_imagen": "assets/img/parts/bobina_fiat_firefly.png",
+        "en_existencia": true
+      }
+    ],
+    "enfriamiento": [
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "BOMBA_AGUA",
+        "sistema_imagen": "assets/img/systems/cooling_system_firefly.png",
+        "repuesto_tipo": "Bomba Agua (Impulsada por Correa Accesorios)",
+        "repuesto_oem": "46336336",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "BOM-AGU-FIA-GSE",
+        "repuesto_imagen": "assets/img/parts/bomba_agua_argo.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "TERMOSTATO",
+        "sistema_imagen": "assets/img/systems/cooling_system_firefly.png",
+        "repuesto_tipo": "Termostato con Cuerpo Plástico",
+        "repuesto_oem": "46344558",
+        "repuesto_durabilidad": "80,000 km",
+        "numero_parte": "TER-FIA-GSE-001",
+        "repuesto_imagen": "assets/img/parts/termostato_pulse.png",
+        "en_existencia": true
+      }
+    ],
+    "lubricacion": [
+      {
+        "sistema_nombre": "SISTEMA DE LUBRICACION",
+        "sistema_repuestos": "FILTRO_ACEITE",
+        "sistema_imagen": "assets/img/systems/lube_system_firefly.png",
+        "repuesto_tipo": "Filtro Aceite Blindado (Negro)",
+        "repuesto_oem": "46342898",
+        "repuesto_durabilidad": "10,000 km",
+        "numero_parte": "FIL-ACE-FIA-GSE",
+        "repuesto_imagen": "assets/img/parts/filtro_aceite_mopar_fiat.png",
+        "en_existencia": true
+      }
+    ]
+  },
+  {
+    "id": "ENG-CHERY-T15-01",
+    "codigo": "SQRE4T15B / SQRE4T15C",
+    "valvulas": "DOHC 16 Válvulas DVVT (Doble VVT)",
+    "fabricante": "Chery Acteco / AVL (Austria)",
+    "presion_psi": 160,
+    "nombre_comercial": "1.5T Acteco MPI",
+    "cilindrada_cc": 1498,
+    "tecnologia_inyeccion": "MPI (Inyección Multipunto Turbo)",
+    "orden_encendido": "1-3-4-2",
+    "relacion_compresion": "9.5:1",
+    "tipo_distribucion": "CADENA",
+    "es_interferencia": true,
+    "aceite_capacidad_lts": 4.5,
+    "aceite_viscosidad": "5W-30 / 5W-40 (Sintético API SN/SP)",
+    "filtro_aceite_oem": "481H-1012010",
+    "filtro_aire_oem": "15100-0081L (Variable según Tiggo)",
+    "filtro_gasolina_oem": "T15-1117110 (Externo)",
+    "torque_culata_lbft": 50,
+    "brecha_bujia_pulg": 0.032,
+    "notas_taller": [
+  "⚠️ REFRIGERACIÓN: Las uniones T y codos plásticos del sistema son frágiles. Cambiar preventivamente si se ven marrones.",
+  "ACEITE TURBO: Usar 100% sintético. El turbo es de baja inercia y gira muy rápido, aceite mineral lo daña.",
+  "VVT: Solenoides sensibles al lodo. Si hay ralentí inestable, limpiar solenoides antes de cambiar piezas."
+],
+    "alimentacion": [
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "INYECTOR",
+        "sistema_imagen": "assets/img/systems/fuel_system_t15.png",
+        "repuesto_tipo": "Inyector MPI (Bosch)",
+        "repuesto_oem": "F01R00M137",
+        "repuesto_durabilidad": "150,000 km",
+        "numero_parte": "INY-CHE-T15-001",
+        "repuesto_imagen": "assets/img/parts/inyector_chery_tiggo.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "BOMBA_GASOLINA",
+        "sistema_imagen": "assets/img/systems/fuel_system_t15.png",
+        "repuesto_tipo": "Módulo Bomba Combustible",
+        "repuesto_oem": "T15-1106610",
+        "repuesto_durabilidad": "120,000 km",
+        "numero_parte": "BOM-GAS-CHE-PRO",
+        "repuesto_imagen": "assets/img/parts/pila_gasolina_tiggo7.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ALIMENTACION",
+        "sistema_repuestos": "TURBO",
+        "sistema_imagen": "assets/img/systems/fuel_system_t15.png",
+        "repuesto_tipo": "Turbocargador Honeywell",
+        "repuesto_oem": "E4T15B-1118010",
+        "repuesto_durabilidad": "200,000 km (Con buen aceite)",
+        "numero_parte": "TUR-CHE-T15-001",
+        "repuesto_imagen": "assets/img/parts/turbo_chery_15.png",
+        "en_existencia": true
+      }
+    ],
+    "distribucion": [
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "CADENA_TIEMPO",
+        "sistema_imagen": "assets/img/systems/timing_system_t15.png",
+        "repuesto_tipo": "Kit Cadena Distribución (BorgWarner)",
+        "repuesto_oem": "E4G16-1021070",
+        "repuesto_durabilidad": "250,000 km",
+        "numero_parte": "KIT-CAD-CHE-T15",
+        "repuesto_imagen": "assets/img/parts/cadena_chery_acteco.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE DISTRIBUCION",
+        "sistema_repuestos": "TENSOR",
+        "sistema_imagen": "assets/img/systems/timing_system_t15.png",
+        "repuesto_tipo": "Tensor Hidráulico Cadena",
+        "repuesto_oem": "E4G16-1021060",
+        "repuesto_durabilidad": "200,000 km",
+        "numero_parte": "TEN-CAD-CHE-T15",
+        "repuesto_imagen": "assets/img/parts/tensor_chery.png",
+        "en_existencia": true
+      }
+    ],
+    "encendido": [
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BUJIA",
+        "sistema_imagen": "assets/img/systems/ignition_system_t15.png",
+        "repuesto_tipo": "Bujía Iridium (Torch K7RTI)",
+        "repuesto_oem": "3707AAG",
+        "repuesto_durabilidad": "60,000 km",
+        "numero_parte": "BUJ-CHE-T15-001",
+        "repuesto_imagen": "assets/img/parts/bujia_torch_chery.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ENCENDIDO",
+        "sistema_repuestos": "BOBINA",
+        "sistema_imagen": "assets/img/systems/ignition_system_t15.png",
+        "repuesto_tipo": "Bobina Encendido (COP)",
+        "repuesto_oem": "F01R00A068",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "BOB-ENC-CHE-T15",
+        "repuesto_imagen": "assets/img/parts/bobina_chery_tiggo8.png",
+        "en_existencia": true
+      }
+    ],
+    "enfriamiento": [
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "BOMBA_AGUA",
+        "sistema_imagen": "assets/img/systems/cooling_system_t15.png",
+        "repuesto_tipo": "Bomba Agua (Polea Lisa)",
+        "repuesto_oem": "E4G16-1307010",
+        "repuesto_durabilidad": "100,000 km",
+        "numero_parte": "BOM-AGU-CHE-T15",
+        "repuesto_imagen": "assets/img/parts/bomba_agua_chery_t15.png",
+        "en_existencia": true
+      },
+      {
+        "sistema_nombre": "SISTEMA DE ENFRIAMIENTO",
+        "sistema_repuestos": "TERMOSTATO",
+        "sistema_imagen": "assets/img/systems/cooling_system_t15.png",
+        "repuesto_tipo": "Carcasa Termostato Plástica",
+        "repuesto_oem": "E4G16-1306010",
+        "repuesto_durabilidad": "80,000 km (Revisar fisuras)",
+        "numero_parte": "TER-CHE-T15-001",
+        "repuesto_imagen": "assets/img/parts/termostato_tiggo_pro.png",
+        "en_existencia": true
+      }
+    ],
+    "lubricacion": [
+      {
+        "sistema_nombre": "SISTEMA DE LUBRICACION",
+        "sistema_repuestos": "FILTRO_ACEITE",
+        "sistema_imagen": "assets/img/systems/lube_system_t15.png",
+        "repuesto_tipo": "Filtro Aceite Blindado",
+        "repuesto_oem": "481H-1012010",
+        "repuesto_durabilidad": "10,000 km",
+        "numero_parte": "FIL-ACE-CHE-GEN",
+        "repuesto_imagen": "assets/img/parts/filtro_aceite_chery.png",
+        "en_existencia": true
+      }
+    ]
+  }
   ]
