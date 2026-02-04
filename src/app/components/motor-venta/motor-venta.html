@@ -1,0 +1,21 @@
+<mat-card class="card-motor-venta">
+  <mat-card-header>
+    <mat-card-title>{{ motor.referencia }}</mat-card-title>
+    <mat-card-subtitle>{{ motor.categoria }}</mat-card-subtitle>
+  </mat-card-header>
+  <img mat-card-image [src]="motor.imagen || 'https://via.placeholder.com/300'" [alt]="motor.descripcion">
+  <mat-card-content>
+    <p>{{ motor.descripcion }}</p>
+    <p class="precio">{{ motor.ventaMayor | currency:'USD':'symbol':'1.0-0' }}</p>
+  </mat-card-content>
+  <mat-card-actions>
+    <button mat-button>Cotizar</button>
+    <button mat-button>Agregar al Carrito</button>
+  </mat-card-actions>
+</mat-card>
+
+
+
+
+
+<!-- fin del componente o servicio -->
