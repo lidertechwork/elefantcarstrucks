@@ -1,0 +1,19 @@
+<div class="buscador-container">
+    <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Buscar motor por referencia, categoría o descripción</mat-label>
+        <input matInput [formControl]="terminoBusqueda" placeholder="Ej: 27301-2B010">
+        <mat-icon matSuffix>search</mat-icon>
+    </mat-form-field>
+</div>
+
+<div class="grid-container">
+    @for (motor of motoresFiltrados(); track motor.referencia) {
+        <div class="grid-item">
+            <app-motor-venta [motor]="motor"></app-motor-venta>
+        </div>
+    } @empty {
+        <p>No se encontraron motores con ese término de búsqueda.</p>
+    }
+</div>
+
+

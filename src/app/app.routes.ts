@@ -3,6 +3,7 @@ import { NavigarionComponent } from './vistas/navigarion/navigarion.component';
 import { InvestigadorProductos } from './vistas/investigador-productos/investigador-productos';
 import { ChevroletModelsComponent } from './vistas/chevrolet-models/chevrolet-models';
 import { ModelDetailComponent } from './vistas/vistas/model-detail/model-detail'; // <-- Importamos el nuevo componente
+import { MotoresVentaComponent } from './vistas/motoresVenta/motoresVenta.component'; // <-- Importamos el nuevo componente
 
 export const routes: Routes = [
     {
@@ -10,9 +11,12 @@ export const routes: Routes = [
         children: [
             {
                 path: '', component: InvestigadorProductos
-            },      
+            },
             {
                 path: 'investigador', component: InvestigadorProductos
+            },
+            {
+                path: 'motores-venta', component: MotoresVentaComponent
             },
             // --- Rutas de Chevrolet anidadas ---
             {

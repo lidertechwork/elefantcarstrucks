@@ -5,6 +5,10 @@
       [opened]="(isHandset$ | async) === false">
     <mat-toolbar>Menu</mat-toolbar>
     <mat-nav-list>
+      <a mat-list-item routerLink="/motores-venta">
+        <mat-icon>engineering</mat-icon>
+        <span>Motores Venta</span>
+      </a>
       @for (marca of marcas(); track marca.nombre) {
         <a mat-list-item [routerLink]="marca.ruta">
           <img [src]="marca.logo" alt="{{marca.nombre}} logo" style="width: 24px; height: 24px; margin-right: 8px;">

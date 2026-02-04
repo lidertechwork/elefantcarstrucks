@@ -3,7 +3,7 @@
     <mat-card-title>{{ motor.referencia }}</mat-card-title>
     <mat-card-subtitle>{{ motor.categoria }}</mat-card-subtitle>
   </mat-card-header>
-  <img mat-card-image [src]="motor.imagen || 'https://via.placeholder.com/300'" [alt]="motor.descripcion">
+  <img mat-card-image [src]="(motor.imagenes && motor.imagenes[0]) || 'https://via.placeholder.com/400x300'" [alt]="motor.descripcion">
   <mat-card-content>
     <p>{{ motor.descripcion }}</p>
     <p class="precio">{{ motor.ventaMayor | currency:'USD':'symbol':'1.0-0' }}</p>
