@@ -1,9 +1,11 @@
+
 import { Routes } from '@angular/router';
 import { NavigarionComponent } from './vistas/navigarion/navigarion.component';
 import { InvestigadorProductos } from './vistas/investigador-productos/investigador-productos';
 import { ChevroletModelsComponent } from './vistas/chevrolet-models/chevrolet-models';
-import { ModelDetailComponent } from './vistas/vistas/model-detail/model-detail'; // <-- Importamos el nuevo componente
-import { MotoresVentaComponent } from './vistas/motoresVenta/motoresVenta.component'; // <-- Importamos el nuevo componente
+import { ModelDetailComponent } from './vistas/vistas/model-detail/model-detail'; 
+import { MotoresVentaComponent } from './vistas/motoresVenta/motoresVenta.component';
+import { BateriasVentaComponent } from './vistas/baterias-venta/baterias-venta'; // <-- Importamos el nuevo componente
 
 export const routes: Routes = [
     {
@@ -17,6 +19,9 @@ export const routes: Routes = [
             },
             {
                 path: 'motores-venta', component: MotoresVentaComponent
+            },
+            {
+                path: 'baterias-venta', component: BateriasVentaComponent // <-- Añadimos la nueva ruta
             },
             // --- Rutas de Chevrolet anidadas ---
             {

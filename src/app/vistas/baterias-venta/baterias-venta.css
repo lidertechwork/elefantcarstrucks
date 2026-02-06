@@ -1,0 +1,40 @@
+.buscador-container {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start; /* Alinea los elementos en la parte superior */
+  margin-bottom: 24px;
+}
+
+.criterio-selector {
+  flex: 0 0 180px; /* Ancho fijo para el selector */
+}
+
+.termino-input {
+  flex: 1 1 auto; /* Permite que el campo de texto ocupe el resto del espacio */
+}
+
+/* Para pantallas más pequeñas, apilamos los controles */
+@media (max-width: 600px) {
+  .buscador-container {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .criterio-selector {
+    flex: 1 1 100%;
+    width: 100%;
+  }
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+
+
+
+
+
+/* fin del componente o servicio */

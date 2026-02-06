@@ -1,6 +1,5 @@
 .buscador-container {
-    width: 80%;
-    margin: 20px auto;
+    /* width y margin eliminados para que se ajuste al contenedor padre */
 }
 
 .full-width {
@@ -11,7 +10,7 @@
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
     gap: 20px;
-    padding: 20px;
+    /* padding eliminado para heredar del main-container */
 }
 
 

@@ -9,6 +9,10 @@
         <mat-icon>engineering</mat-icon>
         <span>Motores Venta</span>
       </a>
+      <a mat-list-item routerLink="/baterias-venta">
+        <mat-icon>battery_charging_full</mat-icon>
+        <span>Baterías</span>
+      </a>
       @for (marca of marcas(); track marca.nombre) {
         <a mat-list-item [routerLink]="marca.ruta">
           <img [src]="marca.logo" alt="{{marca.nombre}} logo" style="width: 24px; height: 24px; margin-right: 8px;">
