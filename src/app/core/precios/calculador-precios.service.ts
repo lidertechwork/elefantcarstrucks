@@ -21,18 +21,13 @@ export class CalculadorPreciosService {
 
   public calcularPreciosBaterias(bateriasCrudas: BateriaCruda[]): BateriaInterface[] {
     const bateriasConPrecio = bateriasCrudas.map(bateria => {
-      const { marcaBateria, linea, precioCosto } = bateria;
+      const { marcaBateria, linea, precioCosto }    = bateria;
+      const infoMarca                               = MARGENES_POR_MARCA_Y_LINEA[marcaBateria as keyof typeof MARGENES_POR_MARCA_Y_LINEA] || MARGENES_POR_MARCA_Y_LINEA['default'];
+      const margen                                  = infoMarca[linea as keyof typeof infoMarca] || infoMarca.default;
+      const precioVentaCalculado                    = precioCosto * (1 + margen);
+      const precioVentaFinal                        = Math.ceil(precioVentaCalculado / 1000) * 1000;
 
-      const infoMarca = MARGENES_POR_MARCA_Y_LINEA[marcaBateria as keyof typeof MARGENES_POR_MARCA_Y_LINEA] || MARGENES_POR_MARCA_Y_LINEA['default'];
-      const margen    = infoMarca[linea as keyof typeof infoMarca] || infoMarca.default;
-
-      const precioVentaCalculado  = precioCosto * (1 + margen);
-      const precioVentaFinal      = Math.ceil(precioVentaCalculado / 1000) * 1000;
-
-      return {
-        ...bateria,
-        precioVenta: precioVentaFinal,
-      };
+      return {...bateria, precioVenta: precioVentaFinal,};
     });
 
     return bateriasConPrecio;
@@ -40,12 +35,4 @@ export class CalculadorPreciosService {
 
 
 
-
-
-
-
-
-
-
-  // fin del componente o servicio
 }
