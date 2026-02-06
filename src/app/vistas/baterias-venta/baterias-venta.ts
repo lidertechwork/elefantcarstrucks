@@ -112,6 +112,12 @@ export class BateriasVentaComponent implements OnDestroy {
   }
 
 
+  // --- NUEVO MÉTODO ---
+  public limpiarFiltros(): void {
+    this.marcaVehiculoControl.reset();
+    this.modeloVehiculoControl.reset();
+  }
+
 
 
 

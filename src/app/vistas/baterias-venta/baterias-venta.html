@@ -20,6 +20,16 @@
     </mat-select>
     <mat-hint>Selecciona una marca primero</mat-hint>
   </mat-form-field>
+
+  <!-- NUEVO BOTÓN PARA QUITAR FILTROS -->
+  <button 
+    mat-stroked-button 
+    (click)="limpiarFiltros()" 
+    [disabled]="!marcaVehiculoControl.value"
+    aria-label="Limpiar filtros de búsqueda">
+    Limpiar
+  </button>
+
 </div>
 
 <section class="grid-container">
