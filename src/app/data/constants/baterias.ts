@@ -1,57 +1,100 @@
-
 import { BateriaInterface } from '../../interfaces/bateria-interface';
 
-export const estado: BateriaInterface[] = [
-  // --- GRUPO MAC (GOLD, SILVER, AGM) ---
-  {
-    id: 'mac-42-975-g', referencia: '42-975', marcaBateria: 'MAC', linea: 'GOLD', grupo: '42', amperaje: '65Ah', cca: 975, rc: 115, garantiaMeses: 18,
-    precioCosto: 312000, precioVenta: 415000, stockActual: 10, rotacionMensual: 8, imagen: 'https://via.placeholder.com/300x200.png?text=MAC',
-    aplicaciones: [{ marcaVehiculo: 'Chevrolet', modelos: ['Optra', 'Aveo'] }, { marcaVehiculo: 'Renault', modelos: ['Logan', 'Sandero'] }]
-  },
-  {
-    id: 'mac-ns40-700-s', referencia: 'NS40-700', marcaBateria: 'MAC', linea: 'SILVER', grupo: 'NS40', amperaje: '45Ah', cca: 700, rc: 60, garantiaMeses: 15,
-    precioCosto: 195000, precioVenta: 258000, stockActual: 15, rotacionMensual: 12, imagen: 'https://via.placeholder.com/300x200.png?text=MAC',
-    aplicaciones: [{ marcaVehiculo: 'Hyundai', modelos: ['Atos', 'i10'] }, { marcaVehiculo: 'Kia', modelos: ['Picanto'] }]
-  },
-  {
-    id: 'mac-34-1050-g', referencia: '34-1050', marcaBateria: 'MAC', linea: 'GOLD', grupo: '34', amperaje: '75Ah', cca: 1050, rc: 130, garantiaMeses: 18,
-    precioCosto: 365000, precioVenta: 485000, stockActual: 5, rotacionMensual: 3, imagen: 'https://via.placeholder.com/300x200.png?text=MAC',
-    aplicaciones: [{ marcaVehiculo: 'Jeep', modelos: ['Grand Cherokee'] }, { marcaVehiculo: 'Ford', modelos: ['Explorer'] }]
-  },
-  {
-    id: 'mac-47-1025-g', referencia: '47-1025', marcaBateria: 'MAC', linea: 'GOLD (DIN60)', grupo: '47', amperaje: '60Ah', cca: 1025, rc: 105, garantiaMeses: 18,
-    precioCosto: 340000, precioVenta: 445000, stockActual: 6, rotacionMensual: 4, imagen: 'https://via.placeholder.com/300x200.png?text=MAC',
-    aplicaciones: [{ marcaVehiculo: 'Volkswagen', modelos: ['Gol', 'Jetta'] }, { marcaVehiculo: 'Ford', modelos: ['Fiesta Titanium'] }]
-  },
+export type BateriaCruda = Omit<BateriaInterface, 'precioVenta'>;
 
-  // --- GRUPO DUNCAN ---
-  {
-    id: 'dun-22-850-l', referencia: '22-850', marcaBateria: 'DUNCAN', linea: 'LIBERTY', grupo: '22', amperaje: '55Ah', cca: 850, rc: 90, garantiaMeses: 18,
-    precioCosto: 245000, precioVenta: 342000, stockActual: 7, rotacionMensual: 5, imagen: 'https://via.placeholder.com/300x200.png?text=DUNCAN',
-    aplicaciones: [{ marcaVehiculo: 'Mazda', modelos: ['Mazda 2', 'Allegro'] }, { marcaVehiculo: 'Toyota', modelos: ['Corolla'] }]
-  },
-  {
-    id: 'dun-24-950-l', referencia: '24-950', marcaBateria: 'DUNCAN', linea: 'LIBERTY', grupo: '24', amperaje: '70Ah', cca: 950, rc: 110, garantiaMeses: 18,
-    precioCosto: 280000, precioVenta: 385000, stockActual: 4, rotacionMensual: 2, imagen: 'https://via.placeholder.com/300x200.png?text=DUNCAN',
-    aplicaciones: [{ marcaVehiculo: 'Toyota', modelos: ['Hilux (Gasolina)', 'Fortuner'] }]
-  },
+export const BATERIAS_DATA: BateriaInterface[] = [
+  // --- GRUPO DUNCAN: LIBERTY PLUS (15 MESES) ---
+  { id: 'dun-22-850-lp', referencia: '22-850', marcaBateria: 'DUNCAN', linea: 'LIBERTY PLUS', grupo: '22', amperaje: 'N/A', cca: 850, rc: 0, garantiaMeses: 15, precioCosto: 345000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Toyota', modelos: ['Hilux', 'Fortuner'] }] },
+  { id: 'dun-22r-850-lp', referencia: '22R-850', marcaBateria: 'DUNCAN', linea: 'LIBERTY PLUS', grupo: '22R', amperaje: 'N/A', cca: 850, rc: 0, garantiaMeses: 15, precioCosto: 345000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Nissan', modelos: ['Frontier', 'Navara'] }] },
+  { id: 'dun-48-1200-lp', referencia: '48-1200', marcaBateria: 'DUNCAN', linea: 'LIBERTY PLUS', grupo: '48', amperaje: 'N/A', cca: 1200, rc: 0, garantiaMeses: 15, precioCosto: 345000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Renault', modelos: ['Logan', 'Sandero', 'Duster'] }] },
+  { id: 'dun-48r-1200-lp', referencia: '48R-1200', marcaBateria: 'DUNCAN', linea: 'LIBERTY PLUS', grupo: '48R', amperaje: 'N/A', cca: 1200, rc: 0, garantiaMeses: 15, precioCosto: 345000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Chevrolet', modelos: ['Captiva'] }] },
+  { id: 'dun-36r-750-lp', referencia: '36R-750', marcaBateria: 'DUNCAN', linea: 'LIBERTY PLUS', grupo: '36R', amperaje: 'N/A', cca: 750, rc: 0, garantiaMeses: 15, precioCosto: 240000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Ford', modelos: ['Fiesta', 'Focus'] }] },
+  { id: 'dun-34-1000-lp', referencia: '34-1000', marcaBateria: 'DUNCAN', linea: 'LIBERTY PLUS', grupo: '34', amperaje: 'N/A', cca: 1000, rc: 0, garantiaMeses: 15, precioCosto: 350000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Dodge', modelos: ['Journey'] }] },
+  { id: 'dun-34r-1000-lp', referencia: '34R-1000', marcaBateria: 'DUNCAN', linea: 'LIBERTY PLUS', grupo: '34R', amperaje: 'N/A', cca: 1000, rc: 0, garantiaMeses: 15, precioCosto: 350000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Jeep', modelos: ['Cherokee'] }] },
+  { id: 'dun-24-1150-lp', referencia: '24-1150', marcaBateria: 'DUNCAN', linea: 'LIBERTY PLUS', grupo: '24', amperaje: 'N/A', cca: 1150, rc: 0, garantiaMeses: 15, precioCosto: 430000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Honda', modelos: ['Accord'] }] },
+  { id: 'dun-24r-1150-lp', referencia: '24R-1150', marcaBateria: 'DUNCAN', linea: 'LIBERTY PLUS', grupo: '24R', amperaje: 'N/A', cca: 1150, rc: 0, garantiaMeses: 15, precioCosto: 430000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Toyota', modelos: ['Camry'] }] },
+  { id: 'dun-27-1100-lp', referencia: '27-1100', marcaBateria: 'DUNCAN', linea: 'LIBERTY PLUS', grupo: '27', amperaje: 'N/A', cca: 1100, rc: 0, garantiaMeses: 15, precioCosto: 380000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Toyota', modelos: ['Prado Diesel'] }] },
+  { id: 'dun-27r-1100-lp', referencia: '27R-1100', marcaBateria: 'DUNCAN', linea: 'LIBERTY PLUS', grupo: '27R', amperaje: 'N/A', cca: 1100, rc: 0, garantiaMeses: 15, precioCosto: 380000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Nissan', modelos: ['Patrol Diesel'] }] },
+  { id: 'dun-42-850-lp', referencia: '42-850', marcaBateria: 'DUNCAN', linea: 'LIBERTY PLUS', grupo: '42', amperaje: 'N/A', cca: 850, rc: 0, garantiaMeses: 15, precioCosto: 275000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Chevrolet', modelos: ['Sail', 'Onix'] }] },
+  { id: 'dun-42r-850-lp', referencia: '42R-850', marcaBateria: 'DUNCAN', linea: 'LIBERTY PLUS', grupo: '42R', amperaje: 'N/A', cca: 850, rc: 0, garantiaMeses: 15, precioCosto: 275000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Chevrolet', modelos: ['Aveo'] }] },
+  { id: 'dun-42-950-lp', referencia: '42-950', marcaBateria: 'DUNCAN', linea: 'LIBERTY PLUS', grupo: '42', amperaje: 'N/A', cca: 950, rc: 0, garantiaMeses: 15, precioCosto: 315000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Chevrolet', modelos: ['Tracker'] }] },
+  { id: 'dun-42r-950-lp', referencia: '42R-950', marcaBateria: 'DUNCAN', linea: 'LIBERTY PLUS', grupo: '42R', amperaje: 'N/A', cca: 950, rc: 0, garantiaMeses: 15, precioCosto: 315000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Mazda', modelos: ['Mazda 3 Skyactiv'] }] },
+  { id: 'dun-n60mr-750-lp', referencia: 'N60MR-750', marcaBateria: 'DUNCAN', linea: 'LIBERTY PLUS', grupo: 'N60MR', amperaje: 'N/A', cca: 750, rc: 0, garantiaMeses: 15, precioCosto: 285000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Suzuki', modelos: ['Swift'] }] },
+  { id: 'dun-n60m-750-lp', referencia: 'N60M-750', marcaBateria: 'DUNCAN', linea: 'LIBERTY PLUS', grupo: 'N60M', amperaje: 'N/A', cca: 750, rc: 0, garantiaMeses: 15, precioCosto: 285000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Chevrolet', modelos: ['Spark GT'] }] },
+  { id: 'dun-49r-1300-lp', referencia: '49R-1300', marcaBateria: 'DUNCAN', linea: 'LIBERTY PLUS', grupo: '49R', amperaje: 'N/A', cca: 1300, rc: 0, garantiaMeses: 15, precioCosto: 420000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Mercedes', modelos: ['Clase E'] }] },
+  { id: 'dun-65-1100-lp', referencia: '65-1100', marcaBateria: 'DUNCAN', linea: 'LIBERTY PLUS', grupo: '65', amperaje: 'N/A', cca: 1100, rc: 0, garantiaMeses: 15, precioCosto: 425000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Ford', modelos: ['F-150'] }] },
+  { id: 'dun-35r-1000-lp', referencia: '35R-1000', marcaBateria: 'DUNCAN', linea: 'LIBERTY PLUS', grupo: '35R', amperaje: 'N/A', cca: 1000, rc: 0, garantiaMeses: 15, precioCosto: 385000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Mazda', modelos: ['CX-5'] }] },
 
-  // --- GRUPO COEXITO (EVOLUTION Y PROFESIONAL) ---
-  {
-    id: 'coe-42-650-e', referencia: '42I-650', marcaBateria: 'COEXITO', linea: 'EVOLUTION', grupo: '42', amperaje: '65Ah', cca: 650, rc: 100, garantiaMeses: 15,
-    precioCosto: 215000, precioVenta: 295000, stockActual: 12, rotacionMensual: 9, imagen: 'https://via.placeholder.com/300x200.png?text=COEXITO',
-    aplicaciones: [{ marcaVehiculo: 'Renault', modelos: ['Stepway', 'Duster'] }, { marcaVehiculo: 'Chevrolet', modelos: ['Sail'] }]
-  },
-  {
-    id: 'coe-31t-1100-p', referencia: '31T-1100', marcaBateria: 'COEXITO', linea: 'PROFESIONAL', grupo: '31', amperaje: '100Ah', cca: 1100, rc: 190, garantiaMeses: 12,
-    precioCosto: 450000, precioVenta: 595000, stockActual: 4, rotacionMensual: 2, imagen: 'https://via.placeholder.com/300x200.png?text=COEXITO',
-    aplicaciones: [{ marcaVehiculo: 'Camiones', modelos: ['NKR', 'NHR', 'Turbo'] }, { marcaVehiculo: 'Tractores', modelos: ['Massey Ferguson'] }]
-  },
+  // --- GRUPO DUNCAN: MANIFOLT (12 MESES) ---
+  { id: 'dun-n40r-700-mf', referencia: 'N40R-700', marcaBateria: 'DUNCAN', linea: 'MANIFOLT', grupo: 'N40R', amperaje: 'N/A', cca: 700, rc: 0, garantiaMeses: 12, precioCosto: 190000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Taxi', modelos: ['Atos'] }] },
+  { id: 'dun-ns40r-700-mf', referencia: 'NS40R-700', marcaBateria: 'DUNCAN', linea: 'MANIFOLT', grupo: 'NS40R', amperaje: 'N/A', cca: 700, rc: 0, garantiaMeses: 12, precioCosto: 205000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Chevrolet', modelos: ['Spark'] }] },
+  { id: 'dun-30h-1250-mf', referencia: '30H-1250', marcaBateria: 'DUNCAN', linea: 'MANIFOLT', grupo: '30H', amperaje: 'N/A', cca: 1250, rc: 0, garantiaMeses: 12, precioCosto: 430000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Camión', modelos: ['Turbo NHR'] }] },
+  { id: 'dun-31-1250-mf', referencia: '31-1250', marcaBateria: 'DUNCAN', linea: 'MANIFOLT', grupo: '31', amperaje: 'N/A', cca: 1250, rc: 0, garantiaMeses: 12, precioCosto: 450000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Kenworth', modelos: ['T800'] }] },
+  { id: 'dun-4d-1500-mf', referencia: '4D-1500', marcaBateria: 'DUNCAN', linea: 'MANIFOLT', grupo: '4D', amperaje: 'N/A', cca: 1500, rc: 0, garantiaMeses: 12, precioCosto: 685000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Maquinaria', modelos: ['Excavadora'] }] },
+  { id: 'dun-8d-1700-mf', referencia: '8D-1700', marcaBateria: 'DUNCAN', linea: 'MANIFOLT', grupo: '8D', amperaje: 'N/A', cca: 1700, rc: 0, garantiaMeses: 12, precioCosto: 830000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Planta', modelos: ['Eléctrica'] }] },
 
-  // --- GRUPO BOSCH (START-STOP AGM) ---
-  {
-    id: 'bos-ln3-800-agm', referencia: 'LN3-800', marcaBateria: 'BOSCH', linea: 'S5 AGM', grupo: 'LN3 (DIN70)', amperaje: '70Ah', cca: 800, rc: 120, garantiaMeses: 18,
-    precioCosto: 710000, precioVenta: 895000, stockActual: 2, rotacionMensual: 1, imagen: 'https://via.placeholder.com/300x200.png?text=BOSCH',
-    aplicaciones: [{ marcaVehiculo: 'Mercedes', modelos: ['Clase C'] }, { marcaVehiculo: 'BMW', modelos: ['Serie 3'] }, { marcaVehiculo: 'Audi', modelos: ['A4', 'Q5'] }]
-  }
+  // --- GRUPO MAC: STANDARD (15 MESES) ---
+  { id: 'mac-ns40700-std', referencia: 'NS40-700', marcaBateria: 'MAC', linea: 'STANDARD', grupo: 'NS40', amperaje: 'N/A', cca: 700, rc: 0, garantiaMeses: 15, precioCosto: 255000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Kia', modelos: ['Picanto'] }] },
+  { id: 'mac-ns40700z-std', referencia: 'NS40-700Z', marcaBateria: 'MAC', linea: 'STANDARD', grupo: 'NS40Z', amperaje: 'N/A', cca: 700, rc: 0, garantiaMeses: 15, precioCosto: 272000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Suzuki', modelos: ['Alto'] }] },
+  { id: 'mac-ns60700-std', referencia: 'NS60-700', marcaBateria: 'MAC', linea: 'STANDARD', grupo: 'NS60', amperaje: 'N/A', cca: 700, rc: 0, garantiaMeses: 15, precioCosto: 310000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Honda', modelos: ['Civic'] }] },
+  { id: 'mac-36i750-std', referencia: '36I-750', marcaBateria: 'MAC', linea: 'STANDARD', grupo: '36I', amperaje: 'N/A', cca: 750, rc: 0, garantiaMeses: 15, precioCosto: 280000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Ford', modelos: ['Fiesta'] }] },
+  { id: 'mac-42i750-std', referencia: '42I-750', marcaBateria: 'MAC', linea: 'STANDARD', grupo: '42I', amperaje: 'N/A', cca: 750, rc: 0, garantiaMeses: 15, precioCosto: 295000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Chevrolet', modelos: ['Sail'] }] },
+  { id: 'mac-42i850-std', referencia: '42I-850', marcaBateria: 'MAC', linea: 'STANDARD', grupo: '42I', amperaje: 'N/A', cca: 850, rc: 0, garantiaMeses: 15, precioCosto: 295000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Mazda', modelos: ['Mazda 2'] }] },
+  { id: 'mac-47i900-std', referencia: '47I-900', marcaBateria: 'MAC', linea: 'STANDARD', grupo: '47I', amperaje: 'N/A', cca: 900, rc: 0, garantiaMeses: 15, precioCosto: 300000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Peugeot', modelos: ['206'] }] },
+  { id: 'mac-42i950-std', referencia: '42I-950', marcaBateria: 'MAC', linea: 'STANDARD', grupo: '42I', amperaje: 'N/A', cca: 950, rc: 0, garantiaMeses: 15, precioCosto: 325000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Chevrolet', modelos: ['Tracker'] }] },
+  { id: 'mac-48i1000-std', referencia: '48I-1000', marcaBateria: 'MAC', linea: 'STANDARD', grupo: '48I', amperaje: 'N/A', cca: 1000, rc: 0, garantiaMeses: 15, precioCosto: 330000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Renault', modelos: ['Duster'] }] },
+  { id: 'mac-34i1000-std', referencia: '34I-1000', marcaBateria: 'MAC', linea: 'STANDARD', grupo: '34I', amperaje: 'N/A', cca: 1000, rc: 0, garantiaMeses: 15, precioCosto: 385000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Jeep', modelos: ['Compass'] }] },
+  { id: 'mac-35800-std', referencia: '35-800', marcaBateria: 'MAC', linea: 'STANDARD', grupo: '35', amperaje: 'N/A', cca: 800, rc: 0, garantiaMeses: 15, precioCosto: 380000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Mazda', modelos: ['CX-5'] }] },
+  { id: 'mac-85900-std', referencia: '85-900', marcaBateria: 'MAC', linea: 'STANDARD', grupo: '85', amperaje: 'N/A', cca: 900, rc: 0, garantiaMeses: 15, precioCosto: 350000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Chevrolet', modelos: ['Captiva'] }] },
+  { id: 'mac-86900-std', referencia: '86-900', marcaBateria: 'MAC', linea: 'STANDARD', grupo: '86', amperaje: 'N/A', cca: 900, rc: 0, garantiaMeses: 15, precioCosto: 350000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Chrysler', modelos: ['Sebring'] }] },
+  { id: 'mac-34950-std', referencia: '34-950', marcaBateria: 'MAC', linea: 'STANDARD', grupo: '34', amperaje: 'N/A', cca: 950, rc: 0, garantiaMeses: 15, precioCosto: 370000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Dodge', modelos: ['Journey'] }] },
+  { id: 'mac-341100-std', referencia: '34-1100', marcaBateria: 'MAC', linea: 'STANDARD', grupo: '34', amperaje: 'N/A', cca: 1100, rc: 0, garantiaMeses: 15, precioCosto: 410000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Ford', modelos: ['Edge'] }] },
+  { id: 'mac-24900-std', referencia: '24-900', marcaBateria: 'MAC', linea: 'STANDARD', grupo: '24', amperaje: 'N/A', cca: 900, rc: 0, garantiaMeses: 15, precioCosto: 410000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Toyota', modelos: ['Runner'] }] },
+  { id: 'mac-24r1000-std', referencia: '24R-1000', marcaBateria: 'MAC', linea: 'STANDARD', grupo: '24R', amperaje: 'N/A', cca: 1000, rc: 0, garantiaMeses: 15, precioCosto: 410000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Toyota', modelos: ['Hilux'] }] },
+  { id: 'mac-94r1200-std', referencia: '94R-1200', marcaBateria: 'MAC', linea: 'STANDARD', grupo: '94R', amperaje: 'N/A', cca: 1200, rc: 0, garantiaMeses: 15, precioCosto: 585000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Audi', modelos: ['A4'] }] },
+  { id: 'mac-651100-std', referencia: '65-1100', marcaBateria: 'MAC', linea: 'STANDARD', grupo: '65', amperaje: 'N/A', cca: 1100, rc: 0, garantiaMeses: 15, precioCosto: 460000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Ford', modelos: ['F-150'] }] },
+  { id: 'mac-271100-std', referencia: '27-1100', marcaBateria: 'MAC', linea: 'STANDARD', grupo: '27', amperaje: 'N/A', cca: 1100, rc: 0, garantiaMeses: 15, precioCosto: 420000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Toyota', modelos: ['Prado Diesel'] }] },
+  { id: 'mac-271150-std', referencia: '27-1150', marcaBateria: 'MAC', linea: 'STANDARD', grupo: '27', amperaje: 'N/A', cca: 1150, rc: 0, garantiaMeses: 15, precioCosto: 470000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Mitsubishi', modelos: ['Montero'] }] },
+  { id: 'mac-311250-std', referencia: '31-1250', marcaBateria: 'MAC', linea: 'STANDARD', grupo: '31', amperaje: 'N/A', cca: 1250, rc: 0, garantiaMeses: 15, precioCosto: 470000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Kenworth', modelos: ['T800'] }] },
+  { id: 'mac-31h1250-std', referencia: '31H-1250', marcaBateria: 'MAC', linea: 'STANDARD', grupo: '31H', amperaje: 'N/A', cca: 1250, rc: 0, garantiaMeses: 15, precioCosto: 490000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Camión', modelos: ['Mack'] }] },
+  { id: 'mac-31t1250-std', referencia: '31T-1250', marcaBateria: 'MAC', linea: 'STANDARD', grupo: '31T', amperaje: 'N/A', cca: 1250, rc: 0, garantiaMeses: 15, precioCosto: 510000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Internacional', modelos: ['Workstar'] }] },
+  { id: 'mac-491200-std', referencia: '49-1200', marcaBateria: 'MAC', linea: 'STANDARD', grupo: '49', amperaje: 'N/A', cca: 1200, rc: 0, garantiaMeses: 15, precioCosto: 520000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'BMW', modelos: ['Serie 5'] }] },
+  { id: 'mac-4dlt1450-std', referencia: '4DLT-1450', marcaBateria: 'MAC', linea: 'STANDARD', grupo: '4DLT', amperaje: 'N/A', cca: 1450, rc: 0, garantiaMeses: 15, precioCosto: 680000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Tractor', modelos: ['Case'] }] },
+  { id: 'mac-4d1500-std', referencia: '4D-1500', marcaBateria: 'MAC', linea: 'STANDARD', grupo: '4D', amperaje: 'N/A', cca: 1500, rc: 0, garantiaMeses: 15, precioCosto: 810000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Bus', modelos: ['Intermunicipal'] }] },
+  { id: 'mac-4di1600-std', referencia: '4DI-1600', marcaBateria: 'MAC', linea: 'STANDARD', grupo: '4DI', amperaje: 'N/A', cca: 1600, rc: 0, garantiaMeses: 15, precioCosto: 900000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Maquinaria', modelos: ['Caterpillar'] }] },
+  { id: 'mac-8di1600-std', referencia: '8DI-1600', marcaBateria: 'MAC', linea: 'STANDARD', grupo: '8DI', amperaje: 'N/A', cca: 1600, rc: 0, garantiaMeses: 15, precioCosto: 1030000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Planta', modelos: ['Industrial'] }] },
+
+  // --- GRUPO MAC: GOLD (18 MESES) ---
+  { id: 'mac-ns60z750-mg', referencia: 'NS60Z-750', marcaBateria: 'MAC', linea: 'GOLD', grupo: 'NS60Z', amperaje: 'N/A', cca: 750, rc: 0, garantiaMeses: 18, precioCosto: 370000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Honda', modelos: ['Civic Emotion'] }] },
+  { id: 'mac-l1st800-mg', referencia: 'L1ST-800', marcaBateria: 'MAC', linea: 'GOLD', grupo: 'L1ST', amperaje: 'N/A', cca: 800, rc: 0, garantiaMeses: 18, precioCosto: 320000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Volkswagen', modelos: ['Gol'] }] },
+  { id: 'mac-42ist900-mg', referencia: '42IST-900', marcaBateria: 'MAC', linea: 'GOLD', grupo: '42IST', amperaje: 'N/A', cca: 900, rc: 0, garantiaMeses: 18, precioCosto: 340000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Renault', modelos: ['Kwid'] }] },
+  { id: 'mac-48i1300-mg', referencia: '48I-1300', marcaBateria: 'MAC', linea: 'GOLD', grupo: '48IST', amperaje: 'N/A', cca: 1300, rc: 0, garantiaMeses: 18, precioCosto: 435000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Peugeot', modelos: ['3008'] }] },
+  { id: 'mac-48ist1000-mg', referencia: '48IST-1000', marcaBateria: 'MAC', linea: 'GOLD', grupo: '48IST', amperaje: 'N/A', cca: 1000, rc: 0, garantiaMeses: 18, precioCosto: 415000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Jeep', modelos: ['Renegade'] }] },
+  { id: 'mac-34r1200-mg', referencia: '34R-1200', marcaBateria: 'MAC', linea: 'GOLD', grupo: '34R', amperaje: 'N/A', cca: 1200, rc: 0, garantiaMeses: 18, precioCosto: 480000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Ford', modelos: ['Explorer New'] }] },
+  { id: 'mac-24r1150-mg', referencia: '24R-1150', marcaBateria: 'MAC', linea: 'GOLD', grupo: '24R', amperaje: 'N/A', cca: 1150, rc: 0, garantiaMeses: 18, precioCosto: 465000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Toyota', modelos: ['Tundra'] }] },
+  { id: 'mac-27r1250-mg', referencia: '27R-1250', marcaBateria: 'MAC', linea: 'GOLD', grupo: '27R', amperaje: 'N/A', cca: 1250, rc: 0, garantiaMeses: 18, precioCosto: 550000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Nissan', modelos: ['Patrol New'] }] },
+  { id: 'mac-31o1350-mg', referencia: '31O-1350', marcaBateria: 'MAC', linea: 'GOLD', grupo: '31O', amperaje: 'N/A', cca: 1350, rc: 0, garantiaMeses: 18, precioCosto: 650000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Camión', modelos: ['Servicio Pesado'] }] },
+  { id: 'mac-31t1350-mg', referencia: '31T-1350', marcaBateria: 'MAC', linea: 'GOLD', grupo: '31T', amperaje: 'N/A', cca: 1350, rc: 0, garantiaMeses: 18, precioCosto: 650000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Kenworth', modelos: ['T680'] }] },
+  { id: 'mac-ln31400-mg', referencia: 'LN3-1400', marcaBateria: 'MAC', linea: 'GOLD', grupo: 'LN3', amperaje: 'N/A', cca: 1400, rc: 0, garantiaMeses: 18, precioCosto: 510000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'BMW', modelos: ['X3'] }] },
+
+  // --- GRUPO COEXITO (15 MESES) ---
+  { id: 'coe-42i650-std', referencia: '42I-650', marcaBateria: 'COEXITO', linea: 'STANDARD', grupo: '42I', amperaje: 'N/A', cca: 650, rc: 0, garantiaMeses: 15, precioCosto: 205000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Aveo', modelos: ['Emotion'] }] },
+  { id: 'coe-42i700-std', referencia: '42I-700', marcaBateria: 'COEXITO', linea: 'STANDARD', grupo: '42I', amperaje: 'N/A', cca: 700, rc: 0, garantiaMeses: 15, precioCosto: 225000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Renault', modelos: ['Logan'] }] },
+  { id: 'coe-42i730-std', referencia: '42I-730', marcaBateria: 'COEXITO', linea: 'STANDARD', grupo: '42I', amperaje: 'N/A', cca: 730, rc: 0, garantiaMeses: 15, precioCosto: 240000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Nissan', modelos: ['March'] }] },
+
+  // --- GRUPO TAXI Y ACCESORIOS ---
+  { id: 'taxi-ns40s6tx-std', referencia: 'NS40S6TX', marcaBateria: 'TAXI', linea: 'STANDARD', grupo: 'NS40S6TX', amperaje: 'N/A', cca: 0, rc: 0, garantiaMeses: 6, precioCosto: 190000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Taxi', modelos: ['Zapatico'] }] },
+  { id: 'taxi-borneptllo-std', referencia: 'BORNE PT LLO', marcaBateria: 'TAXI', linea: 'STANDARD', grupo: 'BORNE', amperaje: 'N/A', cca: 0, rc: 0, garantiaMeses: 6, precioCosto: 16000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Accesorio', modelos: ['Terminal de batería'] }] },
+
+  // --- GRUPO AGM (24 MESES) ---
+  { id: 'mac-ln2m-agm', referencia: 'LN2-M', marcaBateria: 'MAC', linea: 'AGM', grupo: 'LN2', amperaje: 'N/A', cca: 0, rc: 0, garantiaMeses: 24, precioCosto: 810000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Mini', modelos: ['Cooper'] }] },
+  { id: 'mac-ln3m-agm', referencia: 'LN3-M', marcaBateria: 'MAC', linea: 'AGM', grupo: 'LN3', amperaje: 'N/A', cca: 0, rc: 0, garantiaMeses: 24, precioCosto: 860000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Mercedes', modelos: ['Clase C'] }] },
+  { id: 'mac-ln4m-agm', referencia: 'LN4-M', marcaBateria: 'MAC', linea: 'AGM', grupo: 'LN4', amperaje: 'N/A', cca: 0, rc: 0, garantiaMeses: 24, precioCosto: 940000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'BMW', modelos: ['X5'] }] },
+  { id: 'mac-ln5m-agm', referencia: 'LN5-M', marcaBateria: 'MAC', linea: 'AGM', grupo: 'LN5', amperaje: 'N/A', cca: 0, rc: 0, garantiaMeses: 24, precioCosto: 1020000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Audi', modelos: ['Q7'] }] },
+  { id: 'bosch-ln2-agm', referencia: 'LN2', marcaBateria: 'BOSCH', linea: 'AGM', grupo: 'LN2', amperaje: 'N/A', cca: 0, rc: 0, garantiaMeses: 24, precioCosto: 670000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Volvo', modelos: ['XC40'] }] },
+  { id: 'bosch-ln3-agm', referencia: 'LN3', marcaBateria: 'BOSCH', linea: 'S5 AGM', grupo: 'LN3 (DIN70)', amperaje: '70Ah', cca: 800, rc: 120, garantiaMeses: 18, precioCosto: 790000, precioVenta: 0, stockActual: 2, rotacionMensual: 1, aplicaciones: [{ marcaVehiculo: 'Audi', modelos: ['Q5'] }] },
+  { id: 'bosch-ln4-agm', referencia: 'LN4', marcaBateria: 'BOSCH', linea: 'AGM', grupo: 'LN4', amperaje: 'N/A', cca: 0, rc: 0, garantiaMeses: 24, precioCosto: 770000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Mercedes', modelos: ['Clase E New'] }] },
+  { id: 'bosch-ln5-agm', referencia: 'LN5', marcaBateria: 'BOSCH', linea: 'AGM', grupo: 'LN5', amperaje: 'N/A', cca: 0, rc: 0, garantiaMeses: 24, precioCosto: 870000, precioVenta: 0, stockActual: 0, rotacionMensual: 0, aplicaciones: [{ marcaVehiculo: 'Porsche', modelos: ['Cayenne'] }] }
 ];
+
+/* Fin del componente o servicio */

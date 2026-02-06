@@ -1,28 +1,17 @@
-.buscador-container {
+.buscador-vehiculo-container {
   display: flex;
   gap: 16px;
-  align-items: flex-start; /* Alinea los elementos en la parte superior */
   margin-bottom: 24px;
 }
 
-.criterio-selector {
-  flex: 0 0 180px; /* Ancho fijo para el selector */
+.buscador-vehiculo-container > mat-form-field {
+  flex: 1;
 }
 
-.termino-input {
-  flex: 1 1 auto; /* Permite que el campo de texto ocupe el resto del espacio */
-}
-
-/* Para pantallas más pequeñas, apilamos los controles */
 @media (max-width: 600px) {
-  .buscador-container {
+  .buscador-vehiculo-container {
     flex-direction: column;
     gap: 8px;
-  }
-
-  .criterio-selector {
-    flex: 1 1 100%;
-    width: 100%;
   }
 }
 
@@ -31,6 +20,16 @@
   grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
   gap: 20px;
 }
+
+.empty-state {
+  text-align: center;
+  padding: 48px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  font-size: 1.1em;
+  color: #555;
+}
+
 
 
 

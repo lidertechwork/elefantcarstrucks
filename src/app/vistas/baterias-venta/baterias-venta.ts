@@ -1,83 +1,120 @@
 
-import { Component, computed, inject, signal } from '@angular/core';
+import { Component, computed, inject, signal, OnDestroy, WritableSignal, Signal } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormControl, ReactiveFormsModule } from '@angular/forms';
 import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatInputModule } from '@angular/material/input';
-import { MatIconModule } from '@angular/material/icon';
-import { MatSelectModule } from '@angular/material/select'; // Importación añadida
+import { MatSelectModule } from '@angular/material/select';
 import { Title, Meta } from '@angular/platform-browser';
 import { toSignal } from '@angular/core/rxjs-interop';
-import { startWith } from 'rxjs/operators';
+import { Subject } from 'rxjs';
+import { takeUntil, startWith } from 'rxjs/operators';
 
+// Interfaces
 import { BateriaInterface } from '../../interfaces/bateria-interface';
-import { estado as todasLasBaterias } from '../../data/constants/baterias';
+
+// Components
 import { CardBateriaComponent } from '../../components/cardBateria/cardBateria';
+
+
+// Services
+import { CalculadorPreciosService } from '../../core/precios/calculador-precios.service';
+import { BATERIAS_DATA } from '../../data/constants/baterias';
 
 @Component({
   selector: 'app-baterias-venta',
   standalone: true,
-  imports: [
-    CommonModule,
-    ReactiveFormsModule,
-    MatFormFieldModule,
-    MatInputModule,
-    MatIconModule,
-    MatSelectModule, // Módulo añadido
-    CardBateriaComponent,
+  imports: [    CommonModule,    ReactiveFormsModule,    MatFormFieldModule,    MatInputModule,    MatSelectModule,    CardBateriaComponent,
   ],
   templateUrl: './baterias-venta.html',
   styleUrls: ['./baterias-venta.css']
 })
-export class BateriasVentaComponent {
+export class BateriasVentaComponent implements OnDestroy {
 
-  public terminoBusqueda      = new FormControl('');
-  public criterioBusqueda     = new FormControl('referencia'); // Nuevo FormControl
-  public criteriosDeBusqueda: (keyof BateriaInterface)[] = ['referencia', 'marcaBateria', 'linea', 'grupo']; // Lista de criterios
+  public marcaVehiculoControl   = new FormControl<string | null>(null);
+  public modeloVehiculoControl  = new FormControl<string | null>(null);
 
-  private baterias            = signal<BateriaInterface[]>([]);
-  private titleService        = inject(Title);
-  private metaService         = inject(Meta);
+  private baterias: WritableSignal<BateriaInterface[]> = signal([]);
+  private destroy$              = new Subject<void>();
+  private titleService          = inject(Title);
+  private metaService           = inject(Meta);
+  private calculadorPrecios     = inject(CalculadorPreciosService);
 
-  public bateriasFiltradas: any;
+  public marcasDisponibles: Signal<string[]>;
+  public modelosDisponibles: Signal<string[]>;
+  public bateriasFiltradas: Signal<BateriaInterface[]>;
 
   constructor() {
     this.configurarMetaTags();
     this.cargarBaterias();
 
-    const terminoSignal  = toSignal(this.terminoBusqueda.valueChanges.pipe(startWith('')), { initialValue: '' });
-    const criterioSignal = toSignal(this.criterioBusqueda.valueChanges.pipe(startWith('referencia')), { initialValue: 'referencia' });
+    const marcaSeleccionada  = toSignal(this.marcaVehiculoControl.valueChanges.pipe(startWith(null)));
+    const modeloSeleccionado = toSignal(this.modeloVehiculoControl.valueChanges.pipe(startWith(null)));
+
+    this.marcaVehiculoControl.valueChanges.pipe(takeUntil(this.destroy$)).subscribe(() => {
+      this.modeloVehiculoControl.reset(null, { emitEvent: false });
+    });
+
+    this.marcasDisponibles = computed(() => {
+      const marcas = this.baterias().flatMap(b => b.aplicaciones.map(app => app.marcaVehiculo));
+      return [...new Set(marcas)].sort();
+    });
+
+    this.modelosDisponibles = computed(() => {
+      const marca = marcaSeleccionada();
+      if (!marca) return [];
+      const modelos = this.baterias()
+        .flatMap(b => b.aplicaciones)
+        .filter(app => app.marcaVehiculo === marca)
+        .flatMap(app => app.modelos);
+      return [...new Set(modelos)].sort();
+    });
 
     this.bateriasFiltradas = computed(() => {
-      const termino            = (terminoSignal() || '').toLowerCase();
-      const criterio           = criterioSignal() as keyof BateriaInterface | null;
       const bateriasOriginales = this.baterias();
+      const marca              = marcaSeleccionada();
+      const modelo             = modeloSeleccionado();
 
-      if (!termino || !criterio) {
+      if (!marca) {
         return bateriasOriginales;
       }
 
-      return bateriasOriginales.filter(bateria => {
-        const valorPropiedad = bateria[criterio];
-        if (typeof valorPropiedad === 'string') {
-          return valorPropiedad.toLowerCase().includes(termino);
-        }
-        return String(valorPropiedad).toLowerCase().includes(termino);
-      });
+      const bateriasPorMarca = bateriasOriginales.filter(bateria =>
+        bateria.aplicaciones.some(app => app.marcaVehiculo === marca)
+      );
+
+      if (!modelo) {
+        return bateriasPorMarca;
+      }
+
+      return bateriasPorMarca.filter(bateria =>
+        bateria.aplicaciones.some(app => app.modelos.includes(modelo))
+      );
     });
   }
 
+  ngOnDestroy(): void {
+    this.destroy$.next();
+    this.destroy$.complete();
+  }
+
   private cargarBaterias(): void {
-    this.baterias.set(todasLasBaterias);
+    const bateriasConPrecio = this.calculadorPrecios.calcularPreciosBaterias(BATERIAS_DATA);
+    this.baterias.set(bateriasConPrecio);
   }
 
   private configurarMetaTags(): void {
-    this.titleService.setTitle('Venta de Baterías para Carro en Medellín | MAC, Duncan, Coexito');
+    this.titleService.setTitle('Buscador de Baterías por Vehículo | ElefantApp');
     this.metaService.addTags([
-      { name: 'description', content: 'Encuentra la batería perfecta para tu vehículo. Ofrecemos las mejores marcas como MAC, Duncan, Coexito y Bosch, con garantía y servicio a domicilio en Medellín.' },
-      { name: 'keywords', content: 'baterias para carro, baterias medellin, bateria mac, bateria duncan, bateria coexito, servicio a domicilio, baterias agm' }
+      { name: 'description', content: 'Encuentra la batería exacta para tu carro. Selecciona la marca y el modelo de tu vehículo para ver las opciones compatibles de las mejores marcas.' },
+      { name: 'keywords', content: 'buscador de baterias, bateria por modelo, bateria por marca, Chevrolet, Renault, Mazda, Kia, Hyundai' }
     ]);
   }
+
+
+
+
+
 
 
 

@@ -1,20 +1,24 @@
 <h1>Venta de Baterías Nuevas</h1>
-<p>Encuentra la batería ideal para tu vehículo. Busca por referencia, marca, línea o grupo.</p>
+<p>Encuentra la batería ideal para tu vehículo. Busca por marca y modelo.</p>
 
-<div class="buscador-container">
-  <mat-form-field appearance="outline" class="criterio-selector">
-    <mat-label>Buscar por</mat-label>
-    <mat-select [formControl]="criterioBusqueda">
-      @for (criterio of criteriosDeBusqueda; track criterio) {
-        <mat-option [value]="criterio">{{ criterio | titlecase }}</mat-option>
+<div class="buscador-vehiculo-container">
+  <mat-form-field appearance="outline">
+    <mat-label>Marca del Vehículo</mat-label>
+    <mat-select [formControl]="marcaVehiculoControl">
+      @for (marca of marcasDisponibles(); track marca) {
+        <mat-option [value]="marca">{{ marca }}</mat-option>
       }
     </mat-select>
   </mat-form-field>
 
-  <mat-form-field appearance="outline" class="termino-input">
-    <mat-label>Término de búsqueda...</mat-label>
-    <input matInput [formControl]="terminoBusqueda" placeholder="Ej: 42-975">
-    <mat-icon matSuffix>search</mat-icon>
+  <mat-form-field appearance="outline">
+    <mat-label>Modelo</mat-label>
+    <mat-select [formControl]="modeloVehiculoControl" [disabled]="!marcaVehiculoControl.value">
+      @for (modelo of modelosDisponibles(); track modelo) {
+        <mat-option [value]="modelo">{{ modelo }}</mat-option>
+      }
+    </mat-select>
+    <mat-hint>Selecciona una marca primero</mat-hint>
   </mat-form-field>
 </div>
 
@@ -22,7 +26,7 @@
   @for (bateria of bateriasFiltradas(); track bateria.id) {
     <app-card-bateria [bateria]="bateria"></app-card-bateria>
   } @empty {
-    <p>No se encontraron baterías con ese término de búsqueda.</p>
+    <p class="empty-state">No se encontraron baterías que coincidan con tu selección.</p>
   }
 </section>
 
