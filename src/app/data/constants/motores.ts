@@ -2,7 +2,7 @@ import { MotorInterface } from "../../interfaces/productos/motor-master-interfac
 
 
 
-export const MOTORES_TECNICOS_DATA_EXTENDIDO: MotorInterface[] = [
+export const MOTORES_DATA: MotorInterface[] = [
   {
     id: 'ENG-HYU-ALPHA-01',
     codigo: 'G4EK / G4EB',

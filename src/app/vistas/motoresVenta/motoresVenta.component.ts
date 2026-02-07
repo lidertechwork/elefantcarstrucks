@@ -17,14 +17,7 @@ import * as motoresVentaJson from '../../data/doctor-autos-motores/motores-venta
 @Component({
   selector: 'app-motores-venta',
   standalone: true,
-  imports: [
-    CommonModule,
-    ReactiveFormsModule,
-    MatFormFieldModule,
-    MatInputModule,
-    MatIconModule,
-    MotorVentaComponent
-  ],
+  imports: [ CommonModule, ReactiveFormsModule, MatFormFieldModule, MatInputModule,  MatIconModule,   MotorVentaComponent  ],
   templateUrl: './motoresVenta.component.html',
   styleUrls: ['./motoresVenta.component.css']
 })
