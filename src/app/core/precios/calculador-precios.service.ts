@@ -1,6 +1,6 @@
 
 import { Injectable } from '@angular/core';
-import { BateriaInterface } from '../../interfaces/bateria-interface';
+import { BateriaInterface } from '../../interfaces/productos/bateria-interface';
 
 type BateriaCruda = Omit<BateriaInterface, 'precioVenta'>;
 

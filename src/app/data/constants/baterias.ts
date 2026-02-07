@@ -1,4 +1,4 @@
-import { BateriaInterface } from '../../interfaces/bateria-interface';
+import { BateriaInterface } from '../../interfaces/productos/bateria-interface';
 
 export type BateriaCruda = Omit<BateriaInterface, 'precioVenta'>;
 

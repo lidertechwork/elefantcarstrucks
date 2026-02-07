@@ -1,5 +1,5 @@
 import { inject, Injectable, signal } from '@angular/core';
-import { MasterProductInterface } from '../interfaces/master-product-interface';
+import { MasterProductInterface } from '../interfaces/productos/master-product-interface';
 
 @Injectable({
   providedIn: 'root'
@@ -26,35 +26,41 @@ export class AnalizadorProductoService {
     this.estado.set('procesando');
 
     try {
-      const datosBase     = this.extraerInformacionPorRegex(linea);
-      const esOriginal    = this.validarSiEsOriginal(datosBase.fuente, marcaVehiculo);
-      const precioSugerido= this.calcularPrecioVentaGanador(datosBase.precioConIva, esOriginal);
+      const datosBase      = this.extraerInformacionPorRegex(linea);
+      const esOriginal     = this.validarSiEsOriginal(datosBase.fuente, marcaVehiculo);
+      const precioSugerido = this.calcularPrecioVentaGanador(datosBase.precioConIva, esOriginal);
+      const productoId     = `prod-${datosBase.referencia.replace(/-/g, '')}`;
       
       const producto: MasterProductInterface = {
-        id:                       `prod-${datosBase.codigo.replace(/-/g, '')}`,
-        codigo:                   datosBase.codigo,
+        id:                       productoId,
+        referencia:               datosBase.referencia,
+        nombre:                   datosBase.descripcion,
         descripcion:              datosBase.descripcion,
         fuente:                   datosBase.fuente,
         modelo:                   'IMPORTADO',
         linea:                    'AUTOPARTES',
+        categoria:                this.asignarCategoriaInterna(datosBase.descripcion),
+        marcas:                   [marcaVehiculo],
+        marcaNombre:              datosBase.fuente,
+        marcaUrlLogo:             `/assets/logos/${datosBase.fuente.toLowerCase()}.png`,
+        numeroProveedor:          '3121234567',
+        categoriaGoogle:          this.asignarCategoriaGoogle(datosBase.descripcion),
+        aplicacion:               [datosBase.descripcion],
         precio:                   datosBase.precioNeto,
         tipo:                     'LIVIANO',
         precioConIva:             datosBase.precioConIva,
         precioVenta:              precioSugerido,
-        precioInternetMasBajo:    precioSugerido - 5000, // Simulación de estudio de mercado
+        precioInternetMasBajo:    precioSugerido - 5000, 
         margen:                   precioSugerido - datosBase.precioConIva,
         proveedor:                'Repuestera',
-        numeroProveedor:          '3121234567',
         esOEMOriginal:            esOriginal,
         activo:                   true,
-        marcas:                   [marcaVehiculo],
-        aplicacion:               [datosBase.descripcion],
         busquedasTop:             this.generarFrasesSEO(datosBase.descripcion, marcaVehiculo, esOriginal),
         disponibilidad:           'en stock',
-        condicion:                'nuevo',
         gtin:                     '',
         imagenes:                 [],
-        categoriaGoogle:          this.asignarCategoriaGoogle(datosBase.descripcion)
+        link:                     `/producto/${productoId}`,
+        condition:                'new'
       };
 
       this.productoSugerido.set(producto);
@@ -74,19 +80,17 @@ export class AnalizadorProductoService {
   private calcularPrecioVentaGanador(costoIva: number, esOriginal: boolean): number {
     const factorUtilidad = esOriginal ? 1.48 : 1.35;
     const precioBruto    = costoIva * factorUtilidad;
-    // Redondeo a la centena superior para precio comercial
     return Math.ceil(precioBruto / 100) * 100;
   }
 
   private extraerInformacionPorRegex(linea: string) {
-    // Variable de lectura para encapsular datos internos
     const regex     = /^(\S+)\s+(.+?)\s+([A-Z]+)\s+IMPORTADO\s+.+?\$\s+([\d,]+).+?\$\s+([\d,]+)/;
     const matches   = linea.match(regex);
 
     if (!matches) throw new Error('Formato de línea no reconocido');
 
     return {
-      codigo:       matches[1],
+      referencia:   matches[1],
       descripcion:  matches[2].trim(),
       fuente:       matches[3],
       precioNeto:   parseInt(matches[4].replace(/,/g, '')),
@@ -103,6 +107,16 @@ export class AnalizadorProductoService {
     ];
   }
 
+  private asignarCategoriaInterna(desc: string): 'Bujias' | 'Arranques' | 'Alternadores' | 'Correas' | 'Iluminacion' {
+    const d = desc.toLowerCase();
+    if (d.includes('bujia')) return 'Bujias';
+    if (d.includes('arranque')) return 'Arranques';
+    if (d.includes('alternador')) return 'Alternadores';
+    if (d.includes('correa')) return 'Correas';
+    if (d.includes('faro') || d.includes('stop') || d.includes('bombillo')) return 'Iluminacion';
+    return 'Bujias'; // Fallback por defecto
+  }
+
   private asignarCategoriaGoogle(desc: string): string {
     const d = desc.toLowerCase();
     if (d.includes('bobina')) return 'Vehículos > Partes > Sistemas de encendido > Bobinas';
@@ -116,5 +130,3 @@ export class AnalizadorProductoService {
 
 
 
-
-// Fin del servicio AnalizadorProductoService

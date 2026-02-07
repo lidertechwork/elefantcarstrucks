@@ -11,7 +11,7 @@ import { Subject } from 'rxjs';
 import { takeUntil, startWith } from 'rxjs/operators';
 
 // Interfaces
-import { BateriaInterface } from '../../interfaces/bateria-interface';
+import { BateriaInterface } from '../../interfaces/productos/bateria-interface';
 
 // Components
 import { CardBateriaComponent } from '../../components/cardBateria/cardBateria';

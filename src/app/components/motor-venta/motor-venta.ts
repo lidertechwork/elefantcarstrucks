@@ -1,7 +1,7 @@
 import { ChangeDetectionStrategy, Component, Input } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { MatCardModule } from '@angular/material/card';
-import { MotorVenta } from '../../interfaces/motor-venta';
+import { MotorVenta } from '../../interfaces/productos/motor-venta';
 import { CurrencyPipe } from '@angular/common';
 
 @Component({

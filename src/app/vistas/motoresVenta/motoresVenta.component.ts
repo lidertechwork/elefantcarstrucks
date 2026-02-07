@@ -9,7 +9,7 @@ import { Title, Meta } from '@angular/platform-browser';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { startWith } from 'rxjs/operators';
 
-import { MotorVenta } from '../../interfaces/motor-venta';
+import { MotorVenta } from '../../interfaces/productos/motor-venta';
 import { MotorVentaComponent } from '../../components/motor-venta/motor-venta';
 // 1. Importar el JSON desde la ruta correcta
 import * as motoresVentaJson from '../../data/doctor-autos-motores/motores-venta.json';

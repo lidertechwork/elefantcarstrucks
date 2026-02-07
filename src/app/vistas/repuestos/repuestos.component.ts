@@ -14,7 +14,7 @@ import { switchMap, map } from 'rxjs/operators';
 
 // --- Servicios y Interfaces ---
 import { InstanciaFirebase } from '../../core/firebase/instancia';
-import { MasterProductInterface } from '../../interfaces/master-product-interface';
+import { MasterProductInterface } from '../../interfaces/productos/master-product-interface';
 
 // Agrupa los productos por la propiedad 'linea'
 function agruparPorLinea(productos: MasterProductInterface[]): Record<string, MasterProductInterface[]> {
