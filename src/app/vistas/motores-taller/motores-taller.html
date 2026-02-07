@@ -1,1 +1,176 @@
-<p>motores-taller works!</p>
+<div class="container">
+    @if (motorSeleccionado(); as motor) {
+      <div class="detalle-container">
+        <div class="detalle-header">
+          <h2>{{ motor.nombre_comercial }} ({{ motor.codigo }})</h2>
+          <button mat-raised-button color="primary" (click)="regresar()">Regresar a la Lista</button>
+        </div>
+  
+        <mat-tab-group animationDuration="0ms">
+          <!-- Pestaña: Ficha Técnica -->
+          <mat-tab label="Ficha Técnica">
+            <div class="tab-content">
+              <mat-card>
+                <mat-card-header><mat-card-title>Identificación</mat-card-title></mat-card-header>
+                <mat-card-content>
+                  <p><strong>ID:</strong> {{ motor.id }}</p>
+                  <p><strong>Fabricante:</strong> {{ motor.fabricante }}</p>
+                </mat-card-content>
+              </mat-card>
+  
+              <mat-card>
+                <mat-card-header><mat-card-title>Especificaciones Técnicas</mat-card-title></mat-card-header>
+                <mat-card-content>
+                  <p><strong>Cilindrada:</strong> {{ motor.cilindrada_cc }} cc</p>
+                  <p><strong>Válvulas:</strong> {{ motor.valvulas }}</p>
+                  <p><strong>Inyección:</strong> {{ motor.tecnologia_inyeccion }}</p>
+                  <p><strong>Orden de Encendido:</strong> {{ motor.orden_encendido }}</p>
+                  <p><strong>Relación de Compresión:</strong> {{ motor.relacion_compresion }}</p>
+                  <p><strong>Distribución:</strong> {{ motor.tipo_distribucion }}</p>
+                  <p><strong>Motor de Interferencia:</strong> {{ motor.es_interferencia ? 'Sí' : 'No' }}</p>
+                  <p><strong>Presión de Compresión:</strong> {{ motor.presion_psi }} PSI</p>
+                </mat-card-content>
+              </mat-card>
+  
+              @if (motor.potencia_hp) {
+                <mat-card>
+                  <mat-card-header><mat-card-title>Rendimiento</mat-card-title></mat-card-header>
+                  <mat-card-content>
+                    <p><strong>Potencia:</strong> {{ motor.potencia_hp }} HP @ {{ motor.rpm_potencia_max }} RPM</p>
+                    <p><strong>Torque:</strong> {{ motor.torque_max_nm }} Nm @ {{ motor.rpm_torque_max }} RPM</p>
+                    <p><strong>Peso:</strong> {{ motor.peso_kg }} kg</p>
+                  </mat-card-content>
+                </mat-card>
+              }
+
+              <mat-card>
+                <mat-card-header><mat-card-title>Fluidos y Mantenimiento</mat-card-title></mat-card-header>
+                <mat-card-content>
+                  <p><strong>Capacidad de Aceite:</strong> {{ motor.aceite_capacidad_lts }} L</p>
+                  <p><strong>Viscosidad Aceite:</strong> {{ motor.aceite_viscosidad }}</p>
+                  <p><strong>Intervalo de Servicio:</strong> {{ motor.intervalo_servicio_km }} km</p>
+                  <p><strong>Vida Útil Estimada:</strong> {{ motor.vida_util_esperada_km }} km</p>
+                </mat-card-content>
+              </mat-card>
+
+              <mat-card>
+                <mat-card-header><mat-card-title>Torques y Calibraciones</mat-card-title></mat-card-header>
+                <mat-card-content>
+                    <p><strong>Torque de Culata:</strong> {{ motor.torque_culata_lbft }} lb-ft</p>
+                    <p><strong>Luz de Bujía:</strong> {{ motor.brecha_bujia_pulg }} in</p>
+                </mat-card-content>
+              </mat-card>
+            </div>
+          </mat-tab>
+  
+          <!-- Pestaña: Datos de Taller -->
+          <mat-tab label="Datos de Taller">
+            <div class="tab-content">
+              <mat-card>
+                <mat-card-header><mat-card-title>Notas de Taller</mat-card-title></mat-card-header>
+                <mat-card-content>
+                  <mat-list>
+                    @for (nota of motor.notas_taller; track $index) {
+                      <mat-list-item>{{ nota }}</mat-list-item>
+                    }
+                  </mat-list>
+                </mat-card-content>
+              </mat-card>
+
+              @if (motor.fallas_comunes) {
+                <mat-card>
+                    <mat-card-header><mat-card-title>Fallas Comunes</mat-card-title></mat-card-header>
+                    <mat-card-content>
+                      @for (falla of motor.fallas_comunes; track $index) {
+                        <div class="falla-item">
+                          <p><strong>Síntoma:</strong> {{ falla.sintoma }}</p>
+                          <p><strong>Causa Probable:</strong> {{ falla.causa_probable }}</p>
+                          <p><strong>Solución:</strong> {{ falla.solucion }}</p>
+                          <p><strong>Dificultad:</strong> {{ falla.nivel_dificultad }}</p>
+                        </div>
+                      }
+                    </mat-card-content>
+                </mat-card>
+              }
+
+              @if (motor.codigos_dtc_frecuentes) {
+                <mat-card>
+                  <mat-card-header><mat-card-title>Códigos DTC Frecuentes</mat-card-title></mat-card-header>
+                  <mat-card-content>
+                    @for (dtc of motor.codigos_dtc_frecuentes; track dtc.codigo) {
+                        <div class="falla-item">
+                          <p><strong>Código:</strong> {{ dtc.codigo }}</p>
+                          <p><strong>Descripción:</strong> {{ dtc.descripcion }}</p>
+                          <p><strong>Diagnóstico Rápido:</strong> {{ dtc.diagnostico_rapido }}</p>
+                        </div>
+                    }
+                  </mat-card-content>
+                </mat-card>
+              }
+            </div>
+          </mat-tab>
+
+          <!-- Pestaña: Sistemas y Repuestos -->
+          <mat-tab label="Sistemas y Repuestos">
+            <div class="tab-content">
+              @for (sistema of [motor.alimentacion, motor.distribucion, motor.encendido, motor.enfriamiento, motor.lubricacion]; track $index) {
+                @if(sistema && sistema.length > 0) {
+                    <mat-card>
+                        <mat-card-header><mat-card-title>{{ sistema[0].sistema_nombre }}</mat-card-title></mat-card-header>
+                        <mat-card-content>
+                          @for (repuesto of sistema; track repuesto.numero_parte) {
+                            <div class="repuesto-item">
+                              <img [src]="repuesto.repuesto_imagen" alt="{{ repuesto.repuesto_tipo }}">
+                              <div class="repuesto-info">
+                                <p><strong>Tipo:</strong> {{ repuesto.repuesto_tipo }}</p>
+                                <p><strong>OEM:</strong> {{ repuesto.repuesto_oem }}</p>
+                                <p><strong>Nro. Parte:</strong> {{ repuesto.numero_parte }}</p>
+                                <p><strong>Durabilidad:</strong> {{ repuesto.repuesto_durabilidad }}</p>
+                                <p><strong>En Existencia:</strong> {{ repuesto.en_existencia ? 'Sí' : 'No' }}</p>
+                              </div>
+                            </div>
+                          }
+                        </mat-card-content>
+                    </mat-card>
+                }
+              }
+            </div>
+          </mat-tab>
+
+          <!-- Pestaña: Manuales -->
+          @if (motor.manuales) {
+            <mat-tab label="Manuales">
+              <div class="tab-content">
+                <mat-list>
+                    @for (manual of motor.manuales; track $index) {
+                      <mat-list-item>
+                        <mat-icon mat-list-icon>picture_as_pdf</mat-icon>
+                        <div mat-line>
+                          <a href="{{ manual.url }}" target="_blank">{{ manual.descripcion }}</a>
+                        </div>
+                        <div mat-line> {{manual.tipo}} - {{ manual.idioma }} </div>
+                      </mat-list-item>
+                    }
+                  </mat-list>
+              </div>
+            </mat-tab>
+          }
+        </mat-tab-group>
+      </div>
+    } @else {
+      <mat-grid-list cols="4" rowHeight="200px" gutterSize="10px">
+        @for (motor of motores(); track motor.id) {
+          <mat-grid-tile (click)="verDetalle(motor)">
+            <mat-card class="motor-card">
+              <mat-card-header>
+                <mat-card-title>{{ motor.nombre_comercial }}</mat-card-title>
+              </mat-card-header>
+              <mat-card-content>
+                <p>{{ motor.fabricante }}</p>
+              </mat-card-content>
+            </mat-card>
+          </mat-grid-tile>
+        }
+      </mat-grid-list>
+    }
+  </div>
