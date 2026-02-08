@@ -1,0 +1,7 @@
+@if (modelo()) {
+  <div>
+    <h1>Repuestos para {{ modelo()?.nombre }}</h1>
+    <img [src]="modelo()?.foto" [alt]="'Foto de ' + modelo()?.nombre">
+    <!-- Aquí iría el resto del contenido de la vista de detalle -->
+  </div>
+}

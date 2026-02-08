@@ -1,56 +1,45 @@
-
 import { Routes } from '@angular/router';
-import { NavigarionComponent } from './vistas/navigarion/navigarion.component';
+import { NavigationComponent } from './vistas/navigation/navigation.component';
 import { InvestigadorProductos } from './vistas/investigador-productos/investigador-productos';
-import { ChevroletModelsComponent } from './vistas/chevrolet-models/chevrolet-models';
-import { ModelDetailComponent } from './vistas/vistas/model-detail/model-detail'; 
+import { ModelosPorMarcaComponent } from './vistas/modelos-por-marca/modelos-por-marca';
+import { CarroDetailVistaComponent } from './components/carro-detail-vista/carro-detail-vista';
 import { MotoresVentaComponent } from './vistas/motoresVenta/motoresVenta.component';
 import { BateriasVentaComponent } from './vistas/baterias-venta/baterias-venta';
 import { MotoresTallerComponent } from './vistas/motores-taller/motores-taller';
 
 export const routes: Routes = [
     {
-        path: '', component: NavigarionComponent,
+        path: '', 
+        component: NavigationComponent,
         children: [
             {
-                path: '', component: InvestigadorProductos
+                path: '', 
+                component: InvestigadorProductos
             },
             {
-                path: 'investigador', component: InvestigadorProductos
+                path: 'investigador', 
+                component: InvestigadorProductos
             },
             {
-                path: 'motores-venta', component: MotoresVentaComponent
+                path: 'motores-venta', 
+                component: MotoresVentaComponent
             },
             {
-                path: 'baterias-venta', component: BateriasVentaComponent
+                path: 'baterias-venta', 
+                component: BateriasVentaComponent
             },
             {
-                path: 'motores-taller', component: MotoresTallerComponent
+                path: 'motores-taller', 
+                component: MotoresTallerComponent
             },
-            // --- Rutas de Chevrolet anidadas ---
             {
-                path: 'chevrolet',
-                children: [
-                    {
-                        path: '', // La ruta /chevrolet mostrará la lista de modelos
-                        component: ChevroletModelsComponent,
-                        pathMatch: 'full' // Importante para que no colisione con la ruta hija
-                    },
-                    {
-                        path: ':modelo', // La ruta /chevrolet/onix cargará ModelDetailComponent
-                        component: ModelDetailComponent
-                    }
-                ]
+                path: 'modelos/:marca',
+                component: ModelosPorMarcaComponent
             },
-            { path: 'renault', component: InvestigadorProductos },
-            { path: 'mazda', component: InvestigadorProductos },
-            { path: 'kia', component: InvestigadorProductos },
-            { path: 'toyota', component: InvestigadorProductos },
-            { path: 'nissan', component: InvestigadorProductos },
-            { path: 'ford', component: InvestigadorProductos },
-            { path: 'volkswagen', component: InvestigadorProductos },
-            { path: 'hyundai', component: InvestigadorProductos },
-            { path: 'suzuki', component: InvestigadorProductos }
+            {
+                path: 'modelos/:marca/:modelo',
+                component: CarroDetailVistaComponent
+            }
         ]
     }
 ];

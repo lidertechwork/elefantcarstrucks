@@ -1,0 +1,28 @@
+.grid-modelos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.card-modelo {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.card-modelo:hover {
+  transform: translateY(-5px);
+}
+
+.card-modelo img {
+  max-width: 100%;
+  height: auto;
+}
+
+.card-modelo p {
+  padding: 0.5rem;
+  font-weight: bold;
+  margin: 0;
+}

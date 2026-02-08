@@ -18,12 +18,12 @@ interface Marca {
 }
 
 @Component({
-  selector: 'app-navigarion',
-  templateUrl: './navigarion.component.html',
-  styleUrl: './navigarion.component.css',
+  selector: 'app-navigation',
+  templateUrl: './navigation.component.html',
+  styleUrl: './navigation.component.css',
   imports: [  MatToolbarModule,  MatButtonModule,  MatSidenavModule,  MatListModule,   MatIconModule,   AsyncPipe, RouterLink, RouterOutlet, CommonModule  ]
 })
-export class NavigarionComponent {
+export class NavigationComponent {
   private breakpointObserver = inject(BreakpointObserver);
 
   isHandset$: Observable<boolean> = this.breakpointObserver.observe(Breakpoints.Handset)
@@ -33,15 +33,15 @@ export class NavigarionComponent {
     );
 
     marcas = signal<Marca[]>([
-      { nombre: 'Chevrolet', logo: 'https://cdn.simpleicons.org/chevrolet', ruta: '/chevrolet' },
-      { nombre: 'Renault', logo: 'https://cdn.simpleicons.org/renault', ruta: '/renault' },
-      { nombre: 'Mazda', logo: 'https://cdn.simpleicons.org/mazda', ruta: '/mazda' },
-      { nombre: 'Kia', logo: 'https://cdn.simpleicons.org/kia', ruta: '/kia' },
-      { nombre: 'Toyota', logo: 'https://cdn.simpleicons.org/toyota', ruta: '/toyota' },
-      { nombre: 'Nissan', logo: 'https://cdn.simpleicons.org/nissan', ruta: '/nissan' },
-      { nombre: 'Ford', logo: 'https://cdn.simpleicons.org/ford', ruta: '/ford' },
-      { nombre: 'Volkswagen', logo: 'https://cdn.simpleicons.org/volkswagen', ruta: '/volkswagen' },
-      { nombre: 'Hyundai', logo: 'https://cdn.simpleicons.org/hyundai', ruta: '/hyundai' },
-      { nombre: 'Suzuki', logo: 'https://cdn.simpleicons.org/suzuki', ruta: '/suzuki' }
+      { nombre: 'Chevrolet', logo: 'https://cdn.simpleicons.org/chevrolet', ruta: '/modelos/chevrolet' },
+      { nombre: 'Renault', logo: 'https://cdn.simpleicons.org/renault', ruta: '/modelos/renault' },
+      { nombre: 'Mazda', logo: 'https://cdn.simpleicons.org/mazda', ruta: '/modelos/mazda' },
+      { nombre: 'Kia', logo: 'https://cdn.simpleicons.org/kia', ruta: '/modelos/kia' },
+      { nombre: 'Toyota', logo: 'https://cdn.simpleicons.org/toyota', ruta: '/modelos/toyota' },
+      { nombre: 'Nissan', logo: 'https://cdn.simpleicons.org/nissan', ruta: '/modelos/nissan' },
+      { nombre: 'Ford', logo: 'https://cdn.simpleicons.org/ford', ruta: '/modelos/ford' },
+      { nombre: 'Volkswagen', logo: 'https://cdn.simpleicons.org/volkswagen', ruta: '/modelos/volkswagen' },
+      { nombre: 'Hyundai', logo: 'https://cdn.simpleicons.org/hyundai', ruta: '/modelos/hyundai' },
+      { nombre: 'Suzuki', logo: 'https://cdn.simpleicons.org/suzuki', ruta: '/modelos/suzuki' }
     ]);
 }

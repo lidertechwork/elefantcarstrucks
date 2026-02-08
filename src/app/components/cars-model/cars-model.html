@@ -1,0 +1,10 @@
+<div class="grid-modelos">
+  @for (modelo of modelos; track modelo.nombre) {
+    <a [routerLink]="['/modelos', marca, modelo.ruta]">
+      <div class="card-modelo">
+        <img [src]="modelo.foto" [alt]="'Foto de ' + modelo.nombre">
+        <p>{{ modelo.nombre }}</p>
+      </div>
+    </a>
+  }
+</div>
