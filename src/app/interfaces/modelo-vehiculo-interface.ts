@@ -3,3 +3,7 @@ export interface ModeloVehiculo {
   foto: string;
   ruta: string;
 }
+
+export interface ModelosPorMarca {
+  [key: string]: ModeloVehiculo[];
+}
