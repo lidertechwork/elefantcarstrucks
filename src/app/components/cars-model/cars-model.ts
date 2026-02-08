@@ -1,46 +1,49 @@
-import { Component, Input, OnInit, inject } from '@angular/core';
-import { Meta, Title } from '@angular/platform-browser';
-import { RouterModule } from '@angular/router';
+import { Component, OnInit, inject } from '@angular/core';
+import { ActivatedRoute, RouterLink } from '@angular/router';
+import { Title, Meta } from '@angular/platform-browser';
 
 import { ModeloVehiculo } from '../../interfaces/modelo-vehiculo-interface';
+import { MODELOS_POR_MARCA } from '../../data/constants/modelos-por-marca';
 
 @Component({
   selector: 'app-cars-model',
   templateUrl: './cars-model.html',
   styleUrls: ['./cars-model.css'],
   standalone: true,
-  imports: [RouterModule]
+  imports: [RouterLink]
 })
 export class CarsModelComponent implements OnInit {
-  @Input() modelos: ModeloVehiculo[] = [];
-  @Input() marca: string = '';
+  private readonly route = inject(ActivatedRoute);
+  private readonly titleService = inject(Title);
+  private readonly metaService = inject(Meta);
 
-  private readonly meta    = inject(Meta);
-  private readonly titulo  = inject(Title);
+  modelos: ModeloVehiculo[] = [];
+  marca: string = '';
 
   ngOnInit(): void {
-    this.establecerSeo();
+    this.route.paramMap.subscribe(params => {
+      const marcaParam = params.get('marca');
+      if (marcaParam) {
+        this.marca = marcaParam;
+        this.modelos = MODELOS_POR_MARCA[this.marca] || [];
+        this.actualizarSeo();
+      }
+    });
   }
 
-  private establecerSeo(): void {
-    const textoMarca      = this.marca.charAt(0).toUpperCase() + this.marca.slice(1);
-    const titulo          = `Modelos ${textoMarca} en ElefantApp - Repuestos y Accesorios`;
-    const descripcion     = `Explora el catálogo completo de modelos ${textoMarca}. Encuentra repuestos, partes y accesorios de calidad para tu vehículo en ElefantApp.`;
-    const palabrasClave   = `repuestos ${textoMarca}, accesorios para ${textoMarca}, modelos ${textoMarca}, partes de ${textoMarca}, ElefantApp`;
+  private actualizarSeo(): void {
+    const titulo = `Modelos ${this.marca.charAt(0).toUpperCase() + this.marca.slice(1)} | ElefantApp`;
+    this.titleService.setTitle(titulo);
 
-    this.titulo.setTitle(titulo);
-    this.meta.updateTag({ name: 'description', content: descripcion });
-    this.meta.updateTag({ name: 'keywords', content: palabrasClave });
-    this.meta.updateTag({ property: 'og:title', content: titulo });
-    this.meta.updateTag({ property: 'og:description', content: descripcion });
-    this.meta.updateTag({ property: 'og:type', content: 'website' });
+    this.metaService.updateTag({ 
+      name: 'description', 
+      content: `Encuentra todos los modelos de ${this.marca} y sus repuestos. Fichas técnicas, mantenimientos y venta de vehículos en ElefantApp.` 
+    });
   }
 
 
 
 
-
-
-
-  // Fin del componente
 }
+
+// fin del componente o servicio
