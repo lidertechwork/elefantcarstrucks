@@ -1,15 +1,13 @@
-
-
-
-
 .tarjeta-detalle {
-  padding: var(--size-4);
+  padding: 0; /* Remove padding to allow toolbar to span full-width */
+  overflow: hidden; /* This is the fix: clips the child content to the card's rounded corners */
 }
 
 .contenido-detalle {
   display: grid;
   grid-template-columns: 1fr;
   gap: var(--size-5);
+  padding: var(--size-4); /* Add padding here for the content */
 }
 
 @media (min-width: 768px) {
@@ -20,7 +18,7 @@
 
 .imagen-principal {
   width: 100%;
-  border-radius: var(--radius-2);
+  /* The image itself no longer needs a border-radius, the parent card handles the clipping */
   aspect-ratio: 1/1;
   object-fit: cover;
 }
@@ -39,23 +37,45 @@
   min-height: 400px;
 }
 
-mat-card-header {
-  align-items: center; /* Alinea el botón de regreso con el título */
-  background-color: var(--color-naranja) !important;
-  color: white !important;
-  padding: var(--size-3) var(--size-4);
-  /* Neutraliza el padding de mat-card para que el header ocupe todo el ancho */
-  margin: calc(var(--size-4) * -1);
-  margin-bottom: var(--size-4);
-  width: calc(100% + var(--size-4) * 2);
+/* STYLES FOR THE TOOLBAR */
+.card-toolbar {
+  background-color: var(--color-naranja);
+  color: white;
+  display: flex;
+  align-items: center;
 }
 
-/* Asegura que el icono del botón dentro del header también sea blanco */
-mat-card-header button {
-  margin-right: var(--size-3);
+.toolbar-title-container {
+  display: flex;
+  flex-direction: column;
+  margin-left: 16px;
+}
+
+.toolbar-title {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.toolbar-subtitle {
+  font-size: 14px;
+  font-weight: 400;
+  opacity: 0.9;
+}
+
+.card-toolbar button mat-icon {
   color: white !important;
 }
 
+.toolbar-spacer {
+  flex: 1 1 auto;
+}
+
+.toolbar-logo {
+  height: 40px;
+  max-width: 120px;
+  object-fit: contain;
+  margin-right: 16px;
+}
 
 
 

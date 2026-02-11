@@ -40,9 +40,18 @@ export class AnalizadorProductoService {
         modelo:                   'IMPORTADO',
         linea:                    'AUTOPARTES',
         categoria:                this.asignarCategoriaInterna(datosBase.descripcion),
-        marcas:                   [marcaVehiculo],
-        marcaNombre:              datosBase.fuente,
-        marcaUrlLogo:             `/assets/logos/${datosBase.fuente.toLowerCase()}.png`,
+        
+        // CORRECCIÓN: Construir el array de marcas con la estructura correcta.
+        marcas: [{
+            marca:          datosBase.fuente, 
+            costo:          datosBase.precioConIva,
+            durabilidad:    '', // No tenemos este dato en el análisis inicial
+            logoUrl:        `/assets/logos/${datosBase.fuente.toLowerCase()}.png`
+        }],
+
+        marcaNombre:              datosBase.fuente, // Redundante, pero se mantiene por ahora
+        marcaUrlLogo:             `/assets/logos/${datosBase.fuente.toLowerCase()}.png`, // Redundante
+
         numeroProveedor:          '3121234567',
         categoriaGoogle:          this.asignarCategoriaGoogle(datosBase.descripcion),
         aplicacion:               [datosBase.descripcion],
@@ -59,7 +68,7 @@ export class AnalizadorProductoService {
         disponibilidad:           'en stock',
         gtin:                     '',
         imagenes:                 [],
-        compatibilidad:           { motores_ids: [], modelos_ids: [] }, // <-- Propiedad añadida
+        compatibilidad:           { motores_ids: [], modelos_ids: [] },
         link:                     `/producto/${productoId}`,
         condition:                'new'
       };

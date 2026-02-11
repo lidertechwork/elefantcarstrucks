@@ -2,11 +2,23 @@
   <mat-card class="tarjeta-producto">
     <img mat-card-image [src]="producto.imagenes[0] || '/assets/placeholder.png'" [alt]="producto.nombre">
     <mat-card-header>
+      <!-- Brand Logo as Avatar -->
+      @if (producto.marcas && producto.marcas.length > 0 && producto.marcas[0].logoUrl) {
+        <div mat-card-avatar class="card-logo-avatar">
+          <img [src]="producto.marcas[0].logoUrl" [alt]="'Logo de ' + producto.marcas[0].marca" class="card-logo-img">
+        </div>
+      }
       <mat-card-title>{{ producto.nombre }}</mat-card-title>
-      <mat-card-subtitle>{{ producto.marcaNombre }}</mat-card-subtitle>
+      <!-- Corrected subtitle -->
+      @if (producto.marcas && producto.marcas.length > 0) {
+        <mat-card-subtitle>{{ producto.marcas[0].marca }}</mat-card-subtitle>
+      }
     </mat-card-header>
     <mat-card-content>
-      <p class="precio">{{ producto.precioVenta | currency:'USD' }}</p>
+      <div class="contenedor-precio">
+        <span class="etiqueta-precio">Precio Venta</span>
+        <span class="valor-precio">{{ producto.precioVenta | currency:'USD' }}</span>
+      </div>
     </mat-card-content>
   </mat-card>
 </a>

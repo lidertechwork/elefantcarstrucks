@@ -1,48 +1,72 @@
-@if (producto()) {
+<div class="contenedor-detalle">
+  @if (producto()) {
+    <mat-card class="tarjeta-detalle">
+      
+      <!-- 1. Barra de Herramientas Superior -->
+      <mat-toolbar class="card-toolbar">
+        <button mat-icon-button (click)="regresar()" aria-label="Volver atrás">
+          <mat-icon>arrow_back</mat-icon>
+        </button>
+        <div class="toolbar-title-container">
+          <div class="toolbar-title">{{ producto()!.nombre }}</div>
+          <div class="toolbar-subtitle">{{ producto()!.referencia }}</div>
+        </div>
+        <span class="toolbar-spacer"></span>
+        @if (producto()!.marcas && producto()!.marcas.length > 0 && producto()!.marcas[0].logoUrl) {
+          <img [src]="producto()!.marcas[0].logoUrl" [alt]="'Logo de ' + producto()!.marcas[0].marca" class="toolbar-logo">
+        }
+      </mat-toolbar>
 
-  
-  <mat-card class="tarjeta-detalle">
-    <mat-card-header>
-      <button mat-icon-button (click)="regresar()" aria-label="Regresar">
-        <mat-icon>arrow_back</mat-icon>
-      </button>
-      <mat-card-title>{{ producto()!.nombre }}</mat-card-title>
-      <mat-card-subtitle>{{ producto()!.marcaNombre }} - {{ producto()!.referencia }}</mat-card-subtitle>
-    </mat-card-header>
-    <div class="contenido-detalle">
-      <div class="columna-imagenes">
-        <img [src]="producto()!.imagenes[0] || '/assets/placeholder.png'" [alt]="producto()!.nombre" class="imagen-principal">
-        <!-- Aquí podrías agregar una galería de imágenes si hay más de una -->
-      </div>
-      <div class="columna-informacion">
-        <mat-card-content>
-          <h2>Descripción</h2>
-          <p>{{ producto()!.descripcion }}</p>
+      <!-- 2. Contenido Principal (Imagen + Información) -->
+      <div class="contenido-detalle">
+        <div class="columna-imagenes">
+          @if (producto()!.imagenes && producto()!.imagenes.length > 0) {
+            <img [src]="producto()!.imagenes[0]" [alt]="producto()!.nombre" class="imagen-principal">
+          } @else {
+            <img src="/assets/placeholder.png" alt="Imagen no disponible" class="imagen-principal">
+          }
+        </div>
+        
+        <mat-card-content class="columna-info">
+          <div class="info-seccion">
+            <span class="info-etiqueta">Precio de Venta:</span>
+            <span class="info-valor precio-detalle">{{ producto()!.precioVenta | currency:'USD':'symbol':'1.0-0' }}</span>
+          </div>
+          
+          <div class="info-seccion">
+            <span class="info-etiqueta">Marca:</span>
+            <span class="info-valor">{{ producto()!.marcaNombre }}</span>
+          </div>
+          
+          <div class="info-seccion">
+            <span class="info-etiqueta">Disponibilidad:</span>
+            <span class="info-valor en-stock">{{ producto()!.disponibilidad }}</span>
+          </div>
 
-          <h2>Detalles Técnicos</h2>
-          <ul>
-            <li><strong>Línea:</strong> {{ producto()!.linea }}</li>
-            <li><strong>ID:</strong> {{ producto()!.id }}</li>
-          </ul>
-
-          <h2 class="precio-detalle">{{ producto()!.precioVenta | currency:'USD' }}</h2>
-
+          @if (producto()!.descripcion) {
+           <div class="info-seccion descripcion">
+             <p>{{ producto()!.descripcion }}</p>
+           </div>
+          }
+          
+          <div class="acciones-tarjeta">
+            <button mat-flat-button color="primary" class="boton-accion">
+              <mat-icon>add_shopping_cart</mat-icon>
+              Agregar al Carrito
+            </button>
+            <button mat-stroked-button color="primary" class="boton-accion">
+              <mat-icon>share</mat-icon>
+              Compartir
+            </button>
+          </div>
         </mat-card-content>
-        <mat-card-actions>
-          <button mat-raised-button color="primary">Agregar al Carrito</button>
-        </mat-card-actions>
       </div>
+
+    </mat-card>
+  } @else {
+    <div class="contenedor-carga">
+      <mat-progress-spinner mode="indeterminate" diameter="50"></mat-progress-spinner>
+      <p>Cargando detalles del producto...</p>
     </div>
-  </mat-card>
-} @else {
-  <div class="contenedor-carga">
-    <mat-spinner diameter="50"></mat-spinner>
-  </div>
-}
-
-
-
-
-
-
-<!-- fin del componente -->
+  }
+</div>
