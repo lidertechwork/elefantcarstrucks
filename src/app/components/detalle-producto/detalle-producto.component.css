@@ -1,0 +1,51 @@
+.tarjeta-detalle {
+  padding: var(--size-4);
+}
+
+.contenido-detalle {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--size-5);
+}
+
+@media (min-width: 768px) {
+  .contenido-detalle {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.imagen-principal {
+  width: 100%;
+  border-radius: var(--radius-2);
+  aspect-ratio: 1/1;
+  object-fit: cover;
+}
+
+.precio-detalle {
+  font-size: var(--font-size-5);
+  font-weight: bold;
+  color: var(--primary-color);
+  margin-top: var(--size-4);
+}
+
+.contenedor-carga {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+mat-card-header {
+  align-items: center; /* Alinea el botón de regreso con el título */
+}
+
+mat-card-header button {
+  margin-right: var(--size-3);
+}
+
+
+
+
+
+
+/* fin de los estilos */

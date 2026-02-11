@@ -3,13 +3,13 @@ import { isPlatformBrowser } from '@angular/common';
 import { FirebaseApp, initializeApp } from 'firebase/app';
 import { Auth, getAuth } from 'firebase/auth';
 // Importaciones modernas para Firestore con persistencia y configuración de cache
-import { Firestore, initializeFirestore, persistentLocalCache, CACHE_SIZE_UNLIMITED } from 'firebase/firestore';
+import { Firestore, initializeFirestore, persistentLocalCache } from 'firebase/firestore';
 import { FirebaseStorage, getStorage } from 'firebase/storage';
 import { Analytics, getAnalytics } from 'firebase/analytics';
 import { Messaging, getMessaging } from 'firebase/messaging';
 import { FirebasePerformance, getPerformance } from 'firebase/performance';
 
-import { FIREBASE_CONFIG } from '../../firebase.config';
+import { environment } from '../../../environments/environment';
 
 @Injectable({ providedIn: 'root' })
 export class InstanciaFirebase {
@@ -22,7 +22,7 @@ export class InstanciaFirebase {
   public readonly performance: FirebasePerformance | null = null;
 
   constructor() {
-    this.app = initializeApp(FIREBASE_CONFIG);
+    this.app = initializeApp(environment.firebaseConfig);
     this.auth = getAuth(this.app);
     this.storage = getStorage(this.app);
 

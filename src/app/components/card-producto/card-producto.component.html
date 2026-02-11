@@ -1,0 +1,19 @@
+<a [routerLink]="['/repuestos', producto.id]">
+  <mat-card class="tarjeta-producto">
+    <img mat-card-image [src]="producto.imagenes[0] || '/assets/placeholder.png'" [alt]="producto.nombre">
+    <mat-card-header>
+      <mat-card-title>{{ producto.nombre }}</mat-card-title>
+      <mat-card-subtitle>{{ producto.marcaNombre }}</mat-card-subtitle>
+    </mat-card-header>
+    <mat-card-content>
+      <p class="precio">{{ producto.precioVenta | currency:'USD' }}</p>
+    </mat-card-content>
+  </mat-card>
+</a>
+
+
+
+
+
+
+<!-- fin del componente -->

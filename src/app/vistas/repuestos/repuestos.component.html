@@ -1,62 +1,46 @@
-<div class="container">
-  <!-- Selector de Año -->
-  <mat-form-field appearance="fill">
-    <mat-label>Año del Vehículo</mat-label>
-    <mat-select [(ngModel)]="selectedAnio" (ngModelChange)="selectedAnio.set($event)">
-      @for (anio of aniosDisponibles(); track anio) {
-        <mat-option [value]="anio">{{ anio }}</mat-option>
-      }
-    </mat-select>
-  </mat-form-field>
+<div class="contenedor-principal">
+  <!-- Vista de Detalle de Producto -->
+  @if (productoId()) {
+    <app-detalle-producto [productoId]="productoId()!" />
+  } @else {
+    <!-- Vista de Lista de Productos -->
+    <div class="contenedor-buscador">
+      <mat-form-field appearance="outline" class="campo-busqueda">
+        <mat-label>Buscar Repuesto por Nombre, Marca o OEM</mat-label>
+        <input matInput [formControl]="terminoBusqueda" placeholder="Ej: Bobina de encendido">
+        <mat-icon matSuffix>search</mat-icon>
+      </mat-form-field>
+    </div>
 
-  <!-- Contenido principal -->
-  <div class="content">
-    @switch (status()) {
-      @case ('loading') {
-        <div class="status-feedback">
-          <mat-progress-spinner mode="indeterminate"></mat-progress-spinner>
-          <p>Buscando repuestos...</p>
-        </div>
-      }
-      @case ('error') {
-        <div class="status-feedback error">
-          <p>¡Ups! No pudimos cargar los repuestos. Por favor, intenta de nuevo más tarde.</p>
-        </div>
-      }
-      @case ('success') {
-        <!-- Si no hay repuestos, muestra un mensaje -->
-        @if (repuestos().length === 0) {
-          <div class="status-feedback">
-            <p>No se encontraron repuestos para el modelo y año seleccionados.</p>
-          </div>
-        } @else {
-          <!-- Pestañas para cada sistema -->
-          <mat-tab-group>
-            @for (sistema of nombreSistemas(); track sistema) {
-              <mat-tab [label]="sistema">
-                <div class="repuestos-grid">
-                  <!-- Tarjetas para cada repuesto -->
-                  @for (repuesto of sistemas()[sistema]; track repuesto.id) {
-                    <mat-card class="repuesto-card">
-                      <img mat-card-image [src]="repuesto.imagenes[0]" [alt]="repuesto.descripcion">
-                      <mat-card-header>
-                        <mat-card-title>{{ repuesto.descripcion }}</mat-card-title>
-                        <mat-card-subtitle>{{ repuesto.referencia }}</mat-card-subtitle>
-                      </mat-card-header>
-                      <mat-card-content>
-                        <p class="precio">{{ repuesto.precioVenta | currency:'USD' }}</p>
-                        <p class="disponibilidad" [class]="repuesto.disponibilidad">
-                          {{ repuesto.disponibilidad }}
-                        </p>
-                      </mat-card-content>
-                    </mat-card>
-                  }
-                </div>
-              </mat-tab>
+    <div class="contenedor-resultados">
+      @switch (estado()) {
+        @case (StateEnum.CARGANDO) {
+          <mat-spinner diameter="50"></mat-spinner>
+        }
+        @case (StateEnum.ERROR) {
+          <p class="mensaje-estado">Ocurrió un error al cargar los productos. Intenta de nuevo más tarde.</p>
+        }
+        @case (StateEnum.VACIO) {
+          <p class="mensaje-estado">No se encontraron productos que coincidan con tu búsqueda.</p>
+        }
+        @case (StateEnum.EXITO) {
+          <div class="grid-productos">
+            @for (producto of productosFiltrados(); track producto.id) {
+              <app-card-producto [producto]="producto" />
             }
-          </mat-tab-group>
+          </div>
         }
       }
-    }
-  </div>
+    </div>
+  }
 </div>
+
+
+
+
+
+
+
+
+
+<!-- fin del componente -->

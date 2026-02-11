@@ -5,7 +5,8 @@ import { CarroDetailVistaComponent } from './components/carro-detail-vista/carro
 import { MotoresVentaComponent } from './vistas/motoresVenta/motoresVenta.component';
 import { BateriasVentaComponent } from './vistas/baterias-venta/baterias-venta';
 import { MotoresTallerComponent } from './vistas/motores-taller/motores-taller';
-import { CarsModelComponent } from './components/cars-model/cars-model'; // Importamos el componente correcto
+import { CarsModelComponent } from './components/cars-model/cars-model';
+import { RepuestosComponent } from './vistas/repuestos/repuestos.component';
 
 export const routes: Routes = [
     {
@@ -34,11 +35,19 @@ export const routes: Routes = [
             },
             {
                 path: 'modelos/:marca',
-                component: CarsModelComponent // Ruta actualizada
+                component: CarsModelComponent
             },
             {
                 path: 'modelos/:marca/:modelo',
                 component: CarroDetailVistaComponent
+            },
+            {
+                path: 'repuestos',
+                component: RepuestosComponent
+            },
+            {
+                path: 'repuestos/:id',
+                component: RepuestosComponent
             }
         ]
     }

@@ -1,0 +1,46 @@
+@if (producto()) {
+  <mat-card class="tarjeta-detalle">
+    <mat-card-header>
+      <button mat-icon-button (click)="regresar()" aria-label="Regresar">
+        <mat-icon>arrow_back</mat-icon>
+      </button>
+      <mat-card-title>{{ producto()!.nombre }}</mat-card-title>
+      <mat-card-subtitle>{{ producto()!.marcaNombre }} - {{ producto()!.referencia }}</mat-card-subtitle>
+    </mat-card-header>
+    <div class="contenido-detalle">
+      <div class="columna-imagenes">
+        <img [src]="producto()!.imagenes[0] || '/assets/placeholder.png'" [alt]="producto()!.nombre" class="imagen-principal">
+        <!-- Aquí podrías agregar una galería de imágenes si hay más de una -->
+      </div>
+      <div class="columna-informacion">
+        <mat-card-content>
+          <h2>Descripción</h2>
+          <p>{{ producto()!.descripcion }}</p>
+
+          <h2>Detalles Técnicos</h2>
+          <ul>
+            <li><strong>Línea:</strong> {{ producto()!.linea }}</li>
+            <li><strong>ID:</strong> {{ producto()!.id }}</li>
+          </ul>
+
+          <h2 class="precio-detalle">{{ producto()!.precioVenta | currency:'USD' }}</h2>
+
+        </mat-card-content>
+        <mat-card-actions>
+          <button mat-raised-button color="primary">Agregar al Carrito</button>
+        </mat-card-actions>
+      </div>
+    </div>
+  </mat-card>
+} @else {
+  <div class="contenedor-carga">
+    <mat-spinner diameter="50"></mat-spinner>
+  </div>
+}
+
+
+
+
+
+
+<!-- fin del componente -->
