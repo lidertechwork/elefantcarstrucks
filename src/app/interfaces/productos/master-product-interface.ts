@@ -31,6 +31,12 @@ export interface MasterProductInterface {
   disponibilidad:         'en stock' | 'fuera de stock' | 'pedido anticipado';
   gtin?:                  string;
   imagenes:               string[];
+
+  // --- Compatibilidad --- 
+  compatibilidad: {
+        motores_ids: string[]; // IDs de los motores compatibles
+        modelos_ids: string[]; // IDs de los modelos de vehículos compatibles
+    };
   
   // --- ATRIBUTOS AÑADIDOS PARA GOOGLE MERCHANT CENTER ---
   link:                   string;

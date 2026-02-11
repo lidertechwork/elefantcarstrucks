@@ -59,6 +59,7 @@ export class AnalizadorProductoService {
         disponibilidad:           'en stock',
         gtin:                     '',
         imagenes:                 [],
+        compatibilidad:           { motores_ids: [], modelos_ids: [] }, // <-- Propiedad añadida
         link:                     `/producto/${productoId}`,
         condition:                'new'
       };
@@ -130,3 +131,5 @@ export class AnalizadorProductoService {
 
 
 
+
+// fin del servicio
