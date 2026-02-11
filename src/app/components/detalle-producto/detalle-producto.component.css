@@ -1,13 +1,10 @@
-.tarjeta-detalle {
-  padding: 0; /* Remove padding to allow toolbar to span full-width */
-  overflow: hidden; /* This is the fix: clips the child content to the card's rounded corners */
-}
+.tarjeta-detalle {  padding: 0;   overflow: hidden; }
 
 .contenido-detalle {
   display: grid;
   grid-template-columns: 1fr;
   gap: var(--size-5);
-  padding: var(--size-4); /* Add padding here for the content */
+  padding-top: 15px; 
 }
 
 @media (min-width: 768px) {
@@ -18,7 +15,6 @@
 
 .imagen-principal {
   width: 100%;
-  /* The image itself no longer needs a border-radius, the parent card handles the clipping */
   aspect-ratio: 1/1;
   object-fit: cover;
 }
@@ -45,39 +41,16 @@
   align-items: center;
 }
 
-.toolbar-title-container {
-  display: flex;
-  flex-direction: column;
-  margin-left: 16px;
-}
+.toolbar-title-container {  display: flex;  flex-direction: column;  margin-left: 16px;}
 
-.toolbar-title {
-  font-size: 20px;
-  font-weight: 500;
-}
+.toolbar-title {  font-size: 20px;  font-weight: 500;}
 
-.toolbar-subtitle {
-  font-size: 14px;
-  font-weight: 400;
-  opacity: 0.9;
-}
+.toolbar-subtitle {  font-size: 14px;  font-weight: 400;  opacity: 0.9;}
 
-.card-toolbar button mat-icon {
-  color: white !important;
-}
+.card-toolbar button mat-icon {  color: white !important;}
 
-.toolbar-spacer {
-  flex: 1 1 auto;
-}
+.toolbar-spacer {  flex: 1 1 auto;}
 
-.toolbar-logo {
-  height: 40px;
-  max-width: 120px;
-  object-fit: contain;
-  margin-right: 16px;
-}
+.toolbar-logo { height: 40px; max-width: 120px;  object-fit: contain;  margin-right: 16px; }
 
 
-
-
-/* fin de los estilos */
