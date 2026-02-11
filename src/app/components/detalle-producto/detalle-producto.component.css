@@ -1,3 +1,7 @@
+
+
+
+
 .tarjeta-detalle {
   padding: var(--size-4);
 }
@@ -37,12 +41,20 @@
 
 mat-card-header {
   align-items: center; /* Alinea el botón de regreso con el título */
+  background-color: var(--color-naranja) !important;
+  color: white !important;
+  padding: var(--size-3) var(--size-4);
+  /* Neutraliza el padding de mat-card para que el header ocupe todo el ancho */
+  margin: calc(var(--size-4) * -1);
+  margin-bottom: var(--size-4);
+  width: calc(100% + var(--size-4) * 2);
 }
 
+/* Asegura que el icono del botón dentro del header también sea blanco */
 mat-card-header button {
   margin-right: var(--size-3);
+  color: white !important;
 }
-
 
 
 

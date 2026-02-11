@@ -15,13 +15,7 @@ import { MasterProductInterface } from '../../interfaces/productos/master-produc
   templateUrl: './detalle-producto.component.html',
   styleUrls: ['./detalle-producto.component.css'],
   standalone: true,
-  imports: [
-    CommonModule, 
-    MatCardModule, 
-    MatButtonModule, 
-    MatIconModule, 
-    MatProgressSpinnerModule
-  ],
+  imports: [ CommonModule, MatCardModule, MatButtonModule,  MatIconModule,  MatProgressSpinnerModule  ],
   changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class DetalleProductoComponent {
