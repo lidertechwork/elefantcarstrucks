@@ -1,0 +1,142 @@
+<div class="repuestera-container">
+    <mat-card>
+      <mat-card-header>
+        <mat-card-title>📄 Repuestera - Extracción de Listas</mat-card-title>
+      </mat-card-header>
+  
+      <mat-card-content>
+        <!-- Área de subida -->
+        <div class="upload-area">
+          <input
+            #fileInput
+            type="file"
+            accept=".pdf"
+            (change)="onFileSelected($event)"
+            hidden
+          />
+          
+          <button
+            mat-raised-button
+            color="primary"
+            (click)="fileInput.click()"
+            [disabled]="subiendo()"
+          >
+            <mat-icon>upload</mat-icon>
+            Seleccionar PDF
+          </button>
+  
+          @if (archivoSeleccionado(); as file) {
+            <div class="file-info">
+              <mat-icon>picture_as_pdf</mat-icon>
+              <span>{{ file.name }} ({{ (file.size / 1024 / 1024).toFixed(2) }} MB)</span>
+              
+              <button
+                mat-icon-button
+                color="warn"
+                (click)="cancelarSeleccion()"
+                [disabled]="subiendo()"
+              >
+                <mat-icon>close</mat-icon>
+              </button>
+            </div>
+  
+            @if (!subiendo()) {
+              <button
+                mat-flat-button
+                color="accent"
+                (click)="subirArchivo()"
+              >
+                <mat-icon>cloud_upload</mat-icon>
+                Procesar Archivo
+              </button>
+            }
+          }
+  
+          @if (subiendo()) {
+            <div class="progress">
+              <mat-progress-bar mode="indeterminate"></mat-progress-bar>
+              <p>Procesando archivo... esto puede tomar unos segundos</p>
+            </div>
+          }
+  
+          @if (error(); as errorMsg) {
+            <div class="error">
+              <mat-icon color="warn">error</mat-icon>
+              <span>{{ errorMsg }}</span>
+            </div>
+          }
+        </div>
+  
+        <!-- Resultado de la última extracción -->
+        @if (resultado(); as res) {
+          <mat-card class="result-card">
+            <mat-card-header>
+              <mat-card-title>✅ Extracción Exitosa</mat-card-title>
+            </mat-card-header>
+            <mat-card-content>
+              <p><strong>Archivo:</strong> {{ res.pdf.nombreDocumento }}</p>
+              <p><strong>Línea:</strong> {{ res.pdf.linea }}</p>
+              <p><strong>Productos extraídos:</strong> {{ res.productos }}</p>
+              <p><strong>Fecha publicación:</strong> {{ res.pdf.fechaPublicacion }}</p>
+            </mat-card-content>
+          </mat-card>
+        }
+  
+        <!-- Historial de archivos -->
+        <div class="historial">
+          <h3>📋 Historial de Archivos</h3>
+          
+          <table mat-table [dataSource]="historial()" class="mat-elevation-z2">
+            <ng-container matColumnDef="nombreDocumento">
+              <th mat-header-cell *matHeaderCellDef>Archivo</th>
+              <td mat-cell *matCellDef="let item">{{ item.nombreDocumento }}</td>
+            </ng-container>
+  
+            <ng-container matColumnDef="fechaSubida">
+              <th mat-header-cell *matHeaderCellDef>Fecha Subida</th>
+              <td mat-cell *matCellDef="let item">{{ item.fechaSubida | date:'dd/MM/yyyy HH:mm' }}</td>
+            </ng-container>
+  
+            <ng-container matColumnDef="linea">
+              <th mat-header-cell *matHeaderCellDef>Línea</th>
+              <td mat-cell *matCellDef="let item">{{ item.linea }}</td>
+            </ng-container>
+  
+            <ng-container matColumnDef="total_productos">
+              <th mat-header-cell *matHeaderCellDef>Productos</th>
+              <td mat-cell *matCellDef="let item">{{ item.total_productos }}</td>
+            </ng-container>
+  
+            <ng-container matColumnDef="acciones">
+              <th mat-header-cell *matHeaderCellDef>Acciones</th>
+              <td mat-cell *matCellDef="let item">
+                <button
+                  mat-icon-button
+                  color="primary"
+                  (click)="descargarPdf(item.id, item.nombreDocumento)"
+                  matTooltip="Descargar PDF"
+                >
+                  <mat-icon>download</mat-icon>
+                </button>
+                <button
+                  mat-icon-button
+                  color="warn"
+                  (click)="eliminarDelHistorial(item.id)"
+                  matTooltip="Eliminar del historial"
+                >
+                  <mat-icon>delete</mat-icon>
+                </button>
+              </td>
+            </ng-container>
+  
+            <tr mat-header-row *matHeaderRowDef="columnasHistorial"></tr>
+            <tr mat-row *matRowDef="let row; columns: columnasHistorial;"></tr>
+          </table>
+  
+          @if (historial().length === 0) {
+            <p class="empty-state">No hay archivos en el historial</p>
+          }
+        </div>
+      </mat-card-content>
+    </mat-card>
+  </div>
