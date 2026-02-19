@@ -11,29 +11,21 @@ export class RepuesteraWorkerService {
   private baseUrl   = 'https://repuestera-listas-worker.lidertech-net.workers.dev';
 
   estado            = signal<'INICIAL' | 'CARGANDO' | 'EXITO' | 'ERROR'>('INICIAL');
-  respuestaWorker   = signal<PdfOriginalInterface | null>(null);
 
-  subirArchivo(archivo: File): Observable<{ success: boolean; pdf: PdfOriginalInterface }> {
+  subirArchivo(archivo: File): Observable<any> {
     this.estado.set('CARGANDO');
-
     const formBuilder = new FormData();
     formBuilder.append('file', archivo);
-
-    const peticion    = this.http.post<{ success: boolean; pdf: PdfOriginalInterface }>(`${this.baseUrl}/upload`, formBuilder);
-
-    return peticion;
+    return this.http.post<any>(`${this.baseUrl}/upload`, formBuilder);
   }
 
   obtenerHistorial(): Observable<PdfOriginalInterface[]> {
-    const peticion    = this.http.get<PdfOriginalInterface[]>(`${this.baseUrl}/historial`);
-    
-    return peticion;
+    return this.http.get<PdfOriginalInterface[]>(`${this.baseUrl}/historial`);
   }
 
-  eliminarProceso(idArchivo: string): Observable<any> {
-    const peticion    = this.http.delete(`${this.baseUrl}/eliminar/${idArchivo}`);
-
-    return peticion;
+  eliminarProceso(rutaR2: string): Observable<any> {
+    // Usamos query params para que coincida con la lógica del Worker
+    return this.http.delete(`${this.baseUrl}/eliminar?key=${rutaR2}`);
   }
 }
 

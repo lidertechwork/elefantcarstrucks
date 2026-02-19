@@ -24,27 +24,30 @@ import { RepuesteraWorkerService }           from '../../../core/repuestera/repu
   styleUrl:    './repuestera.css',
 })
 export class Repuestera implements OnInit {
-  private workerService  = inject(RepuesteraWorkerService);
-  private snackBar       = inject(MatSnackBar);
+  private workerService      = inject(RepuesteraWorkerService);
+  private snackBar           = inject(MatSnackBar);
 
-  archivoSeleccionado    = signal<File | null>(null);
-  subiendo               = signal<boolean>(false);
-  error                  = signal<string | null>(null);
-  resultado              = signal<any>(null);
-  historial              = signal<PdfOriginalInterface[]>([]);
+  archivoSeleccionado        = signal<File | null>(null);
+  subiendo                   = signal<boolean>(false);
+  error                      = signal<string | null>(null);
+  resultado                  = signal<any>(null);
   
-  columnasHistorial      = ['nombreDocumento', 'fechaSubida', 'linea', 'total_productos', 'acciones'];
+  // Signals de Datos L10
+  productosExtraidos         = signal<any[]>([]); 
+  historial                  = signal<PdfOriginalInterface[]>([]);
+  
+  columnasHistorial          = ['nombreDocumento', 'fechaSubida', 'linea', 'total_productos', 'acciones'];
+  columnasProductos          = ['codigo', 'descripcion', 'precio'];
 
   ngOnInit(): void {
     this.cargarHistorialDesdeWorker();
   }
 
   onFileSelected(evento: Event): void {
-    const elemento       = evento.target as HTMLInputElement;
-    const archivo        = elemento.files?.[0];
+    const elemento           = evento.target as HTMLInputElement;
+    const archivo            = elemento.files?.[0];
 
     if (!archivo) return;
-
     if (!archivo.type.includes('pdf')) {
       this.mostrarMensaje('❌ Solo se permiten archivos PDF');
       return;
@@ -62,36 +65,41 @@ export class Repuestera implements OnInit {
     this.error.set(null);
 
     this.workerService.subirArchivo(documento).subscribe({
-      next: (datos) => {
+      next: (res) => {
         this.subiendo.set(false);
         this.archivoSeleccionado.set(null);
-        this.resultado.set(datos);
-        this.mostrarMensaje(`✅ Inyectados ${datos.pdf.total_productos} productos`);
+        
+        // CORRECCIÓN: Acceso seguro a las propiedades del Worker
+        if (res && res.pdf) {
+          this.resultado.set(res.pdf);
+          this.productosExtraidos.set(res.productos || []);
+          this.mostrarMensaje(`✅ Inyectados ${res.pdf.total_productos} productos`);
+        }
+        
         this.cargarHistorialDesdeWorker();
       },
       error: (fallo) => {
         this.subiendo.set(false);
-        const errorMsg   = fallo.message || 'Error en el proceso L10';
-        this.error.set(errorMsg);
-        this.mostrarMensaje(`❌ Error: ${errorMsg}`);
+        this.error.set('Error en la extracción L10');
+        this.mostrarMensaje(`❌ Error: ${fallo.message}`);
       }
     });
   }
 
   cargarHistorialDesdeWorker(): void {
     this.workerService.obtenerHistorial().subscribe({
-      next: (datos) => this.historial.set(datos),
-      error: (fallo) => console.error('Error L10 al recuperar historial:', fallo)
+      next: (datos)        => this.historial.set(datos),
+      error: (fallo)       => console.error('Error L10 al recuperar historial:', fallo)
     });
   }
 
-  eliminarRegistro(idArchivo: string): void {
-    this.workerService.eliminarProceso(idArchivo).subscribe({
-      next: () => {
-        this.historial.update(lista => lista.filter(item => item.id !== idArchivo));
+  eliminarRegistro(rutaR2: string): void {
+    this.workerService.eliminarProceso(rutaR2).subscribe({
+      next: ()             => {
+        this.historial.update(lista => lista.filter(item => item.ruta_r2 !== rutaR2));
         this.mostrarMensaje('✅ Registro eliminado del búnker');
       },
-      error: (fallo) => this.mostrarMensaje(`❌ Error al eliminar: ${fallo.message}`)
+      error: (fallo)       => this.mostrarMensaje(`❌ Error al eliminar: ${fallo.message}`)
     });
   }
 

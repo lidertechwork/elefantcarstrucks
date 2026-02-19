@@ -20,7 +20,6 @@
           <div class="file-info">
             <mat-icon>description</mat-icon>
             <span>{{ archivo.name }} ({{ (archivo.size / 1024 / 1024).toFixed(2) }} MB)</span>
-
             <button mat-icon-button color="warn" (click)="cancelarSeleccion()" [disabled]="subiendo()">
               <mat-icon>cancel</mat-icon>
             </button>
@@ -42,75 +41,70 @@
         }
 
         @if (error(); as mensajeError) {
-          <div class="error-l10">
-            <mat-icon color="warn">report_problem</mat-icon>
+          <div class="error-box">
+            <mat-icon>report_problem</mat-icon>
             <span>{{ mensajeError }}</span>
           </div>
         }
       </div>
 
-      @if (resultado(); as res) {
-        <article class="result-card">
-          <mat-card class="success-border">
-            <mat-card-header>
-              <mat-card-title>✅ Datos Inyectados en Firestore</mat-card-title>
-            </mat-card-header>
-            <mat-card-content>
-              <p><strong>Marca Procesada:</strong> {{ res.pdf.linea }}</p>
-              <p><strong>Items Extraídos:</strong> {{ res.pdf.total_productos }} registros</p>
-              <p><strong>Vigencia de Lista:</strong> {{ res.pdf.fechaPublicacion }}</p>
-              <p><strong>Latencia de Proceso:</strong> {{ res.pdf.tiempo_procesamiento_ms }}ms</p>
-            </mat-card-content>
-          </mat-card>
-        </article>
+      @if (productosExtraidos().length > 0) {
+        <section class="result-card">
+          <h3>🔍 Vista Previa de la Extracción Real</h3>
+          <table mat-table [dataSource]="productosExtraidos()" class="mat-elevation-z2 success-border">
+            <ng-container matColumnDef="codigo">
+              <th mat-header-cell *matHeaderCellDef>Código</th>
+              <td mat-cell *matCellDef="let prod">{{ prod.codigo }}</td>
+            </ng-container>
+            <ng-container matColumnDef="descripcion">
+              <th mat-header-cell *matHeaderCellDef>Descripción</th>
+              <td mat-cell *matCellDef="let prod">{{ prod.descripcion }}</td>
+            </ng-container>
+            <ng-container matColumnDef="precio">
+              <th mat-header-cell *matHeaderCellDef>Precio</th>
+              <td mat-cell *matCellDef="let prod">{{ prod.precio }}</td>
+            </ng-container>
+            <tr mat-header-row *matHeaderRowDef="columnasProductos"></tr>
+            <tr mat-row *matRowDef="let row; columns: columnasProductos"></tr>
+          </table>
+          <button mat-button color="primary" (click)="productosExtraidos.set([])" style="margin-top: 10px;">
+            <mat-icon>done_all</mat-icon> Finalizar Revisión
+          </button>
+        </section>
       }
 
       <hr />
 
       <section class="historial">
-        <h3>📋 Historial de Actualizaciones</h3>
-
+        <h3>📋 Historial de Actualizaciones (R2)</h3>
         <table mat-table [dataSource]="historial()" class="mat-elevation-z2">
-          
           <ng-container matColumnDef="nombreDocumento">
             <th mat-header-cell *matHeaderCellDef>Origen</th>
             <td mat-cell *matCellDef="let item">{{ item.nombreDocumento }}</td>
           </ng-container>
-
           <ng-container matColumnDef="fechaSubida">
             <th mat-header-cell *matHeaderCellDef>Fecha de Inyección</th>
             <td mat-cell *matCellDef="let item">{{ item.fechaSubida | date : 'dd/MM/yyyy HH:mm' }}</td>
           </ng-container>
-
           <ng-container matColumnDef="linea">
             <th mat-header-cell *matHeaderCellDef>Línea</th>
             <td mat-cell *matCellDef="let item">{{ item.linea }}</td>
           </ng-container>
-
           <ng-container matColumnDef="total_productos">
-            <th mat-header-cell *matHeaderCellDef>Productos JSON</th>
+            <th mat-header-cell *matHeaderCellDef>Productos</th>
             <td mat-cell *matCellDef="let item">{{ item.total_productos }}</td>
           </ng-container>
-
           <ng-container matColumnDef="acciones">
-            <th mat-header-cell *matHeaderCellDef>Acciones L10</th>
+            <th mat-header-cell *matHeaderCellDef>Acciones</th>
             <td mat-cell *matCellDef="let item">
-              <button mat-icon-button color="warn" (click)="eliminarRegistro(item.id)">
+              <button mat-icon-button color="warn" (click)="eliminarRegistro(item.ruta_r2)">
                 <mat-icon>delete_forever</mat-icon>
               </button>
             </td>
           </ng-container>
-
           <tr mat-header-row *matHeaderRowDef="columnasHistorial"></tr>
           <tr mat-row *matRowDef="let row; columns: columnasHistorial"></tr>
         </table>
-
-        @if (historial().length === 0) {
-          <div class="empty-state">
-            <mat-icon>inventory_2</mat-icon>
-            <p>No se han procesado listas de Repuestera aún.</p>
-          </div>
-        }
       </section>
     </mat-card-content>
   </mat-card>
