@@ -7,6 +7,7 @@ import { BateriasVentaComponent } from './vistas/baterias-venta/baterias-venta';
 import { MotoresTallerComponent } from './vistas/motores-taller/motores-taller';
 import { CarsModelComponent } from './components/cars-model/cars-model';
 import { RepuestosComponent } from './vistas/repuestos/repuestos.component';
+import { Repuestera } from './vistas/proveedores/repuestera/repuestera';
 
 export const routes: Routes = [
     {
@@ -48,7 +49,11 @@ export const routes: Routes = [
             {
                 path: 'repuestos/:id',
                 component: RepuestosComponent
-            }
+            },
+            {
+                path: 'repuestera',
+                component: Repuestera
+            },
         ]
     }
 ];
