@@ -165,8 +165,49 @@
         "repuesto_imagen": "assets/img/parts/pera_aceite.png",
         "en_existencia": true
       }
+    ],
+    "aplicaciones": [
+      {
+        "marca": "Hyundai",
+        "modelo": "Accent Gyro / Verna",
+        "anio_rango": "2000-2006",
+        "compatibilidad": "Total (Motor G4EB/G4EK)"
+      },
+      {
+        "marca": "Hyundai",
+        "modelo": "Accent (Huevo/Cocoliso)",
+        "anio_rango": "1995-1999",
+        "compatibilidad": "Alta (Motor G4EK)"
+      },
+      {
+        "marca": "Kia",
+        "modelo": "Rio Stylus",
+        "anio_rango": "2006-2012",
+        "compatibilidad": "Mecánica Base (Bloque 1.5L)"
+      },
+      {
+        "marca": "Kia",
+        "modelo": "Rio (Primera Generación)",
+        "anio_rango": "2001-2005",
+        "compatibilidad": "Total (Motor 1.5L SOHC)"
+      },
+      {
+        "marca": "Dodge",
+        "modelo": "Brisa",
+        "anio_rango": "2002-2009",
+        "compatibilidad": "Total (Reetiquetado de Accent)"
+      },
+      {
+        "marca": "Hyundai",
+        "modelo": "Getz 1.3L",
+        "anio_rango": "2003-2005",
+        "compatibilidad": "Periféricos y bloque (Motor G4EA)"
+      }
     ]
   },
+
+
+
   {
     "id": "ENG-REN-H5H-01",
     "codigo": "H5H / M282",
