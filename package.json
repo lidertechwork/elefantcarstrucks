@@ -36,8 +36,8 @@
     "tslib": "^2.3.0"
   },
   "devDependencies": {
-    "@angular/build": "^21.1.4",
-    "@angular/cli": "^21.1.4",
+    "@angular/build": "^21.2.9",
+    "@angular/cli": "^21.2.9",
     "@angular/compiler-cli": "^21.1.4",
     "@cloudflare/workers-types": "^4.20260218.0",
     "jsdom": "^27.1.0",
