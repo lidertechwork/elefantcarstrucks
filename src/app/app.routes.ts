@@ -7,6 +7,7 @@ import { ModelDetailComponent } from './vistas/vistas/model-detail/model-detail'
 import { MotoresVentaComponent } from './vistas/motoresVenta/motoresVenta.component';
 import { BateriasVentaComponent } from './vistas/baterias-venta/baterias-venta';
 import { MotoresTallerComponent } from './vistas/motores-taller/motores-taller';
+import { RepuestosMarcaComponent } from './vistas/repuestos-marca/repuestos-marca.component';
 
 export const routes: Routes = [
     {
@@ -45,8 +46,10 @@ export const routes: Routes = [
             { path: 'renault', component: InvestigadorProductos },
             { path: 'mazda', component: InvestigadorProductos },
             { path: 'kia', component: InvestigadorProductos },
-            { path: 'toyota', component: InvestigadorProductos },
-            { path: 'nissan', component: InvestigadorProductos },
+            { path: 'toyota', component: RepuestosMarcaComponent, data: { brand: 'TOYOTA' } },
+            { path: 'nissan', component: RepuestosMarcaComponent, data: { brand: 'NISSAN' } },
+            { path: 'mitsubishi', component: RepuestosMarcaComponent, data: { brand: 'MITSUBISHI' } },
+            { path: 'daihatsu', component: RepuestosMarcaComponent, data: { brand: 'DAIHATSU' } },
             { path: 'ford', component: InvestigadorProductos },
             { path: 'volkswagen', component: InvestigadorProductos },
             { path: 'hyundai', component: InvestigadorProductos },
