@@ -1,12 +1,12 @@
 export const environment = {
     production: true,
     firebaseConfig : {
-      apiKey:             "AIzaSyDHQMYkIsXXtYy3NEKibGRZzWrkzMDalnQ",
-      authDomain:         "elefantcarstrucks.firebaseapp.com",
-      projectId:          "elefantcarstrucks",
-      storageBucket:      "elefantcarstrucks.firebasestorage.app",
-      messagingSenderId:  "27084438803",
-      appId:              "1:27084438803:web:074e4cec95e38c317baee6",
-      measurementId:      "G-GML2GZYRD3"
+        apiKey:             "AIzaSyCYS5HOKM-IabAT0uVaax89f08Ku9q5E4g",
+        authDomain:         "elefantcarstrucks.firebaseapp.com",
+        projectId:          "elefantcarstrucks",
+        storageBucket:      "elefantcarstrucks.firebasestorage.app",
+        messagingSenderId:  "27084438803",
+        appId:              "1:27084438803:web:835d1bd1a04583aa7baee6",
+        measurementId:      "G-KVF5B35D21"
       }
 };

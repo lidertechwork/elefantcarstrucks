@@ -39,6 +39,8 @@ export class NavigationComponent {
       { nombre: 'Kia', logo: 'https://cdn.simpleicons.org/kia', ruta: '/modelos/kia' },
       { nombre: 'Toyota', logo: 'https://cdn.simpleicons.org/toyota', ruta: '/modelos/toyota' },
       { nombre: 'Nissan', logo: 'https://cdn.simpleicons.org/nissan', ruta: '/modelos/nissan' },
+      { nombre: 'Mitsubishi', logo: 'https://cdn.simpleicons.org/mitsubishi', ruta: '/modelos/mitsubishi' },
+      { nombre: 'Daihatsu', logo: 'https://cdn.simpleicons.org/daihatsu', ruta: '/modelos/daihatsu' },
       { nombre: 'Ford', logo: 'https://cdn.simpleicons.org/ford', ruta: '/modelos/ford' },
       { nombre: 'Volkswagen', logo: 'https://cdn.simpleicons.org/volkswagen', ruta: '/modelos/volkswagen' },
       { nombre: 'Hyundai', logo: 'https://cdn.simpleicons.org/hyundai', ruta: '/modelos/hyundai' },

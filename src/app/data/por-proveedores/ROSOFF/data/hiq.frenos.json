@@ -1,0 +1,404 @@
+[
+  {
+    "referencia": "D1035",
+    "descripcion": "D1035 BUICK EXCELLE DELANTERO / BAOJUN 630 (MODELO 2012 1.5)",
+    "marca": "HI-Q",
+    "precio": 63000
+  },
+  {
+    "referencia": "D1036",
+    "descripcion": "D1036 BUICK EXCELLE ANTIGUO TRASERO",
+    "marca": "HI-Q",
+    "precio": 55000
+  },
+  {
+    "referencia": "D1095",
+    "descripcion": "D1095 FORD FOCUS TRASERO / MAZDA 3 (XINGCHENG) TRASERO",
+    "marca": "HI-Q",
+    "precio": 53000
+  },
+  {
+    "referencia": "D1108",
+    "descripcion": "D1108 AUDI A6L TRASERO",
+    "marca": "HI-Q",
+    "precio": 55000
+  },
+  {
+    "referencia": "D1114",
+    "descripcion": "D1114 SUBARU FORESTER TRASERO",
+    "marca": "HI-Q",
+    "precio": 55000
+  },
+  {
+    "referencia": "D1143",
+    "descripcion": "D1143 PEUGEOT 206 / CITROËN C2 DELANTERO",
+    "marca": "HI-Q",
+    "precio": 53000
+  },
+  {
+    "referencia": "D1156",
+    "descripcion": "D1156 HYUNDAI ACCENT DELANTERO",
+    "marca": "HI-Q",
+    "precio": 55000
+  },
+  {
+    "referencia": "D1161",
+    "descripcion": "D1161 MAZDA 6 RUIYI TRASERO / BESTURN B90 TRASERO / BESTURN X80 TRASERO",
+    "marca": "HI-Q",
+    "precio": 55000
+  },
+  {
+    "referencia": "D1192",
+    "descripcion": "D1192 MAZDA 6 RUIYI DELANTERO / BESTURN B90 DELANTERO",
+    "marca": "HI-Q",
+    "precio": 55000
+  },
+  {
+    "referencia": "D1193",
+    "descripcion": "D1193 NISSAN SUNNY DELANTERO",
+    "marca": "HI-Q",
+    "precio": 57000
+  },
+  {
+    "referencia": "D1213",
+    "descripcion": "D1213 CITROËN ELYSÉE DELANTERO / CITROËN C2 (1.6L) DELANTERO / PEUGEOT 301 DELANTERO",
+    "marca": "HI-Q",
+    "precio": 57000
+  },
+  {
+    "referencia": "D1258",
+    "descripcion": "D1258 MAZDA CX-7 DELANTERO / MAZDA 8 DELANTERO",
+    "marca": "HI-Q",
+    "precio": 57000
+  },
+  {
+    "referencia": "D1269",
+    "descripcion": "D1269 CHEVROLET LOVA DELANTERO",
+    "marca": "HI-Q",
+    "precio": 55000
+  },
+  {
+    "referencia": "D1302",
+    "descripcion": "D1302 HYUNDAI VERACRUZ TRASERO / JAC REFINE M5 TRASERO",
+    "marca": "HI-Q",
+    "precio": 53000
+  },
+  {
+    "referencia": "D1313/D1445",
+    "descripcion": "D1313/D1445 HYUNDAI VERNA TRASERO / BAIC SENOVA X55 TRASERO / GEELY EMGRAND EC7 TRASERO",
+    "marca": "HI-Q",
+    "precio": 53000
+  },
+  {
+    "referencia": "D1315",
+    "descripcion": "D1315 BUICK EXCELLE NUEVO TRASERO",
+    "marca": "HI-Q",
+    "precio": 53000
+  },
+  {
+    "referencia": "D1321",
+    "descripcion": "D1321 CHERY QQ DELANTERO / CHEVROLET SPARK (LECHI) DELANTERO / CHANGAN BENBEN DELANTERO",
+    "marca": "HI-Q",
+    "precio": 55000
+  },
+  {
+    "referencia": "D1326",
+    "descripcion": "D1326 DODGE JOURNEY TRASERO",
+    "marca": "HI-Q",
+    "precio": 53000
+  },
+  {
+    "referencia": "D1377",
+    "descripcion": "D1377 FORD EDGE TRASERO / LINCOLN MKS 3.5T TRASERO",
+    "marca": "HI-Q",
+    "precio": 55000
+  },
+  {
+    "referencia": "D1397",
+    "descripcion": "D1397 HYUNDAI ELANTRA (YUE DONG) DELANTERO / CHANGAN EADO DELANTERO / KIA YUEDA DELANTERO",
+    "marca": "HI-Q",
+    "precio": 55000
+  },
+  {
+    "referencia": "D1398/D1157",
+    "descripcion": "D1398/D1157 HYUNDAI ELANTRA (YUE DONG) TRASERO / HYUNDAI MISTRA TRASERO / CHANGAN EADO TRASERO",
+    "marca": "HI-Q",
+    "precio": 55000
+  },
+  {
+    "referencia": "D1454",
+    "descripcion": "D1454 FORD FIESTA NUEVO DELANTERO / MAZDA 2 DELANTERO / CHANGAN CS15 (MODELO 2016 1.5L) DELANTERO",
+    "marca": "HI-Q",
+    "precio": 57000
+  },
+  {
+    "referencia": "D1468",
+    "descripcion": "D1468 CHEVROLET CRUZE TRASERO / BUICK EXCELLE GT TRASERO",
+    "marca": "HI-Q",
+    "precio": 49000
+  },
+  {
+    "referencia": "D1473",
+    "descripcion": "D1473 BMW 328I (BRILLIANCE) TRASERO",
+    "marca": "HI-Q",
+    "precio": 53000
+  },
+  {
+    "referencia": "D1498",
+    "descripcion": "D1498 JEEP GRAND CHEROKEE TRASERO",
+    "marca": "HI-Q",
+    "precio": 55000
+  },
+  {
+    "referencia": "D1502",
+    "descripcion": "D1502 FORD TRANSIT NUEVO TRASERO / BYD E6 (MODELO 2014) / BYD TANG 2.0T (MODELO 2015) TRASERO",
+    "marca": "HI-Q",
+    "precio": 55000
+  },
+  {
+    "referencia": "D1522/D1497",
+    "descripcion": "D1522/D1497 CHEVROLET CRUZE DELANTERO",
+    "marca": "HI-Q",
+    "precio": 55000
+  },
+  {
+    "referencia": "D1593",
+    "descripcion": "D1593 HYUNDAI VERNA DELANTERO CON ORIFICIO LATERAL",
+    "marca": "HI-Q",
+    "precio": 55000
+  },
+  {
+    "referencia": "D1665",
+    "descripcion": "D1665 FORD MONDEO NUEVO TRASERO / FORD EDGE 2015 2.0T 2.7T TRASERO",
+    "marca": "HI-Q",
+    "precio": 55000
+  },
+  {
+    "referencia": "D1679",
+    "descripcion": "D1679 MAZDA 6 (MODELO 2014) TRASERO / MAZDA ATENZA TRASERO",
+    "marca": "HI-Q",
+    "precio": 57000
+  },
+  {
+    "referencia": "D1702",
+    "descripcion": "D1702 CHEVROLET AVEO DELANTERO",
+    "marca": "HI-Q",
+    "precio": 55000
+  },
+  {
+    "referencia": "D1711",
+    "descripcion": "D1711 MAZDA 6 (MODELO 2014) DELANTERO / MAZDA ATENZA DELANTERO / MAZDA CX-4 DELANTERO",
+    "marca": "HI-Q",
+    "precio": 57000
+  },
+  {
+    "referencia": "D1729",
+    "descripcion": "D1729 MAZDA 3 TRASERO / MAZDA AXELA (MODELO 2014) TRASERO",
+    "marca": "HI-Q",
+    "precio": 53000
+  },
+  {
+    "referencia": "D1737",
+    "descripcion": "D1737 NISSAN XTRAIL NUEVO DELANTERO / RENAULT KADJAR DELANTERO / RENAULT KOLEOS DELANTERO",
+    "marca": "HI-Q",
+    "precio": 57000
+  },
+  {
+    "referencia": "D1779",
+    "descripcion": "D1779 TRASERA DE AUDI A3",
+    "marca": "HI-Q",
+    "precio": 58000
+  },
+  {
+    "referencia": "D1800",
+    "descripcion": "D1800 MINI COOPER TRASERO",
+    "marca": "HI-Q",
+    "precio": 53000
+  },
+  {
+    "referencia": "D1831",
+    "descripcion": "D1831 PEUGEOT 3008 TRASERO / CITROËN DS4 / DS5 TRASERO",
+    "marca": "HI-Q",
+    "precio": 53000
+  },
+  {
+    "referencia": "D1883",
+    "descripcion": "D1883 BYD SURI TRASERO / BAOJUN 510 (MODELO 2017 1.5L) / BAOJUN 560 (1.5T TRASERO / 1.8L) TRASERO",
+    "marca": "HI-Q",
+    "precio": 53000
+  },
+  {
+    "referencia": "D1934",
+    "descripcion": "D1934 MAZDA CX-9 TRASERO (MODELO 2017)",
+    "marca": "HI-Q",
+    "precio": 57000
+  },
+  {
+    "referencia": "D1941",
+    "descripcion": "D1941 BAOJUN 560 DELANTERO / BAOJUN 530 (MODELO 2018) DELANTERO",
+    "marca": "HI-Q",
+    "precio": 55000
+  },
+  {
+    "referencia": "D2037",
+    "descripcion": "D2037 HONDA CR-V TRASERO",
+    "marca": "HI-Q",
+    "precio": 55000
+  },
+  {
+    "referencia": "D2038/1852",
+    "descripcion": "D2038/1852 TOYOTA YARIS (MODELO 2016) DELANTERO / NISSAN KICKS (MODELO 2017) DELANTERO",
+    "marca": "HI-Q",
+    "precio": 53000
+  },
+  {
+    "referencia": "D280",
+    "descripcion": "D280 VOLKSWAGEN SANTANA DELANTERO (CERÁMICO)",
+    "marca": "HI-Q",
+    "precio": 55000
+  },
+  {
+    "referencia": "D340",
+    "descripcion": "D340 VOLKSWAGEN PASSAT B5 TRASERO",
+    "marca": "HI-Q",
+    "precio": 53000
+  },
+  {
+    "referencia": "D349",
+    "descripcion": "D349 MITSUBISHI DELICA DELANTERO / V32 DELANTERO",
+    "marca": "HI-Q",
+    "precio": 53000
+  },
+  {
+    "referencia": "D363",
+    "descripcion": "D363 ISUZU PICKUP DELANTERO / JIANGLING BAODIAN DELANTERO",
+    "marca": "HI-Q",
+    "precio": 65000
+  },
+  {
+    "referencia": "D371",
+    "descripcion": "D371 CITROËN FUKANG 1.4 DELANTERO / PEUGEOT 207 SEDÁN (MODELO 2010 1.4L) DELANTERO",
+    "marca": "HI-Q",
+    "precio": 53000
+  },
+  {
+    "referencia": "D430",
+    "descripcion": "D430 SUZUKI SX4 DELANTERO",
+    "marca": "HI-Q",
+    "precio": 57000
+  },
+  {
+    "referencia": "D440/D497",
+    "descripcion": "D440/D497 KIA PRIDE DELANTERO / JAC HEYUE A13 / JAC TONGYUE DELANTERO",
+    "marca": "HI-Q",
+    "precio": 57000
+  },
+  {
+    "referencia": "D482/332",
+    "descripcion": "D482/332 MAZDA 6 TRASERO / HAIMA 323 TRASERO / BESTURN B50-B70 TRASERO",
+    "marca": "HI-Q",
+    "precio": 53000
+  },
+  {
+    "referencia": "D484",
+    "descripcion": "D484 CHANGAN EADO DELANTERO / CHANGAN EADO V5 (MODELO 2012 1.5L) DELANTERO",
+    "marca": "HI-Q",
+    "precio": 55000
+  },
+  {
+    "referencia": "D530",
+    "descripcion": "D530 MITSUBISHI V33 DELANTERO / LEOPAARD HEIJINGANG DELANTERO",
+    "marca": "HI-Q",
+    "precio": 55000
+  },
+  {
+    "referencia": "D537",
+    "descripcion": "D537 HONDA 2.4 TRASERO / BYD F6 TRASERO",
+    "marca": "HI-Q",
+    "precio": 53000
+  },
+  {
+    "referencia": "D567",
+    "descripcion": "D567 MITSUBISHI V33 TRASERO / LEOPAARD HEIJINGANG TRASERO / LEOPAARD FEITENG TRASERO",
+    "marca": "HI-Q",
+    "precio": 53000
+  },
+  {
+    "referencia": "D602",
+    "descripcion": "D602 TOYOTA TERIOS DELANTERO / ZOTYE 2008-5008-T200 DELANTERO",
+    "marca": "HI-Q",
+    "precio": 55000
+  },
+  {
+    "referencia": "D660",
+    "descripcion": "D660 SUZUKI JIMNY DELANTERO",
+    "marca": "HI-Q",
+    "precio": 65000
+  },
+  {
+    "referencia": "D668",
+    "descripcion": "D668 SUZUKI LANDY DELANTERO",
+    "marca": "HI-Q",
+    "precio": 57000
+  },
+  {
+    "referencia": "D696",
+    "descripcion": "D696 ROEWE RONGGUANG DELANTERO",
+    "marca": "HI-Q",
+    "precio": 65000
+  },
+  {
+    "referencia": "D747",
+    "descripcion": "D747 HYUNDAI ELANTRA NUEVO DELANTERO",
+    "marca": "HI-Q",
+    "precio": 55000
+  },
+  {
+    "referencia": "D813/D863",
+    "descripcion": "D813/D863 HYUNDAI SONATA TRASERO",
+    "marca": "HI-Q",
+    "precio": 53000
+  },
+  {
+    "referencia": "D864/D903",
+    "descripcion": "D864/D903 HYUNDAI SANTA FE ANTIGUO DELANTERO / ZOTYE T600 DELANTERO (CON ORIFICIO LATERAL)",
+    "marca": "HI-Q",
+    "precio": 55000
+  },
+  {
+    "referencia": "D867/D550",
+    "descripcion": "D867/D550 MITSUBISHI V73 DELANTERO / V77 DELANTERO / V93 DELANTERO",
+    "marca": "HI-Q",
+    "precio": 57000
+  },
+  {
+    "referencia": "D868",
+    "descripcion": "D868 MITSUBISHI V73 TRASERO",
+    "marca": "HI-Q",
+    "precio": 53000
+  },
+  {
+    "referencia": "D883",
+    "descripcion": "D883 BUICK ENCLAVE TRASERO",
+    "marca": "HI-Q",
+    "precio": 55000
+  },
+  {
+    "referencia": "D905/D1288",
+    "descripcion": "D905/D1288 NISSAN TEANA TRASERO / NISSAN QASHQAI TRASERO",
+    "marca": "HI-Q",
+    "precio": 53000
+  },
+  {
+    "referencia": "D929",
+    "descripcion": "D929 SUBARU FORESTER DELANTERO",
+    "marca": "HI-Q",
+    "precio": 55000
+  },
+  {
+    "referencia": "GDB2034/D2090",
+    "descripcion": "GDB2034/D2090 GEELY BORUI TRASERO / CITROËN C4L (1.2T) TRASERO",
+    "marca": "HI-Q",
+    "precio": 53000
+  }
+]

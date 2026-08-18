@@ -1,0 +1,14 @@
+[
+  {
+    "referencia": "MIT-MOT-001",
+    "descripcion": "Valvula de Admision",
+    "marca": "MITSUBISHI",
+    "precio": 45000
+  },
+  {
+    "referencia": "MIT-MOT-002",
+    "descripcion": "Bomba de Agua",
+    "marca": "MITSUBISHI",
+    "precio": 165000
+  }
+]

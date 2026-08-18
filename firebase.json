@@ -1,0 +1,17 @@
+{
+  "hosting": {
+    "site": "elefantparts",
+    "public": "dist/myapp/browser",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

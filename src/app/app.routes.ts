@@ -8,6 +8,7 @@ import { MotoresTallerComponent } from './vistas/motores-taller/motores-taller';
 import { CarsModelComponent } from './components/cars-model/cars-model';
 import { RepuestosComponent } from './vistas/repuestos/repuestos.component';
 import { Repuestera } from './vistas/proveedores/repuestera/repuestera';
+import { RepuestosMarcaComponent } from './vistas/repuestos-marca/repuestos-marca.component';
 
 export const routes: Routes = [
     {
@@ -54,6 +55,17 @@ export const routes: Routes = [
                 path: 'repuestera',
                 component: Repuestera
             },
+            { path: 'renault', component: InvestigadorProductos },
+            { path: 'mazda', component: InvestigadorProductos },
+            { path: 'kia', component: InvestigadorProductos },
+            { path: 'toyota', component: RepuestosMarcaComponent, data: { brand: 'TOYOTA' } },
+            { path: 'nissan', component: RepuestosMarcaComponent, data: { brand: 'NISSAN' } },
+            { path: 'mitsubishi', component: RepuestosMarcaComponent, data: { brand: 'MITSUBISHI' } },
+            { path: 'daihatsu', component: RepuestosMarcaComponent, data: { brand: 'DAIHATSU' } },
+            { path: 'ford', component: InvestigadorProductos },
+            { path: 'volkswagen', component: InvestigadorProductos },
+            { path: 'hyundai', component: InvestigadorProductos },
+            { path: 'suzuki', component: InvestigadorProductos }
         ]
     }
 ];

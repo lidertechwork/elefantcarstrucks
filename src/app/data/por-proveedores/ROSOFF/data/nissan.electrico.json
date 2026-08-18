@@ -1,0 +1,14 @@
+[
+  {
+    "referencia": "NIS-ELE-001",
+    "descripcion": "Bobina de Encendido",
+    "marca": "NISSAN",
+    "precio": 115000
+  },
+  {
+    "referencia": "NIS-ELE-002",
+    "descripcion": "Sensor MAF Flujo de Aire",
+    "marca": "NISSAN",
+    "precio": 245000
+  }
+]
