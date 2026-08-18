@@ -41,6 +41,7 @@
     "@angular/compiler-cli": "^21.2.11",
     "@cloudflare/workers-types": "^4.20260218.0",
     "jsdom": "^27.1.0",
+    "postcss": "^8.5.26",
     "typescript": "~5.9.2",
     "vitest": "^4.0.8"
   }
